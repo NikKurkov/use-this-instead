@@ -1357,8 +1357,8 @@
 },
 {
 "use": "DNS Resolver",
-"url": "https://gitlab.com/mfhamim95/netshield-dns-resolver",
-"desc": "Local DNS resolver, ad/tracker sinkhole, and traffic monitor",
+"url": "https://gitlab.com/psbdx/netshield-dns-resolver",
+"desc": "Local DNS resolver, firewall, ad/tracker blocker and traffic monitor",
 "tags": [
 "mobile"
 ],
@@ -2875,7 +2875,7 @@
 ]
 },
 {
-"use": "LightkeeperRM",
+"use": "Lightkeeper",
 "repo": "kalaksi/lightkeeper",
 "desc": "Linux server management tool",
 "tags": [
@@ -4165,6 +4165,18 @@
 "cat": "ag",
 "src": [
 "homebrew"
+]
+},
+{
+"use": "Rakkyo",
+"repo": "mhatta/Rakkyo",
+"desc": "A local SOCKS5 and HTTP proxy through the Tor network, in pure Java",
+"tags": [
+"mobile"
+],
+"cat": "ag",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -5522,6 +5534,18 @@
 ]
 },
 {
+"use": "Unbar",
+"repo": "viahamed/unbar",
+"desc": "DNS-tunnel VPN for internet blackouts, when DNS is the only way out",
+"tags": [
+"mobile"
+],
+"cat": "ag",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Unify",
 "repo": "DenysMb/Unify",
 "desc": "Web app aggregator",
@@ -6858,6 +6882,18 @@
 "use": "jcode",
 "repo": "1jehuang/jcode",
 "desc": "AI coding agent harness for the terminal",
+"tags": [
+"cli"
+],
+"cat": "ai",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "kanzo",
+"repo": "emanuele-em/kanzo",
+"desc": "Self-hosted kanban board and MCP server for coding agents",
 "tags": [
 "cli"
 ],
@@ -13355,7 +13391,7 @@
 },
 {
 "use": "Helium",
-"repo": "HeliumEdu/platform",
+"repo": "inertlabs/platform",
 "desc": "Color-coded student planner for classes, homework, grades, and notes with smart notifications and multi-device sync.",
 "tags": [
 "self-host"
@@ -15281,6 +15317,18 @@
 "flathub"
 ],
 "desc_tr": "Eskiz yap ve el yazısıyla notlar al"
+},
+{
+"use": "root",
+"repo": "root-project/root",
+"desc": "Analyzing petabytes of data, scientifically",
+"tags": [
+"cli"
+],
+"cat": "bilim",
+"src": [
+"homebrew"
+]
 },
 {
 "use": "RosarioSIS",
@@ -18042,6 +18090,18 @@
 ]
 },
 {
+"use": "NC Media Provider",
+"repo": "keithvassallomt/nc-media-provider",
+"desc": "Your Nextcloud photos and albums in Android's photo picker, in every app",
+"tags": [
+"mobile"
+],
+"cat": "bulut",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Nextcloud Deck",
 "repo": "stefan-niedermann/nextcloud-deck",
 "desc": "Companion app for Nextcloud Deck",
@@ -18064,6 +18124,19 @@
 "src": [
 "flathub"
 ]
+},
+{
+"use": "Nextcloud Dev",
+"repo": "nextcloud/android",
+"desc": "Synchronization client",
+"tags": [
+"mobile"
+],
+"cat": "bulut",
+"src": [
+"f-droid"
+],
+"desc_tr": "Eşzamanlama istemcisi"
 },
 {
 "use": "Nextcloud Tables",
@@ -18555,6 +18628,18 @@
 "use": "rtorrent",
 "repo": "rakshasa/rtorrent",
 "desc": "Ncurses BitTorrent client based on libtorrent-rakshasa",
+"tags": [
+"cli"
+],
+"cat": "bulut",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "rustfs-cli",
+"repo": "rustfs/cli",
+"desc": "S3-compatible command-line client written in Rust",
 "tags": [
 "cli"
 ],
@@ -41412,6 +41497,18 @@
 ]
 },
 {
+"use": "verdict",
+"repo": "sandialabs/verdict",
+"desc": "Compute quality functions of 2 and 3-dimensional regions",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "verilator",
 "repo": "verilator/verilator",
 "desc": "Verilog simulator",
@@ -43684,7 +43781,7 @@
 },
 {
 "use": "s-cart",
-"repo": "gp247net/s-cart",
+"repo": "gp247-official/s-cart",
 "desc": "E-commerce website for individuals and businesses, built on top of Laravel Framework.",
 "tags": [
 "self-host"
@@ -45833,6 +45930,18 @@
 ]
 },
 {
+"use": "ku",
+"repo": "bjarneo/ku",
+"desc": "Keyboard-driven Kubernetes terminal interface",
+"tags": [
+"cli"
+],
+"cat": "devops",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "kube-bench",
 "repo": "aquasecurity/kube-bench",
 "desc": "Checks Kubernetes deployment against security best practices (CIS Benchmark)",
@@ -46256,6 +46365,18 @@
 "use": "lazyjournal",
 "repo": "Lifailon/lazyjournal",
 "desc": "TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods",
+"tags": [
+"cli"
+],
+"cat": "devops",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "levelrail",
+"repo": "glincker/levelrail",
+"desc": "Command-line client for the Levelrail self-hosted deployment platform",
 "tags": [
 "cli"
 ],
@@ -47564,7 +47685,7 @@
 },
 {
 "use": "Aastro",
-"repo": "voidrunner3074/aastro",
+"repo": "capricont/aastro",
 "desc": "Extensible API Gateway written in Go.",
 "tags": [
 "self-host"
@@ -54761,7 +54882,8 @@
 "src": [
 "f-droid",
 "flathub"
-]
+],
+"desc_tr": "Kanban ve sohbetli hızlı e-posta"
 },
 {
 "use": "MinCal Widget",
@@ -54860,19 +54982,6 @@
 "src": [
 "homebrew"
 ]
-},
-{
-"use": "Nextcloud Dev",
-"repo": "nextcloud/android",
-"desc": "Synchronization client",
-"tags": [
-"mobile"
-],
-"cat": "eposta",
-"src": [
-"f-droid"
-],
-"desc_tr": "Eşzamanlama istemcisi"
 },
 {
 "use": "nmail",
@@ -59822,6 +59931,18 @@
 "use": "Custom Riddle Generator [small, no ads]",
 "repo": "TrianguloY/NumericRiddleGenerator",
 "desc": "A tool app to create your own custom riddle apps (number-text/image).",
+"tags": [
+"mobile"
+],
+"cat": "games",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Daily Crossword",
+"repo": "sidhant947/DailyCrossword",
+"desc": "Solve classic crossword puzzles anytime! Daily challenges & offline mode",
 "tags": [
 "mobile"
 ],
@@ -66762,7 +66883,7 @@
 },
 {
 "use": "Stud",
-"repo": "CatPieLeaf/Stud",
+"repo": "Studstrap/Stud",
 "desc": "Play and create games on Roblox",
 "tags": [
 "desktop"
@@ -73071,6 +73192,18 @@
 ]
 },
 {
+"use": "Logolig",
+"repo": "nabbisen/logolig",
+"desc": "Favicons and logos from one image",
+"tags": [
+"desktop"
+],
+"cat": "grafik",
+"src": [
+"flathub"
+]
+},
+{
 "use": "Loopicture",
 "repo": "q962/PictureWindow",
 "desc": "Loop display picture",
@@ -73143,7 +73276,7 @@
 ]
 },
 {
-"use": "MediaDateFix",
+"use": "MediaDateFix Legacy",
 "url": "https://gitlab.com/srkovnar/mediadatefix-legacy",
 "desc": "Put your photos back in the correct order!",
 "tags": [
@@ -73808,6 +73941,18 @@
 "use": "PixelFx",
 "repo": "keshavbhatt/PixelFx",
 "desc": "Photo editor, filters and presets",
+"tags": [
+"desktop"
+],
+"cat": "grafik",
+"src": [
+"flathub"
+]
+},
+{
+"use": "Pixelitor",
+"repo": "lbalazscs/Pixelitor",
+"desc": "Open source image editor",
 "tags": [
 "desktop"
 ],
@@ -77364,6 +77509,18 @@
 "f-droid"
 ],
 "desc_tr": "Fotoğraf ve videoları şifreli gizli kasada sakla. Galeri kilidi, Photo Lock."
+},
+{
+"use": "PIA",
+"repo": "LINCnil/pia",
+"desc": "Conduct GDPR data protection impact assessments",
+"tags": [
+"desktop"
+],
+"cat": "guvenlik",
+"src": [
+"flathub"
+]
 },
 {
 "use": "Picocrypt",
@@ -81110,6 +81267,18 @@
 ]
 },
 {
+"use": "Oracle of Mary",
+"repo": "fkim532-a11y/OracleDeMarie",
+"desc": "Daily spiritual guidance by the Virgin Mary — 33 cards, prayers, journal.",
+"tags": [
+"mobile"
+],
+"cat": "health",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "ORing - Reminder",
 "repo": "lubenard/oRing_Reminder",
 "desc": "Oring-Reminder is a thermal contraception manager",
@@ -81706,7 +81875,7 @@
 {
 "use": "Stepsy: Step Counter",
 "repo": "nvllz/stepsy",
-"desc": "Your lightweight step counting buddy",
+"desc": "Lightweight step counting app",
 "tags": [
 "mobile"
 ],
@@ -84366,6 +84535,18 @@
 "use": "Prav",
 "url": "https://codeberg.org/prav/prav",
 "desc": "Messaging for everyone, delivering privacy and freedom (powered by XMPP)!",
+"tags": [
+"mobile"
+],
+"cat": "iletisim",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "PsstPsst",
+"repo": "codytseng/psstpsst",
+"desc": "Decentralized, end-to-end encrypted messaging",
 "tags": [
 "mobile"
 ],
@@ -87900,6 +88081,18 @@
 ]
 },
 {
+"use": "Caravella: Split Expenses",
+"repo": "calca/caravella",
+"desc": "Split group expenses and see who owes whom — private, offline, open source",
+"tags": [
+"mobile"
+],
+"cat": "is",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Carburoid",
 "repo": "vokimon/carburoid",
 "desc": "Find gas stations by price and distance in Spain, France and Portugal.",
@@ -90086,9 +90279,9 @@
 ]
 },
 {
-"use": "Piggsy",
+"use": "Piggsy: Save money",
 "repo": "nvllz/piggsy",
-"desc": "Piggy banks for tracking your goals",
+"desc": "Save money on your terms, without pressure",
 "tags": [
 "mobile"
 ],
@@ -90282,7 +90475,7 @@
 {
 "use": "RapidSplit",
 "repo": "hantig-code/RapidSplit",
-"desc": "Split trip costs fairly: per leg, not flat. Offline, no account needed.",
+"desc": "Split trip costs fairly, leg by leg – not one flat share. Offline, no account.",
 "tags": [
 "mobile"
 ],
@@ -92138,6 +92331,18 @@
 "use": "macmon",
 "repo": "vladkens/macmon",
 "desc": "Sudoless performance monitoring for Apple Silicon processors",
+"tags": [
+"cli"
+],
+"cat": "izleme",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "macpow",
+"repo": "k06a/macpow",
+"desc": "Real-time power consumption monitor for Apple Silicon Macs",
 "tags": [
 "cli"
 ],
@@ -95982,7 +96187,7 @@
 {
 "use": "Micro REPL",
 "repo": "micro-repl/micro-repl",
-"desc": "MicroPython IDE",
+"desc": "MicroPython IDE: live REPL, file explorer and code editor for your USB board",
 "tags": [
 "mobile"
 ],
@@ -105493,7 +105698,7 @@
 {
 "use": "Beaver Notes",
 "repo": "Beaver-Notes/Beaver-Notes",
-"desc": "Private note taking app",
+"desc": "The local-first open-source Workspace for people and teams",
 "tags": [
 "desktop"
 ],
@@ -108445,7 +108650,7 @@
 {
 "use": "Shiori",
 "repo": "DesarrolloAntonio/Shiori-Android-Client",
-"desc": "Client for your self-hosted Shiori bookmarks. Save from any app, read offline.",
+"desc": "Requires your own Shiori server. Save links from any app and read offline.",
 "tags": [
 "mobile"
 ],
@@ -111217,6 +111422,18 @@
 ]
 },
 {
+"use": "NAPS2",
+"repo": "cyanfish/naps2",
+"desc": "Scan documents to PDF and more",
+"tags": [
+"desktop"
+],
+"cat": "ofis",
+"src": [
+"flathub"
+]
+},
+{
 "use": "Neo2 External Keyboard",
 "repo": "Viatorus/neo2-external-keyboard",
 "desc": "Supports the Neo2-Layout when using a physical keyboard.",
@@ -113415,6 +113632,18 @@
 ]
 },
 {
+"use": "Counting Edge: Card Counter",
+"repo": "vectorlogic-dev/card-counter",
+"desc": "Blackjack card-counting trainer: 7 systems, true count, strategy chart, drills",
+"tags": [
+"mobile"
+],
+"cat": "oyun",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Cutecom",
 "url": "https://gitlab.com/cutecom/cutecom",
 "desc": "Graphical serial terminal",
@@ -113752,6 +113981,18 @@
 "cat": "oyun",
 "src": [
 "f-droid"
+]
+},
+{
+"use": "Hatari",
+"url": "https://framagit.org/hatari/hatari",
+"desc": "Atari ST/STE/TT/Falcon emulator",
+"tags": [
+"desktop"
+],
+"cat": "oyun",
+"src": [
+"flathub"
 ]
 },
 {
@@ -122296,7 +122537,7 @@
 {
 "use": "Vulcan",
 "repo": "krishnanunnir/vulcan-launcher",
-"desc": "A full-featured home screen with no internet access, ads or trackers",
+"desc": "A full home screen in half a megabyte, with no internet access or trackers",
 "tags": [
 "mobile"
 ],
@@ -123491,7 +123732,7 @@
 {
 "use": "GTasks",
 "repo": "rafatosta/gtasks",
-"desc": "Organize your tasks, locally and with Google",
+"desc": "Organize local and Google tasks",
 "tags": [
 "desktop"
 ],
@@ -126540,6 +126781,19 @@
 ]
 },
 {
+"use": "Kiwix",
+"repo": "kiwix/kiwix-android",
+"desc": "Offline Wikipedia reader",
+"tags": [
+"mobile"
+],
+"cat": "reading",
+"src": [
+"f-droid"
+],
+"desc_tr": "Çevrimdışı Wikipedia okuyucu"
+},
+{
 "use": "kiwix-serve",
 "repo": "kiwix/kiwix-tools",
 "desc": "HTTP daemon for serving wikis from ZIM files.",
@@ -128104,6 +128358,18 @@
 "use": "Wikisource Reader",
 "repo": "cis-india/Wikisource-Reader",
 "desc": "Access public domain and freely licensed works from the Wikisource project.",
+"tags": [
+"mobile"
+],
+"cat": "reading",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Word Hunter Pocket",
+"repo": "Ironship/WordHunter",
+"desc": "Read texts, save vocabulary, and review words with spaced repetition",
 "tags": [
 "mobile"
 ],
@@ -134076,7 +134342,7 @@
 {
 "use": "Circadian Display",
 "repo": "tomar-mohit/circadian-display",
-"desc": "Adaptive screen warmth and dimming curves for better evening comfort and sleep.",
+"desc": "Adaptive screen warmth and dimming curves for better evening comfort.",
 "tags": [
 "mobile"
 ],
@@ -147403,6 +147669,18 @@
 "desc_tr": "Android için Material 3 YouTube Müzik istemcisi"
 },
 {
+"use": "Sakuro",
+"repo": "LinDevHard/sakuro",
+"desc": "Local video player with real-time, configurable upscaling",
+"tags": [
+"mobile"
+],
+"cat": "video",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Seenema: Movie Tracker",
 "repo": "Sitavi/Seenema-movie-tracker",
 "desc": "Track and rate the films and series you have watched. No account, no ads.",
@@ -147527,7 +147805,7 @@
 {
 "use": "SponsorCut",
 "repo": "Guy-Steiff/SponsorCut",
-"desc": "Remove sponsor segments from local video and audio files using SponsorBlock.",
+"desc": "Remove unwanted segments from local video and audio files, with optional segment",
 "tags": [
 "mobile"
 ],
@@ -148902,18 +149180,6 @@
 "cat": "yerel",
 "src": [
 "f-droid"
-]
-},
-{
-"use": "OmegaT",
-"repo": "omegat-org/omegat",
-"desc": "A simple, open-source translation memory manager and CAT tool",
-"tags": [
-"desktop"
-],
-"cat": "yerel",
-"src": [
-"flathub"
 ]
 },
 {

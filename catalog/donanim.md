@@ -7,11 +7,11 @@
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
 | [**LibrePods**](https://github.com/librepods-org/librepods) ★ | AirPods noise control, ear detection and battery on Android and Linux. | AirPods (Apple-only features) | 31k | GPL-3.0 | `Mob` `D` `RE` |
-| [**G-Helper**](https://github.com/seerge/g-helper) ★ | Lightweight control for ASUS laptops: power modes, fans, GPU, RGB (Windows). | ASUS Armoury Crate | 16.2k | GPL-3.0 | `D` `RE` |
+| [**G-Helper**](https://github.com/seerge/g-helper) ★ | Lightweight control for ASUS laptops: power modes, fans, GPU, RGB (Windows). | ASUS Armoury Crate | 16.3k | GPL-3.0 | `D` `RE` |
 | [**mac-precision-touchpad**](https://github.com/imbushuo/mac-precision-touchpad) ★ | Windows Precision Touchpad driver for Apple trackpads. | Apple Magic Trackpad (Boot Camp driver) | 10.5k | Other | `D` `RE` |
 | [**Valetudo**](https://github.com/Hypfer/Valetudo) ★ | Cloud-free local control for robot vacuums. | Xiaomi Home, Roborock, Dreame cloud apps | 10.1k | Apache-2.0 | `SH` `W` `RE` |
 | [**Solaar**](https://github.com/pwr-Solaar/Solaar) ★ | Pairing, battery and settings for Logitech Unifying/Bolt devices. | Logitech G Hub, Logitech Options+ | 9.6k | GPL-2.0 | `D` `RE` |
-| [**linux-surface**](https://github.com/linux-surface/linux-surface) ★ | Linux kernel with touch, pen and camera support for Surface devices. | Microsoft Surface (Windows-only drivers) | 7.9k | — | `CLI` `RE` |
+| [**linux-surface**](https://github.com/linux-surface/linux-surface) ★ | Linux kernel with touch, pen and camera support for Surface devices. | Microsoft Surface (Windows-only drivers) | 8k | — | `CLI` `RE` |
 | [**Piper**](https://github.com/libratbag/piper) ★ | Configure gaming mice: DPI, buttons, LEDs (libratbag). | Logitech G Hub, Razer Synapse (mice) | 6.1k | GPL-2.0 | `D` `RE` |
 | [**GalaxyBudsClient**](https://github.com/timschneeb/GalaxyBudsClient) ★ | Galaxy Buds settings and firmware features on desktop. | Samsung Galaxy Wearable | 5.4k | GPL-3.0 | `D` `RE` |
 | [**OpenRazer**](https://github.com/openrazer/openrazer) ★ | Linux drivers and daemon for Razer peripherals. | Razer Synapse | 4.6k | GPL-2.0 | `D` `CLI` `RE` |

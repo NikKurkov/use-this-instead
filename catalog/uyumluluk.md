@@ -22,6 +22,6 @@
 | [**LibreDWG**](https://github.com/LibreDWG/libredwg) ★ | Library and tools to read and write AutoCAD DWG files. | ODA / Teigha DWG SDK | 1.7k | GPL-3.0 | `CLI` `RE` |
 | [**mdbtools**](https://github.com/mdbtools/mdbtools) ★ | Read and export Access databases without Access. | Microsoft Access (reading .mdb) | 1.2k | GPL-2.0 | `CLI` `RE` |
 | [**Samba**](https://github.com/samba-team/samba) ★ | SMB file and print sharing plus an Active Directory domain controller. | Windows Server (file sharing, Active Directory) | 1.2k | GPL-3.0 | `SH` `RE` |
-| [**DavMail**](https://github.com/mguessan/davmail) ★ | Gateway that lets any IMAP/CalDAV client talk to Exchange and Office 365. | Microsoft Outlook (for Exchange) | 780 | GPL-2.0 | `D` `CLI` `RE` |
+| [**DavMail**](https://github.com/mguessan/davmail) ★ | Gateway that lets any IMAP/CalDAV client talk to Exchange and Office 365. | Microsoft Outlook (for Exchange) | 781 | GPL-2.0 | `D` `CLI` `RE` |
 
 ★ hand-picked entry. Sources: curated list, awesome-selfhosted, Flathub, F-Droid, Homebrew ([NOTICE](../NOTICE.md)).

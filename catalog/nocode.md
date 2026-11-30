@@ -6,13 +6,13 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**n8n**](https://github.com/n8n-io/n8n) ★ | Workflow automation with 400+ integrations and code steps. | Zapier, Make | 212.3k | Other | `SH` `W` |
-| [**NocoDB**](https://github.com/nocodb/nocodb) ★ | Turns any database into a smart spreadsheet. | Airtable | 65.6k | Other | `SH` `W` |
+| [**n8n**](https://github.com/n8n-io/n8n) ★ | Workflow automation with 400+ integrations and code steps. | Zapier, Make | 212.6k | Other | `SH` `W` |
+| [**NocoDB**](https://github.com/nocodb/nocodb) ★ | Turns any database into a smart spreadsheet. | Airtable | 65.7k | Other | `SH` `W` |
 | [**Huginn**](https://github.com/huginn/huginn) ★ | Agents that watch for events and act on them. | IFTTT | 50.7k | MIT | `SH` `W` |
-| [**Apache Airflow**](https://github.com/apache/airflow) | Platform to programmatically author, schedule, and monitor workflows. | — | 47.7k | Apache-2.0 | `SH` |
-| [**Appsmith**](https://github.com/appsmithorg/appsmith) ★ | Drag-and-drop internal tools and admin panels. | Retool | 41.3k | Apache-2.0 | `SH` `W` |
+| [**Apache Airflow**](https://github.com/apache/airflow) | Platform to programmatically author, schedule, and monitor workflows. | — | 47.8k | Apache-2.0 | `SH` |
 | [**ToolJet**](https://github.com/ToolJet/ToolJet) ★ | Low-code internal app platform. | Retool | 41.3k | AGPL-3.0 | `SH` `W` |
-| [**Directus**](https://github.com/directus/directus) ★ | Instant API and admin panel for any SQL database. | Bubble | 38.7k | Other | `SH` `W` |
+| [**Appsmith**](https://github.com/appsmithorg/appsmith) ★ | Drag-and-drop internal tools and admin panels. | Retool | 41.3k | Apache-2.0 | `SH` `W` |
+| [**Directus**](https://github.com/directus/directus) ★ | Instant API and admin panel for any SQL database. | Bubble | 38.8k | Other | `SH` `W` |
 | [**changedetection.io**](https://github.com/dgtlmoon/changedetection.io) | Stay up-to-date with web-site content changes. | — | 36.1k | Apache-2.0 | `SH` |
 | [**selenium-server**](https://github.com/SeleniumHQ/selenium) | Browser automation for testing purposes | — | 34.6k | Apache-2.0 | `CLI` |
 | [**Kestra**](https://github.com/kestra-io/kestra) ★ | Declarative workflow orchestration. | Temporal Cloud | 30.4k | Apache-2.0 | `SH` `W` |
@@ -43,26 +43,26 @@
 | [**Usertour**](https://github.com/usertour/usertour) | User onboarding platform allowing you to create in-app product tours, checklists, and surveys in minutes effortlessly. | — | 2.3k | Other | `SH` |
 | [**Bracket**](https://github.com/evroon/bracket) | Flexible tournament system to build a tournament setup, add teams, schedule matches, keep track of scores and present ranking live to the public. | — | 1.8k | AGPL-3.0 | `SH` |
 | [**Fredy**](https://github.com/orangecoding/fredy) | Searches for new apartments, houses, and flats in Germany on platforms like ImmoScout24, Immowelt, and others, and instantly delivers the results to you via Slack, Telegram, and more. | — | 1.7k | Apache-2.0 | `SH` |
-| [**µTask**](https://github.com/ovh/utask) | Automation engine that models and executes business processes declared in yaml. | — | 1.4k | BSD-3-Clause | `SH` |
 | [**Cronmaster**](https://github.com/fccview/cronmaster) | Cronjob management UI with human readable syntax, live logging and log history for your cronjobs. | — | 1.4k | AGPL-3.0 | `SH` |
+| [**µTask**](https://github.com/ovh/utask) | Automation engine that models and executes business processes declared in yaml. | — | 1.4k | BSD-3-Clause | `SH` |
 | [**eslint_d**](https://github.com/mantoni/eslint_d.js) | Speed up eslint to accelerate your development workflow | — | 1.2k | MIT | `CLI` |
 | [**cromwell**](https://github.com/broadinstitute/cromwell) | Workflow Execution Engine using Workflow Description Language | — | 1.1k | BSD-3-Clause | `CLI` |
 | [**docassemble**](https://github.com/jhpyle/docassemble) | System for guided interviews and document assembly, based on Python, YAML, and Markdown. | — | 1k | MIT | `SH` |
-| [**ChiefOnboarding**](https://github.com/chiefonboarding/ChiefOnboarding) | Employee onboarding platform that allows you to provision user accounts and create sequences with todo items, resources, text/email/Slack messages, and more! Available as a web portal and Slack bot. | — | 941 | AGPL-3.0 | `SH` |
-| [**bitrise**](https://github.com/bitrise-io/bitrise) | Command-line automation tool | — | 902 | MIT | `CLI` |
+| [**ChiefOnboarding**](https://github.com/chiefonboarding/ChiefOnboarding) | Employee onboarding platform that allows you to provision user accounts and create sequences with todo items, resources, text/email/Slack messages, and more! Available as a web portal and Slack bot. | — | 942 | AGPL-3.0 | `SH` |
+| [**bitrise**](https://github.com/bitrise-io/bitrise) | Command-line automation tool | — | 903 | MIT | `CLI` |
 | [**HandBrake Web**](https://github.com/TheNickOfTime/handbrake-web) | Use one or more instances of HandBrake video transcoder on a headless device via a web interface. | — | 812 | AGPL-3.0 | `SH` |
-| [**claudekit**](https://github.com/carlrannaberg/claudekit) | Intelligent guardrails and workflow automation for Claude Code | — | 762 | MIT | `CLI` |
-| [**Kibitzr**](https://github.com/kibitzr/kibitzr) | Lightweight personal web assistant with powerful integrations. | — | 721 | MIT | `SH` |
+| [**claudekit**](https://github.com/carlrannaberg/claudekit) | Intelligent guardrails and workflow automation for Claude Code | — | 763 | MIT | `CLI` |
+| [**Kibitzr**](https://github.com/kibitzr/kibitzr) | Lightweight personal web assistant with powerful integrations. | — | 720 | MIT | `SH` |
 | [**gocron**](https://github.com/flohoss/gocron) | Task scheduler that allows users to specify recurring jobs via a simple YAML configuration file. | — | 629 | MIT | `SH` |
-| [**Network Survey**](https://github.com/christianrowlands/android-network-survey) | Survey cellular, Wi-Fi, Bluetooth and GNSS, then log, stream or upload the data | — | 600 | Apache-2.0 | `Mob` |
+| [**Network Survey**](https://github.com/christianrowlands/android-network-survey) | Survey cellular, Wi-Fi, Bluetooth and GNSS, then log, stream or upload the data | — | 599 | Apache-2.0 | `Mob` |
 | [**flavours**](https://github.com/Misterio77/flavours) | Easy to use base16 scheme manager that integrates with any workflow | — | 586 | MIT | `CLI` |
 | [**hitobito**](https://github.com/hitobito/hitobito) | Manage complex group hierarchies with members, events and a lot more. | — | 485 | AGPL-3.0 | `SH` |
-| [**CrossMacro**](https://github.com/alper-han/CrossMacro) | Mouse and keyboard macro automation | — | 480 | GPL-3.0 | `D` |
+| [**CrossMacro**](https://github.com/alper-han/CrossMacro) | Mouse and keyboard macro automation | — | 482 | GPL-3.0 | `D` |
 | [**gathio**](https://github.com/lowercasename/gathio) | Self-destructing, shareable, no-registration event pages. | — | 467 | GPL-3.0 | `SH` |
-| [**ClearFlask**](https://github.com/clearflask/clearflask) | Community-feedback tool for managing incoming feedback and prioritizing a public roadmap. | Canny, UserVoice, Upvoty | 452 | Apache-2.0 | `SH` |
+| [**ClearFlask**](https://github.com/clearflask/clearflask) | Community-feedback tool for managing incoming feedback and prioritizing a public roadmap. | Canny, UserVoice, Upvoty | 453 | Apache-2.0 | `SH` |
 | [**Christmas Community**](https://github.com/Wingysam/Christmas-Community) | Create a simple place for your entire family to use to find gifts that people want, and to avoid double-gifting. | — | 425 | AGPL-3.0 | `SH` |
 | [**bgpq4**](https://github.com/bgp/bgpq4) | BGP filtering automation for Cisco, Juniper, BIRD and OpenBGPD routers | — | 421 | BSD-2-Clause | `CLI` |
-| [**HomeButler**](https://github.com/Higangssh/homebutler) | Installs and manages a curated catalog of applications via Docker Compose, maps containers and exposed ports, verifies backups restore, and reports what changed since the last run with CLI, JSON, web and MCP interfaces. | — | 409 | MIT | `SH` |
+| [**HomeButler**](https://github.com/Higangssh/homebutler) | Installs and manages a curated catalog of applications via Docker Compose, maps containers and exposed ports, verifies backups restore, and reports what changed since the last run with CLI, JSON, web and MCP interfaces. | — | 412 | MIT | `SH` |
 | [**bgpq3**](https://github.com/snar/bgpq3) | BGP filtering automation for Cisco, Juniper, BIRD and OpenBGPD routers | — | 379 | BSD-2-Clause | `CLI` |
 | [**flowctl**](https://github.com/cvhariharan/flowctl) | Self-service workflow execution platform with approvals, remote execution and scheduling. | — | 354 | Apache-2.0 | `SH` |
 | [**Bitpoll**](https://github.com/fsinfuhh/Bitpoll) | Conduct polls about dates, times or general questions. | — | 321 | GPL-3.0 | `SH` |
@@ -72,11 +72,11 @@
 | [**IPlan**](https://github.com/iman-salmani/iplan) | Your plan for improving personal life and workflow | — | 136 | GPL-3.0 | `D` |
 | [**Mylar3**](https://github.com/MylarComics/mylar3) | Automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents. | — | 134 | GPL-3.0 | `SH` |
 | [**Revel**](https://github.com/letsrevel/revel-backend) | Community-focused event management and ticketing platform. | — | 122 | MIT | `SH` |
-| [**EventSchedule**](https://github.com/eventschedule/eventschedule) | Share events, sell tickets, and bring communities together. | — | 104 | Other | `SH` |
-| [**NetToggle**](https://github.com/Dhangofa/NetToggle) | 5G network control with custom Quick Settings cycles, shortcuts and automation | — | 88 | GPL-3.0 | `Mob` |
+| [**EventSchedule**](https://github.com/eventschedule/eventschedule) | Share events, sell tickets, and bring communities together. | — | 105 | Other | `SH` |
+| [**NetToggle**](https://github.com/Dhangofa/NetToggle) | 5G network control with custom Quick Settings cycles, shortcuts and automation | — | 90 | GPL-3.0 | `Mob` |
 | [**WiProber**](https://github.com/htechno/WiProber) | Wi-Fi site surveys on floor plans with ESX export | — | 78 | MIT | `Mob` |
 | [**Voki Bot**](https://github.com/vokimon/vokibot) | Android automation tool | — | 28 | AGPL-3.0 | `Mob` |
-| [**Macrion**](https://github.com/vibhor1102/Macrion) | Screen-aware Android automation, independently developed from Klick'r | — | 18 | GPL-3.0 | `Mob` |
+| [**Macrion**](https://github.com/vibhor1102/Macrion) | Screen-aware Android automation, independently developed from Klick'r | — | 20 | GPL-3.0 | `Mob` |
 | [**Splitz**](https://github.com/Dee-Hem/Split-Screen) | Launch paired apps in split screen with Accessibility Service automation. | — | 6 | GPL-3.0 | `Mob` |
 | [**Baserow**](https://gitlab.com/baserow/baserow) ★ | No-code database and application builder. | Airtable | — | — | `SH` `W` |
 | [**Digistorm**](https://codeberg.org/ladigitale/digistorm) | Create collaborative surveys, quizzes, brainstorms, and word clouds (documentation in French). | — | — | — | `SH` |

@@ -22,8 +22,8 @@
 | [**define**](https://github.com/Rican7/define) | Command-line dictionary (thesaurus) app, with access to multiple sources | — | 384 | MIT | `CLI` |
 | [**babelfish**](https://github.com/bouk/babelfish) | Translate bash scripts to fish | — | 262 | MIT | `CLI` |
 | [**Kakugo**](https://github.com/blastrock/kakugo) | Learn Japanese with Kakugo | — | 209 | GPL-3.0 | `Mob` |
-| [**po4a**](https://github.com/mquinson/po4a) | Documentation translation maintenance tool | — | 151 | GPL-2.0 | `CLI` |
-| [**Jiten Japanese Dictionary**](https://github.com/obfusk/jiten) | Japanese dictionary based on jmdict/kanjidic (offline version) | — | 133 | AGPL-3.0 | `Mob` |
+| [**po4a**](https://github.com/mquinson/po4a) | Documentation translation maintenance tool | — | 152 | GPL-2.0 | `CLI` |
+| [**Jiten Japanese Dictionary**](https://github.com/obfusk/jiten) | Japanese dictionary based on jmdict/kanjidic (offline version) | — | 134 | AGPL-3.0 | `Mob` |
 | [**Poet Assistant**](https://github.com/caarmen/poet-assistant) | Dictionary and TTS tools for editing poems | — | 110 | Other | `Mob` |
 | [**Localess**](https://github.com/Lessify/localess) | Powerful translation management and content management system. Manage and translate your website or app content into multiple languages, using AI to translate faster. | — | 75 | MIT | `SH` |
 | [**Words.hk 粵典**](https://github.com/AlienKevin/wordshk_app) | A Cantonese Dictionary for Everyone | — | 65 | MIT | `Mob` |

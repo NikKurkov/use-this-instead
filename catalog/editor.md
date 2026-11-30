@@ -6,10 +6,10 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Neovim**](https://github.com/neovim/neovim) ★ | Modern Vim, extensible with Lua. | Sublime Text, Vim | 103.9k | Other | `CLI` |
-| [**Ghidra**](https://github.com/NationalSecurityAgency/ghidra) | Ghidra Reverse Engineering Suite | — | 101.5k | Apache-2.0 | `CLI` `D` |
-| [**Zed**](https://github.com/zed-industries/zed) ★ | GPU-accelerated collaborative editor written in Rust. | Sublime Text, VS Code | 95.9k | Other | `D` |
-| [**lazygit**](https://github.com/jesseduffield/lazygit) ★ | Git UI in the terminal. | GitKraken, Sourcetree | 84.1k | MIT | `CLI` |
+| [**Neovim**](https://github.com/neovim/neovim) ★ | Modern Vim, extensible with Lua. | Sublime Text, Vim | 104k | Other | `CLI` |
+| [**Ghidra**](https://github.com/NationalSecurityAgency/ghidra) | Ghidra Reverse Engineering Suite | — | 101.8k | Apache-2.0 | `CLI` `D` |
+| [**Zed**](https://github.com/zed-industries/zed) ★ | GPU-accelerated collaborative editor written in Rust. | Sublime Text, VS Code | 96.1k | Other | `D` |
+| [**lazygit**](https://github.com/jesseduffield/lazygit) ★ | Git UI in the terminal. | GitKraken, Sourcetree | 84.2k | MIT | `CLI` |
 | [**Hoppscotch**](https://github.com/hoppscotch/hoppscotch) ★ | Fast API client in the browser: REST, GraphQL, WebSocket. | Postman, Insomnia | 81k | MIT | `W` `D` `SH` |
 | [**code-server**](https://github.com/coder/code-server) ★ | VS Code in the browser on your own server. | GitHub Codespaces | 80k | MIT | `W` `SH` |
 | [**Ghostty**](https://github.com/ghostty-org/ghostty) ★ | Fast terminal emulator with a native UI. | Warp | 64.6k | MIT | `D` |
@@ -17,10 +17,10 @@
 | [**DBeaver**](https://github.com/dbeaver/dbeaver) ★ | Universal SQL client for every database. | DataGrip, TablePlus, Navicat | 52.6k | Apache-2.0 | `D` |
 | [**JADX**](https://github.com/skylot/jadx) | Dex to Java decompiler | — | 52.1k | Apache-2.0 | `CLI` `D` |
 | [**nlohmann-json**](https://github.com/nlohmann/json) | JSON for modern C++ | — | 51k | MIT | `CLI` |
-| [**Bruno**](https://github.com/usebruno/bruno) ★ | Offline API client that keeps collections as plain text in git. | Postman | 48.6k | MIT | `D` |
+| [**Bruno**](https://github.com/usebruno/bruno) ★ | Offline API client that keeps collections as plain text in git. | Postman | 48.7k | MIT | `D` |
 | [**Helix**](https://github.com/helix-editor/helix) ★ | Modal editor with built-in LSP and tree-sitter, zero config. | Sublime Text | 47.1k | MPL-2.0 | `CLI` |
+| [**Kazumi**](https://github.com/Predidit/Kazumi) | Watch Animes online with danmaku support | — | 44.8k | GPL-3.0 | `D` `Mob` |
 | [**Kong**](https://github.com/Kong/kong) | Microservice API Gateway and Platform. | — | 44.4k | Apache-2.0 | `SH` |
-| [**Kazumi**](https://github.com/Predidit/Kazumi) | Watch Animes online with danmaku support | — | 44.3k | GPL-3.0 | `D` `Mob` |
 | [**IT Tools**](https://github.com/CorentinTh/it-tools) ★ | 80+ developer utilities in the browser. | DevUtils | 41.4k | GPL-3.0 | `W` `SH` |
 | [**Vim**](https://github.com/vim/vim) | The ubiquitous text editor | — | 41.3k | Vim | `CLI` `D` |
 | [**Halo**](https://github.com/halo-dev/halo) | Powerful and easy-to-use website building tool (documentation in Chinese). | — | 40.4k | GPL-3.0 | `SH` |
@@ -29,19 +29,19 @@
 | [**Lapce**](https://github.com/lapce/lapce) ★ | Fast modal editor written in Rust. | Sublime Text | 39.1k | Apache-2.0 | `D` |
 | [**HTTPie**](https://github.com/httpie/cli) ★ | Human-friendly HTTP command-line client. | Postman (CLI) | 38.8k | BSD-3-Clause | `CLI` |
 | [**CyberChef**](https://github.com/gchq/CyberChef) ★ | The cyber Swiss army knife for encoding, crypto and data transforms. | Hex Workshop, paid encoding utilities | 36.6k | Apache-2.0 | `W` |
-| [**jq**](https://github.com/jqlang/jq) | Lightweight and flexible command-line JSON processor | — | 36.4k | Other | `CLI` |
+| [**jq**](https://github.com/jqlang/jq) | Lightweight and flexible command-line JSON processor | — | 36.5k | Other | `CLI` |
 | [**kitty**](https://github.com/kovidgoyal/kitty) ★ | Fast, feature-rich GPU terminal. | Warp | 35.9k | GPL-3.0 | `D` |
 | [**Another Redis Desktop Manager**](https://github.com/qishibo/AnotherRedisDesktopManager) ★ | Fast desktop manager for Redis. | Redis Insight, Medis | 34.9k | MIT | `D` |
 | [**VSCodium**](https://github.com/VSCodium/vscodium) ★ | VS Code without Microsoft telemetry and license. | Visual Studio Code (Microsoft build) | 34.3k | MIT | `D` |
 | [**YesPlayMusic**](https://github.com/qier222/YesPlayMusic) | A High Appearance Third-Party Netease CloudMusic Player | — | 33.8k | GPL-3.0 | `D` |
-| [**nuclei**](https://github.com/projectdiscovery/nuclei) | HTTP/DNS scanner configurable via YAML templates | — | 33.4k | MIT | `CLI` |
+| [**nuclei**](https://github.com/projectdiscovery/nuclei) | HTTP/DNS scanner configurable via YAML templates | — | 33.5k | MIT | `CLI` |
 | [**DevToys**](https://github.com/DevToys-app/DevToys) ★ | JSON, Base64, JWT, regex and 30+ developer tools. | DevUtils, Boop | 32.3k | MIT | `D` |
-| [**WezTerm**](https://github.com/wezterm/wezterm) ★ | GPU-accelerated terminal configured in Lua. | iTerm2 Pro, Warp | 29.7k | Other | `D` |
+| [**WezTerm**](https://github.com/wezterm/wezterm) ★ | GPU-accelerated terminal configured in Lua. | iTerm2 Pro, Warp | 29.8k | Other | `D` |
 | [**SRS**](https://github.com/ossrs/srs) | Simple, high efficiency and real-time video server, supports RTMP, WebRTC, HLS, HTTP-FLV and SRT. | — | 29.5k | MIT | `SH` |
 | [**difftastic**](https://github.com/Wilfred/difftastic) | Diff that understands syntax | — | 26.3k | MIT | `CLI` |
 | [**simdjson**](https://github.com/simdjson/simdjson) | SIMD-accelerated C++ JSON parser | — | 24.7k | Apache-2.0 | `CLI` |
 | [**Beekeeper Studio**](https://github.com/beekeeper-studio/beekeeper-studio) ★ | Clean, modern SQL editor. | TablePlus | 23.9k | Other | `D` |
-| [**GitButler**](https://github.com/gitbutlerapp/gitbutler) ★ | Modern git client with virtual branches. | GitKraken, Tower | 22k | Other | `D` |
+| [**GitButler**](https://github.com/gitbutlerapp/gitbutler) ★ | Modern git client with virtual branches. | GitKraken, Tower | 22.1k | Other | `D` |
 | [**IntelliJ IDEA OSS**](https://github.com/JetBrains/intellij-community) | Java and Kotlin IDE | — | 20.8k | Other | `D` |
 | [**Cutter**](https://github.com/rizinorg/cutter) | Free and Open Source Reverse Engineering Platform powered by Rizin and Qt | — | 20.3k | GPL-3.0 | `D` |
 | [**Yaak**](https://github.com/mountain-loop/yaak) ★ | Fast, local-first API client. | Postman | 19.6k | MIT | `D` |
@@ -130,8 +130,8 @@
 | [**GridPlayer**](https://github.com/vzhd1701/gridplayer) | Play videos side-by-side | — | 2.2k | GPL-3.0 | `D` |
 | [**cargo-udeps**](https://github.com/est31/cargo-udeps) | Find unused dependencies in Cargo.toml | — | 2.2k | Other | `CLI` |
 | [**GO Feature Flag**](https://github.com/thomaspoignant/go-feature-flag) | Simple, complete, and lightweight feature flag solution. | LaunchDarkly | 2.1k | MIT | `CLI` `SH` |
-| [**Fusio**](https://github.com/apioo/fusio) | API management platform which helps to build and manage REST APIs. | — | 2.1k | Apache-2.0 | `SH` |
 | [**Friction**](https://github.com/friction2d/friction) | Motion graphics and animation | — | 2.1k | GPL-3.0 | `D` |
+| [**Fusio**](https://github.com/apioo/fusio) | API management platform which helps to build and manage REST APIs. | — | 2.1k | Apache-2.0 | `SH` |
 | [**Ossia score**](https://github.com/ossia/score) | Sequencer for media artists | — | 2.1k | Other | `D` |
 | [**Aegisub**](https://github.com/TypesettingTools/Aegisub) | Create and modify subtitles | — | 2.1k | Other | `D` |
 | [**SongRec**](https://github.com/marin-m/SongRec) | Recognize songs from audio easily | — | 2.1k | GPL-3.0 | `D` |
@@ -149,8 +149,8 @@
 | [**yamlfmt**](https://github.com/google/yamlfmt) | Extensible command-line tool to format YAML files | — | 1.9k | Apache-2.0 | `CLI` |
 | [**rtags**](https://github.com/Andersbakken/rtags) | Source code cross-referencer like ctags with a clang frontend | — | 1.8k | GPL-3.0 | `CLI` |
 | [**pay**](https://github.com/solana-foundation/pay) | HTTP client that automatically handles 402 Payment Required | — | 1.8k | MIT | `CLI` |
-| [**SoapUI Open Source**](https://github.com/SmartBear/soapui) | Testing solution for APIs | — | 1.7k | Other | `D` |
 | [**Speech Note**](https://github.com/mkiol/dsnote) | Notes with offline Speech to Text, Text to Speech and Machine Translation | — | 1.7k | MPL-2.0 | `D` |
+| [**SoapUI Open Source**](https://github.com/SmartBear/soapui) | Testing solution for APIs | — | 1.7k | Other | `D` |
 | [**Pbtk**](https://github.com/marin-m/pbtk) | Reverse engineering Protobuf apps | — | 1.7k | GPL-3.0 | `D` |
 | [**Secluso**](https://github.com/secluso/core) | Private DIY home security camera system for Raspberry Pi, with end-to-end encrypted remote access and mobile apps for live video, alerts, and recording playback. | — | 1.7k | GPL-3.0 | `SH` |
 | [**Jitsi Meet**](https://github.com/jitsi/jitsi-meet-electron) | Jitsi Meet - Secure, Simple and Scalable Video Conferences | — | 1.6k | Apache-2.0 | `D` |
@@ -162,8 +162,8 @@
 | [**oasdiff**](https://github.com/oasdiff/oasdiff) | OpenAPI Diff and Breaking Changes | — | 1.5k | Apache-2.0 | `CLI` |
 | [**APK Explorer & Editor**](https://github.com/apk-editor/APK-Explorer-Editor) | An open-source APK explorer/Editor & Split APK/App bundle Installer for Android! | — | 1.4k | GPL-3.0 | `Mob` |
 | [**expat**](https://github.com/libexpat/libexpat) | XML 1.0 parser | — | 1.4k | MIT | `CLI` |
-| [**massren**](https://github.com/laurent22/massren) | Easily rename multiple files using your text editor | — | 1.4k | — | `CLI` |
 | [**evil-helix**](https://github.com/usagi-flow/evil-helix) | Soft fork of the helix editor | — | 1.4k | MPL-2.0 | `CLI` |
+| [**massren**](https://github.com/laurent22/massren) | Easily rename multiple files using your text editor | — | 1.4k | — | `CLI` |
 | [**xdelta**](https://github.com/jmacd/xdelta) | Binary diff, differential compression tools | — | 1.4k | — | `CLI` |
 | [**Geto**](https://github.com/T31n/Geto) | Apply device settings to your apps. | — | 1.4k | GPL-3.0 | `Mob` |
 | [**jsawk**](https://github.com/micha/jsawk) | Like awk, but for JSON, using JavaScript objects and arrays | — | 1.4k | — | `CLI` |
@@ -173,10 +173,10 @@
 | [**toml11**](https://github.com/ToruNiina/toml11) | TOML for Modern C++ | — | 1.3k | MIT | `CLI` |
 | [**VacuumTube**](https://github.com/shy1132/VacuumTube) | YouTube for TV, on your PC | — | 1.3k | MIT | `D` |
 | [**Materialious**](https://github.com/Materialious/Materialious) | Watch and browse YouTube privately | — | 1.3k | AGPL-3.0 | `D` `Mob` |
-| [**Jreleaser**](https://github.com/jreleaser/jreleaser) | Release projects quickly and easily with JReleaser | — | 1.3k | Apache-2.0 | `CLI` `D` |
+| [**Jreleaser**](https://github.com/jreleaser/jreleaser) | Release projects quickly and easily with JReleaser | — | 1.2k | Apache-2.0 | `CLI` `D` |
 | [**ATrain**](https://github.com/aTrainTranscription/aTrain) | Offline transcription of speech recordings | — | 1.2k | AGPL-3.0 | `D` |
-| [**ghcid**](https://github.com/ndmitchell/ghcid) | Very low feature GHCi based IDE | — | 1.2k | Other | `CLI` |
 | [**Moonfin**](https://github.com/Moonfin-Client/Moonfin-Core) | Media client for self-hosted media servers | — | 1.2k | GPL-3.0 | `D` |
+| [**ghcid**](https://github.com/ndmitchell/ghcid) | Very low feature GHCi based IDE | — | 1.2k | Other | `CLI` |
 | [**asn1c**](https://github.com/vlm/asn1c) | Compile ASN.1 specifications into C source code | — | 1.2k | BSD-2-Clause | `CLI` |
 | [**portable-libyaml**](https://github.com/yaml/libyaml) | YAML Parser | — | 1.2k | MIT | `CLI` |
 | [**xq**](https://github.com/sibprogrammer/xq) | Command-line XML and HTML beautifier and content extractor | — | 1.2k | MIT | `CLI` |
@@ -185,53 +185,53 @@
 | [**jwt-hack**](https://github.com/hahwul/jwt-hack) | JSON Web Token Hack Toolkit | — | 1.1k | MIT | `CLI` |
 | [**generate-json-schema**](https://github.com/Nijikokun/generate-schema) | Generate a JSON Schema from Sample JSON | — | 1.1k | MIT | `CLI` |
 | [**evtx**](https://github.com/omerbenamram/evtx) | Windows XML Event Log parser | — | 985 | Apache-2.0 | `CLI` |
-| [**Clapper**](https://github.com/Rafostar/clapper) | Lean back and enjoy videos | — | 981 | GPL-3.0 | `D` |
+| [**Clapper**](https://github.com/Rafostar/clapper) | Lean back and enjoy videos | — | 982 | GPL-3.0 | `D` |
 | [**Cameractrls**](https://github.com/soyersoyer/cameractrls) | Camera controls for Linux | — | 966 | Other | `D` |
 | [**xcdiff**](https://github.com/bloomberg/xcdiff) | Tool to diff xcodeproj files | — | 961 | Apache-2.0 | `CLI` |
 | [**oj**](https://github.com/ohler55/ojg) | JSON parser and visualization tool | — | 955 | MIT | `CLI` |
 | [**Strix**](https://github.com/eduard256/Strix) | Auto-discovers working stream URLs for IP cameras and generates ready-to-use Frigate and go2rtc configs. | — | 954 | MIT | `SH` |
-| [**tygo**](https://github.com/gzuidhof/tygo) | Generate Typescript types from Golang source code | — | 940 | MIT | `CLI` |
-| [**Bencher**](https://github.com/bencherdev/bencher) | Suite of continuous benchmarking tools designed to catch performance regressions in CI. | — | 936 | Other | `SH` |
+| [**tygo**](https://github.com/gzuidhof/tygo) | Generate Typescript types from Golang source code | — | 941 | MIT | `CLI` |
+| [**Bencher**](https://github.com/bencherdev/bencher) | Suite of continuous benchmarking tools designed to catch performance regressions in CI. | — | 938 | Other | `SH` |
 | [**ydiff**](https://github.com/ymattw/ydiff) | View colored diff with side by side and auto pager support | — | 934 | Other | `CLI` |
-| [**Rapidbay**](https://github.com/hauxir/rapidbay) | Videostreaming service/torrent client that allows searching and playing videos from torrents in the browser or from a Chromecast/AppleTV/Smart TV. | — | 914 | MIT | `SH` |
+| [**Rapidbay**](https://github.com/hauxir/rapidbay) | Videostreaming service/torrent client that allows searching and playing videos from torrents in the browser or from a Chromecast/AppleTV/Smart TV. | — | 915 | MIT | `SH` |
 | [**biodiff**](https://github.com/8051Enthusiast/biodiff) | Hex diff viewer using alignment algorithms from biology | — | 906 | MIT | `CLI` |
-| [**ExpressLRS Configurator**](https://github.com/ExpressLRS/ExpressLRS-Configurator) | Cross platform configuration tool for the ExpressLRS firmware | — | 874 | GPL-3.0 | `D` |
+| [**ExpressLRS Configurator**](https://github.com/ExpressLRS/ExpressLRS-Configurator) | Cross platform configuration tool for the ExpressLRS firmware | — | 875 | GPL-3.0 | `D` |
 | [**Coccinelle**](https://github.com/coccinelle/coccinelle) | Match and transform C code using semantic patches | — | 830 | GPL-2.0 | `D` |
 | [**Gluon Scene Builder**](https://github.com/gluonhq/scenebuilder) | Design JavaFX user interfaces | — | 827 | Other | `D` |
-| [**Godots**](https://github.com/MakovWait/godots) | Godot game engine version manager | — | 817 | MIT | `D` |
+| [**Godots**](https://github.com/MakovWait/godots) | Godot game engine version manager | — | 818 | MIT | `D` |
 | [**vimpager**](https://github.com/rkitover/vimpager) | Use ViM as PAGER | — | 791 | Other | `CLI` |
+| [**vscode-langservers-extracted**](https://github.com/hrsh7th/vscode-langservers-extracted) | Language servers for HTML, CSS, JavaScript, and JSON extracted from vscode | — | 776 | MIT | `CLI` |
 | [**yamale**](https://github.com/23andMe/Yamale) | Schema and validator for YAML | — | 775 | MIT | `CLI` |
-| [**vscode-langservers-extracted**](https://github.com/hrsh7th/vscode-langservers-extracted) | Language servers for HTML, CSS, JavaScript, and JSON extracted from vscode | — | 774 | MIT | `CLI` |
-| [**Cosmic IDE**](https://github.com/Cosmic-Ide/Cosmic-IDE) | A full fledged Java and Kotlin IDE for Android devices. | — | 766 | GPL-3.0 | `Mob` |
-| [**Welle.io**](https://github.com/AlbrechtL/welle.io) | A DAB/DAB+ Software Radio | — | 765 | Other | `D` |
+| [**Cosmic IDE**](https://github.com/Cosmic-Ide/Cosmic-IDE) | A full fledged Java and Kotlin IDE for Android devices. | — | 767 | GPL-3.0 | `Mob` |
+| [**Welle.io**](https://github.com/AlbrechtL/welle.io) | A DAB/DAB+ Software Radio | — | 767 | Other | `D` |
 | [**CPod**](https://github.com/z-------------/CPod) | A simple, beautiful podcast app | — | 764 | Apache-2.0 | `D` |
-| [**ad**](https://github.com/sminez/ad) | Adaptable text editor inspired by vi, kakoune, and acme | — | 753 | MIT | `CLI` |
-| [**Howl**](https://github.com/howl-editor/howl) | Lightweight editor with keyboard-centric minimalistic interface | — | 751 | Other | `D` |
-| [**Hopp**](https://github.com/gethopp/hopp) | Remote pair programming app with low-latency 4K screen sharing, drawing, and remote control, with clients for macOS and Windows. | Tuple, Pop, Drovio | 749 | AGPL-3.0 | `SH` |
-| [**IMSProg**](https://github.com/bigbigmdm/IMSProg) | Reading, writing and erasing EEPROM chips | — | 743 | GPL-3.0 | `D` |
+| [**ad**](https://github.com/sminez/ad) | Adaptable text editor inspired by vi, kakoune, and acme | — | 756 | MIT | `CLI` |
+| [**Howl**](https://github.com/howl-editor/howl) | Lightweight editor with keyboard-centric minimalistic interface | — | 752 | Other | `D` |
+| [**Hopp**](https://github.com/gethopp/hopp) | Remote pair programming app with low-latency 4K screen sharing, drawing, and remote control, with clients for macOS and Windows. | Tuple, Pop, Drovio | 750 | AGPL-3.0 | `SH` |
+| [**IMSProg**](https://github.com/bigbigmdm/IMSProg) | Reading, writing and erasing EEPROM chips | — | 746 | GPL-3.0 | `D` |
 | [**orbiton**](https://github.com/xyproto/orbiton) | Fast and config-free text editor and IDE limited by VT100 | — | 726 | BSD-3-Clause | `CLI` |
 | [**vint**](https://github.com/Vimjas/vint) | Vim script Language Lint | — | 707 | MIT | `CLI` |
-| [**Ecode**](https://github.com/SpartanJ/eepp) | Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance | — | 684 | MIT | `D` |
+| [**Ecode**](https://github.com/SpartanJ/eepp) | Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance | — | 686 | MIT | `D` |
 | [**Atheos**](https://github.com/Atheos/Atheos) | Web-based IDE framework with a small footprint and minimal requirements, continued from Codiad. | — | 680 | — | `SH` |
 | [**fastgron**](https://github.com/adamritter/fastgron) | High-performance JSON to GRON converter | — | 678 | MIT | `CLI` |
 | [**jsongrep**](https://github.com/micahkepe/jsongrep) | Query tool for JSON, YAML, TOML, and other structured formats | — | 678 | MIT | `CLI` |
-| [**Musicpod**](https://github.com/ubuntu-flutter-community/musicpod) | Music, podcast and internet radio player | — | 673 | GPL-3.0 | `D` |
+| [**Musicpod**](https://github.com/ubuntu-flutter-community/musicpod) | Music, podcast and internet radio player | — | 671 | GPL-3.0 | `D` |
 | [**Puddletag**](https://github.com/puddletag/puddletag) | A powerful ID3 tag editor | — | 663 | Other | `D` |
-| [**Coppwr**](https://github.com/dimtpap/coppwr) | Visual, low level PipeWire control | — | 657 | GPL-3.0 | `D` |
+| [**Coppwr**](https://github.com/dimtpap/coppwr) | Visual, low level PipeWire control | — | 658 | GPL-3.0 | `D` |
 | [**SlomoVideo**](https://github.com/slowmoVideo/slowmoVideo) | Create slow-motion videos from your footage | — | 641 | GPL-3.0 | `D` |
 | [**melange**](https://github.com/chainguard-dev/melange) | Build APKs from source code | — | 630 | Apache-2.0 | `CLI` |
-| [**QPrompt**](https://github.com/Cuperino/QPrompt-Teleprompter) | Personal teleprompter software for all video creators | — | 627 | GPL-3.0 | `D` |
+| [**QPrompt**](https://github.com/Cuperino/QPrompt-Teleprompter) | Personal teleprompter software for all video creators | — | 628 | GPL-3.0 | `D` |
 | [**re-flex**](https://github.com/Genivia/RE-flex) | Regex-centric, fast and flexible scanner generator for C++ | — | 604 | BSD-3-Clause | `CLI` |
 | [**Blue Recorder**](https://github.com/xlmnxp/blue-recorder) | A simple screen recorder for Linux desktop. Supports Wayland & Xorg | — | 600 | Other | `D` |
 | [**KDevelop**](https://github.com/KDE/kdevelop) ★ | IDE for C/C++, Python and PHP. | Qt Creator (commercial), CLion | 599 | Other | `D` |
+| [**Tangent**](https://github.com/suchnsuch/Tangent) | Record and connect your thoughts | — | 591 | Apache-2.0 | `D` |
 | [**ne**](https://github.com/vigna/ne) | Text editor based on the POSIX standard | — | 589 | GPL-3.0 | `CLI` |
-| [**Tangent**](https://github.com/suchnsuch/Tangent) | Record and connect your thoughts | — | 589 | Apache-2.0 | `D` |
 | [**cargo-shear**](https://github.com/Boshen/cargo-shear) | Detect and remove unused dependencies from `Cargo.toml` in Rust projects | — | 588 | MIT | `CLI` |
 | [**Para**](https://github.com/erudika/para) | Flexible and modular backend framework/server for object persistence, API development and authentication. | — | 576 | Apache-2.0 | `SH` |
 | [**proof-general**](https://github.com/ProofGeneral/PG) | Emacs-based generic interface for theorem provers | — | 567 | GPL-3.0 | `CLI` |
 | [**vimtutor-sequel**](https://github.com/micahkepe/vimtutor-sequel) | Advanced vimtutor for intermediate vim users | — | 565 | MIT | `CLI` |
 | [**hcledit**](https://github.com/minamijoyo/hcledit) | Command-line editor for HCL | — | 560 | MIT | `CLI` |
-| [**DLT Viewer**](https://github.com/COVESA/dlt-viewer) | Diagnostic Log and Trace Viewer | — | 557 | Other | `D` |
+| [**DLT Viewer**](https://github.com/COVESA/dlt-viewer) | Diagnostic Log and Trace Viewer | — | 558 | Other | `D` |
 | [**WebHook Tester**](https://github.com/tarampampam/webhook-tester) | Powerful tool for testing WebHooks and more. | — | 557 | MIT | `SH` |
 | [**remarshal**](https://github.com/remarshal-project/remarshal) | Convert between TOML, YAML and JSON | — | 554 | MIT | `CLI` |
 | [**jello**](https://github.com/kellyjonbrazil/jello) | Filter JSON and JSON Lines data with Python syntax | — | 535 | MIT | `CLI` |
@@ -240,16 +240,16 @@
 | [**Dev Toolbox**](https://github.com/aleiepure/devtoolbox) | Dev tools at your fingertips | — | 494 | — | `D` |
 | [**nvimpager**](https://github.com/lucc/nvimpager) | Use NeoVim as a pager to view manpages, diffs, etc. | — | 488 | Other | `CLI` |
 | [**hcl2json**](https://github.com/tmccombs/hcl2json) | Convert HCL2 to JSON | — | 480 | Apache-2.0 | `CLI` |
-| [**Nocturne**](https://github.com/Jeffser/Nocturne) | Bring your music library together | — | 466 | GPL-3.0 | `D` |
+| [**Nocturne**](https://github.com/Jeffser/Nocturne) | Bring your music library together | — | 465 | GPL-3.0 | `D` |
 | [**v**](https://github.com/rupa/v) | Z for vim | — | 458 | — | `CLI` |
 | [**create-api**](https://github.com/CreateAPI/CreateAPI) | Delightful code generator for OpenAPI specs | — | 447 | MIT | `CLI` |
 | [**pipe-rename**](https://github.com/marcusbuffett/pipe-rename) | Rename your files using your favorite text editor | — | 440 | MIT | `CLI` |
 | [**Athena**](https://github.com/SebaUbuntu/Athena) | Review your device's information, from hardware to software. | — | 431 | — | `Mob` |
 | [**yh**](https://github.com/andreazorzetto/yh) | YAML syntax highlighter to bring colours where only jq could | — | 426 | Apache-2.0 | `CLI` |
-| [**Darkly**](https://github.com/darkly-art/darkly) | Forbidden Editor for Artists | — | 424 | Other | `D` |
+| [**Darkly**](https://github.com/darkly-art/darkly) | Forbidden Editor for Artists | — | 423 | Other | `D` |
 | [**Multiplex**](https://github.com/pojntfx/multiplex) | Watch torrents with your friends | — | 401 | AGPL-3.0 | `D` |
 | [**SyncTube**](https://github.com/RblSb/SyncTube) | Lightweight and very simple to setup CyTube alternative to watch videos with friends and chat. | — | 399 | MIT | `SH` |
-| [**Rocket**](https://github.com/rocket/rocket) | Rocket Editor | — | 394 | Zlib | `D` |
+| [**Rocket**](https://github.com/rocket/rocket) | Rocket Editor | — | 395 | Zlib | `D` |
 | [**json-fortran**](https://github.com/jacobwilliams/json-fortran) | Fortran 2008 JSON API | — | 384 | Other | `CLI` |
 | [**repren**](https://github.com/jlevy/repren) | Rename anything using powerful regex search and replace | — | 376 | MIT | `CLI` |
 | [**Vimix**](https://github.com/brunoherbelin/vimix) | Video live mixer | — | 371 | GPL-3.0 | `D` |
@@ -259,13 +259,13 @@
 | [**toml-bombadil**](https://github.com/oknozor/toml-bombadil) | Dotfile manager with templating | — | 340 | MIT | `CLI` |
 | [**jsonpp**](https://github.com/jmhodges/jsonpp) | Command-line JSON pretty-printer | — | 334 | MIT | `CLI` |
 | [**editorconfig**](https://github.com/editorconfig/editorconfig-core-c) | Maintain consistent coding style between multiple editors | — | 322 | Other | `CLI` |
-| [**Tagger**](https://github.com/NickvisionApps/Tagger) | Tag your music | — | 319 | MIT | `D` |
+| [**Tagger**](https://github.com/NickvisionApps/Tagger) | Tag your music | — | 320 | MIT | `D` |
 | [**MenuLibre**](https://github.com/bluesabre/menulibre) | An advanced FreeDesktop.org compliant menu editor | — | 313 | GPL-3.0 | `D` |
 | [**QNapi**](https://github.com/QNapi/qnapi) | A software for downloading and automatic matching subtitles to movies | — | 313 | — | `D` |
 | [**Textosaurus**](https://github.com/martinrotter/textosaurus) | Simple cross-platform text editor based on Qt and QScintilla | — | 305 | GPL-3.0 | `D` |
 | [**Markdown Editor**](https://github.com/adeeteya/FlutterMarkdownEditor) | Markdown Editor is an app for easy editing and styling of ".md" files. | — | 302 | MIT | `Mob` |
-| [**Folio**](https://github.com/toolstack/Folio) | Beautiful markdown note-taking app | — | 299 | GPL-3.0 | `D` |
-| [**Intent Intercept**](https://github.com/k3b/intent-intercept) | Dev tool to view inter-app communication | — | 297 | Apache-2.0 | `Mob` |
+| [**Folio**](https://github.com/toolstack/Folio) | Beautiful markdown note-taking app | — | 300 | GPL-3.0 | `D` |
+| [**Intent Intercept**](https://github.com/k3b/intent-intercept) | Dev tool to view inter-app communication | — | 298 | Apache-2.0 | `Mob` |
 | [**cargo-sort**](https://github.com/devinr528/cargo-sort) | Tool to check that your Cargo.toml dependencies are sorted alphabetically | — | 294 | — | `CLI` |
 | [**Whisp**](https://github.com/tanaybhomia/Whisp) | Spatial canvas for capturing fleeting thoughts | — | 292 | GPL-3.0 | `D` |
 | [**Glide**](https://github.com/philn/glide) | Play movies and audio files | — | 290 | MIT | `D` |
@@ -278,23 +278,23 @@
 | [**page**](https://github.com/I60R/page) | Use Neovim as pager | — | 238 | MIT | `CLI` |
 | [**yaml2json**](https://github.com/bronze1man/yaml2json) | Command-line tool convert from YAML to JSON | — | 238 | MIT | `CLI` |
 | [**skylighting**](https://github.com/jgm/skylighting) | Flexible syntax highlighter using KDE XML syntax descriptions | — | 220 | — | `CLI` |
+| [**Quelea**](https://github.com/quelea-projection/Quelea) | Open source projection software for churches | — | 208 | GPL-3.0 | `D` |
 | [**oq**](https://github.com/Blacksmoke16/oq) | Performant, and portable jq wrapper to support formats other than JSON | — | 207 | MIT | `CLI` |
-| [**Quelea**](https://github.com/quelea-projection/Quelea) | Open source projection software for churches | — | 207 | GPL-3.0 | `D` |
 | [**hexcurse**](https://github.com/LonnyGomes/hexcurse) | Ncurses-based console hex editor | — | 204 | Other | `CLI` |
 | [**nvi2**](https://github.com/lichray/nvi2) | Multibyte fork of the nvi editor for BSD | — | 201 | Other | `CLI` |
 | [**cornelis**](https://github.com/agda/cornelis) | Neovim support for Agda | — | 198 | BSD-3-Clause | `CLI` |
-| [**Katvan**](https://github.com/IgKh/katvan) | Editor for Typst files, with a bias for Right-to-Left | — | 190 | GPL-3.0 | `D` |
+| [**Katvan**](https://github.com/IgKh/katvan) | Editor for Typst files, with a bias for Right-to-Left | — | 191 | GPL-3.0 | `D` |
 | [**QXmlEdit**](https://github.com/lbellonda/qxmledit) | XML editor | — | 182 | Other | `D` |
 | [**SysEx Controls**](https://github.com/soyersoyer/sysex-controls) | SysEx Controls for Linux | — | 168 | GPL-3.0 | `D` |
 | [**dex**](https://github.com/tihirvon/dex) | Dextrous text editor | — | 165 | GPL-2.0 | `CLI` |
 | [**Tiramisu**](https://github.com/MrRobotoGit/tiramisu) | BitTorrent engine with a FUSE virtual filesystem that streams torrents live to Plex/Jellyfin without downloading. | Real-Debrid | 165 | Other | `SH` |
 | [**hexapoda**](https://github.com/simonomi/hexapoda) | Colorful modal hex editor | — | 164 | GPL-3.0 | `CLI` |
 | [**OneWare**](https://github.com/one-ware/OneWare) | IDE for Electronics Development | — | 150 | Apache-2.0 | `D` |
+| [**mg**](https://github.com/ibara/mg) | Small Emacs-like editor | — | 147 | — | `CLI` |
 | [**jvgrep**](https://github.com/mattn/jvgrep) | Grep for Japanese users of Vim | — | 146 | — | `CLI` |
-| [**mg**](https://github.com/ibara/mg) | Small Emacs-like editor | — | 146 | — | `CLI` |
 | [**SoulFire**](https://github.com/soulfiremc-com/SoulFireClient) | Advanced Minecraft Bot Tool | — | 142 | AGPL-3.0 | `D` |
-| [**Virtual Surround**](https://github.com/Berny23/virtual-surround-manager) | 3D sound for headphones | — | 140 | MIT | `D` |
-| [**FFaudioConverter**](https://github.com/Bleuzen/FFaudioConverter) | Batch audio converter and effects processor | — | 138 | GPL-3.0 | `D` |
+| [**Virtual Surround**](https://github.com/Berny23/virtual-surround-manager) | 3D sound for headphones | — | 141 | MIT | `D` |
+| [**FFaudioConverter**](https://github.com/Bleuzen/FFaudioConverter) | Batch audio converter and effects processor | — | 139 | GPL-3.0 | `D` |
 | [**Emby Theater**](https://github.com/MediaBrowser/emby-theater-electron) | The open media solution | — | 137 | GPL-2.0 | `D` |
 | [**jove**](https://github.com/jonmacs/jove) | Emacs-style editor with vi-like memory, CPU, and size requirements | — | 137 | Other | `CLI` |
 | [**qp**](https://github.com/f5io/qp) | Command-line (ND)JSON querying | — | 137 | MIT | `CLI` |
@@ -308,34 +308,34 @@
 | [**calabash**](https://github.com/ndw/xmlcalabash1) | XProc (XML Pipeline Language) implementation | — | 111 | — | `CLI` |
 | [**Json List**](https://github.com/SJ14Apps/JsonList) | Previewing JSON from file or url in a user-friendly list format | — | 109 | MIT | `Mob` |
 | [**OnionMedia X**](https://github.com/onionware-github/OnionMedia-X) | Free Media Downloader & Converter | — | 107 | AGPL-3.0 | `D` |
-| [**Simple Clipboard Editor**](https://github.com/TrianguloY/SimpleClipboardEditor) | View, edit or delete the phone clipboard's text with a simple and fast editor. | — | 103 | Other | `Mob` |
+| [**Simple Clipboard Editor**](https://github.com/TrianguloY/SimpleClipboardEditor) | View, edit or delete the phone clipboard's text with a simple and fast editor. | — | 104 | Other | `Mob` |
 | [**Simple Wireplumber GUI**](https://github.com/dyegoaurelio/simple-wireplumber-gui) | A simple GTK4 GUI for PipeWire | — | 103 | GPL-3.0 | `D` |
 | [**toml2json**](https://github.com/woodruffw/toml2json) | Convert TOML to JSON | — | 102 | MIT | `CLI` |
 | [**RelayTV**](https://github.com/mcgeezy/relaytv) | Turns a Linux box connected to a television into a local playback endpoint. Send links from a phone, browse Jellyfin or Emby libraries, play IPTV channels, and drive playback from Home Assistant or HTTP. | Chromecast | 101 | GPL-3.0 | `SH` |
 | [**Spivak**](https://github.com/gyunaev/spivak) | Karaoke player | — | 94 | GPL-3.0 | `D` |
 | [**ired**](https://github.com/radare/ired) | Minimalistic hexadecimal editor designed to be used in scripts | — | 88 | MIT | `CLI` |
-| [**Prism**](https://github.com/CutWire-Studios/Prism) | Trigger and mix live visuals | — | 87 | GPL-3.0 | `D` |
+| [**Prism**](https://github.com/CutWire-Studios/Prism) | Trigger and mix live visuals | — | 88 | GPL-3.0 | `D` |
 | [**Eclipse 4DIAC IDE**](https://github.com/eclipse-4diac/4diac-ide) | An OpenSource IEC 61499 compatible PLC IDE | — | 86 | EPL-2.0 | `D` |
 | [**Liri Text**](https://github.com/lirios/text) | Edit text files | — | 82 | GPL-3.0 | `D` |
 | [**Jupii**](https://github.com/mkiol/Jupii) | Play media on UPnP/DLNA devices | — | 78 | MPL-2.0 | `D` |
-| [**Mini EQ**](https://github.com/bhack/mini-eq) | Tune your sound output | — | 74 | GPL-3.0 | `D` |
-| [**Pulsar**](https://github.com/fuzjajadrowa/Pulsar) | Fast and modern media manager. | — | 74 | GPL-3.0 | `D` |
+| [**Mini EQ**](https://github.com/bhack/mini-eq) | Tune your sound output | — | 75 | GPL-3.0 | `D` |
+| [**Pulsar**](https://github.com/fuzjajadrowa/Pulsar) | Fast and modern media manager. | — | 75 | GPL-3.0 | `D` |
 | [**MAC Editor**](https://github.com/jqssun/android-mac-editor) | Securely edit Wi-Fi MAC address on Android. | — | 72 | AGPL-3.0 | `Mob` |
 | [**Memerist**](https://github.com/vani-tty1/memerist) | A simple and modern meme editor | — | 72 | GPL-3.0 | `D` |
 | [**Ringdroid - Ringtone editor**](https://github.com/althafvly/ringdroid) | An application for creating your own ringtones. | — | 71 | Other | `Mob` |
-| [**Cedilla**](https://github.com/mariinkys/cedilla) | Markdown Text Editor | — | 70 | GPL-3.0 | `D` |
+| [**Cedilla**](https://github.com/mariinkys/cedilla) | Markdown Text Editor | — | 69 | GPL-3.0 | `D` |
 | [**Clustta**](https://github.com/eaxum/clustta-client) | Version control for creative work | — | 69 | AGPL-3.0 | `D` |
 | [**Nanonote**](https://github.com/agateau/nanonote) | A minimalist note taking application. | — | 66 | Other | `D` |
 | [**BinEd**](https://github.com/exbin/bined) | Binary/Hex Editor | — | 64 | Apache-2.0 | `D` |
 | [**CoinKiller**](https://github.com/ExplosBlue/CoinKiller) | A level editor for NSMB2 | — | 64 | GPL-3.0 | `D` |
 | [**cern-ndiff**](https://github.com/MethodicalAcceleratorDesign/MAD-X) | Numerical diff tool | — | 63 | Other | `CLI` |
 | [**ChibiTracker**](https://github.com/reduz/chibitracker) | Portable Impulse Tracker clone | — | 63 | GPL-2.0 | `D` |
+| [**Crosspipe**](https://github.com/dp0sk/crosspipe) | Route audio and video streams | — | 63 | GPL-3.0 | `D` |
 | [**SCANOSS SBOM Workbench**](https://github.com/scanoss/sbom-workbench) | Graphical user interface to scan and audit your source code | — | 63 | Other | `D` |
-| [**Crosspipe**](https://github.com/dp0sk/crosspipe) | Route audio and video streams | — | 61 | GPL-3.0 | `D` |
+| [**ADB Captain**](https://github.com/eatenlamp/adbcaptain) | Run ADB commands on your phone. No root, no PC — via Shizuku. | — | 61 | AGPL-3.0 | `Mob` |
 | [**arabica**](https://github.com/jezhiggins/arabica) | XML toolkit written in C++ | — | 60 | Other | `CLI` |
 | [**Dwarview**](https://github.com/namhyung/dwarview) | DWARF debug information viewer | — | 60 | GPL-2.0 | `D` |
-| [**ADB Captain**](https://github.com/eatenlamp/adbcaptain) | Run ADB commands on your phone. No root, no PC — via Shizuku. | — | 58 | AGPL-3.0 | `Mob` |
-| [**DevQS**](https://github.com/louie-velarde/DevQS) | Quick Settings tiles for developers | — | 58 | MIT | `Mob` |
+| [**DevQS**](https://github.com/louie-velarde/DevQS) | Quick Settings tiles for developers | — | 59 | MIT | `Mob` |
 | [**le**](https://github.com/lavv17/le) | Text editor with block and binary operations | — | 58 | GPL-3.0 | `CLI` |
 | [**Scribl**](https://github.com/jneem/scribl) | Create simple instructional videos | — | 58 | Apache-2.0 | `D` |
 | [**xmq**](https://github.com/libxmq/xmq) | Tool and language to work with xml/html/json | — | 55 | MIT | `CLI` |
@@ -348,7 +348,7 @@
 | [**Jottr**](https://github.com/mfat/jottr) | Simple text and markdown editor mainly intended for writers, journalists and researchers | — | 45 | Other | `D` |
 | [**Mixer**](https://github.com/childishgiant/mixer) | Change the volume of apps | — | 45 | GPL-3.0 | `D` |
 | [**ImageFlow**](https://github.com/GS90/ImageFlow) | Video to animated images | — | 44 | GPL-3.0 | `D` |
-| [**RapidForge**](https://github.com/rapidforge-io/rapidforge) | Lightweight platform for building webhooks, scheduled tasks and pages. Implement your logic with Bash or Lua. | — | 43 | Apache-2.0 | `SH` |
+| [**RapidForge**](https://github.com/rapidforge-io/rapidforge) | Lightweight platform for building webhooks, scheduled tasks and pages. Implement your logic with Bash or Lua. | — | 44 | Apache-2.0 | `SH` |
 | [**GabTag**](https://github.com/lachhebo/gabtag) | An audio tagging tool | — | 42 | GPL-3.0 | `D` |
 | [**Wavbreaker**](https://github.com/thp/wavbreaker) | GUI tool to split WAV, MP2 and MP3 files | — | 39 | GPL-2.0 | `D` |
 | [**Swifty Notes**](https://github.com/makoni/swifty-notes-gtk) | Native GTK markdown notes with preview and automation | — | 36 | MIT | `D` |
@@ -358,7 +358,7 @@
 | [**Hashes**](https://github.com/zefr0x/hashes) | Identify hashing algorithms | — | 29 | GPL-3.0 | `D` |
 | [**Record Apps**](https://github.com/sigmasd/recordapps) | Record audio from individual applications | — | 27 | — | `D` |
 | [**Vibrator**](https://github.com/LukeNeedham/Android-Vibes) | A simple app for starting and stopping the system vibrator | — | 27 | CC0-1.0 | `Mob` |
-| [**Aastro**](https://github.com/voidrunner3074/aastro) | Extensible API Gateway written in Go. | — | 25 | Apache-2.0 | `SH` |
+| [**Aastro**](https://github.com/capricont/aastro) | Extensible API Gateway written in Go. | — | 25 | Apache-2.0 | `SH` |
 | [**Tags**](https://github.com/phastmike/tags) | Color logs based on tags | — | 25 | Other | `D` |
 | [**TTL Editor**](https://github.com/segin/TTLEditor) | Change TTL of networking packets | — | 25 | — | `Mob` |
 | [**Typst IDE**](https://github.com/gnoooo/typst-ide) | Write and preview Typst documents | — | 25 | Other | `D` |
@@ -367,18 +367,18 @@
 | [**Bella**](https://github.com/josephmawa/Bella) | Pick a color from the screen | — | 23 | GPL-3.0 | `D` |
 | [**NeoRegex**](https://github.com/Irineu333/NeoRegex) | Regular expression editor and tester. | — | 23 | GPL-3.0 | `D` |
 | [**BeagleBoard Imager**](https://github.com/beagleboard/bb-imager-rs) | BeagleBoard Imaging Utility | — | 22 | MIT | `D` |
+| [**Bubbles**](https://github.com/gonicus/bubbles) | Lightweight Linux environments | — | 21 | MIT | `D` |
 | [**BPM Detect**](https://github.com/Tatsh/bpmdetect) | Automatic BPM detection tool | — | 20 | GPL-3.0 | `D` |
-| [**Bubbles**](https://github.com/gonicus/bubbles) | Lightweight Linux environments | — | 20 | MIT | `D` |
 | [**FrameExtractor**](https://github.com/nokarin-dev/frameextractor) | Effortless video frame extraction | — | 20 | GPL-3.0 | `D` |
 | [**FuriganaPad**](https://github.com/esrille/furiganapad) | Write Japanese text with Ruby annotations easily | — | 20 | LGPL-2.1 | `D` |
 | [**Text Compare**](https://github.com/josephmawa/TextCompare) | Text snippet comparison | — | 19 | GPL-3.0 | `D` |
 | [**fmdiff**](https://github.com/brunodefraine/fmscripts) | Use FileMerge as a diff command for Subversion and Mercurial | — | 17 | Other | `CLI` |
 | [**JArmEmu**](https://github.com/Dwight-Studio/JArmEmu) | Simple ARMv7 simulator written in Java, intended for educational purpose | — | 17 | GPL-3.0 | `D` |
-| [**Notepadng**](https://github.com/kravich/notepadng) | Notepad++-like editor | — | 17 | GPL-3.0 | `D` |
 | [**Scrib**](https://github.com/stianthaulow/scrib) | A simple text workspace to edit text before pasting somewhere else. | — | 17 | Apache-2.0 | `Mob` |
 | [**UML Class Editor**](https://github.com/NathanielMotus/UmlClassEditor) | Design your app using UML | — | 17 | GPL-3.0 | `Mob` |
+| [**VirtAudio**](https://github.com/sigmasd/virtaudio) | Create virtual microphones from browser audio | — | 17 | MIT | `D` |
 | [**CanIWebView**](https://github.com/WebView-CG/CanIAndroidWebView) | Test your web content with different WebView configurations | — | 16 | Apache-2.0 | `Mob` |
-| [**VirtAudio**](https://github.com/sigmasd/virtaudio) | Create virtual microphones from browser audio | — | 16 | MIT | `D` |
+| [**Notepadng**](https://github.com/kravich/notepadng) | Notepad++-like editor | — | 16 | GPL-3.0 | `D` |
 | [**Crates.io unofficial**](https://github.com/Bertus-W/crates-io-android) | Rust crates.io browsing app | — | 15 | Apache-2.0 | `Mob` |
 | [**Cookie Extractor**](https://github.com/paoloantinori/cookies-extractor) | Extract your own session cookies after a manual login | — | 14 | Apache-2.0 | `Mob` |
 | [**json_spirit**](https://github.com/png85/json_spirit) | C++ JSON parser/generator | — | 14 | MIT | `CLI` |
@@ -410,9 +410,9 @@
 | [**Exchange**](https://github.com/shonebinu/Exchange) | Convert between XML and Blueprint | — | 5 | GPL-3.0 | `D` |
 | [**Hiperthermia**](https://github.com/sergiotarxz/Hiperthermia) | Program your thermal printer | — | 5 | AGPL-3.0 | `D` |
 | [**MDEZ++**](https://github.com/tyleruploads/mdez) | Lightweight Markdown Editor | — | 5 | MIT | `D` |
+| [**SafeScript**](https://github.com/BrainScanMedia/SafeScript) | Organize and manage code snippets | — | 5 | MIT | `D` |
 | [**ldapvi**](https://github.com/ldapvi/ldapvi) | Update LDAP entries with a text editor | — | 4 | — | `CLI` |
 | [**Needly**](https://github.com/lruzicka/needly) | Python Needle Editor for openQA | — | 4 | — | `D` |
-| [**SafeScript**](https://github.com/BrainScanMedia/SafeScript) | Organize and manage code snippets | — | 4 | MIT | `D` |
 | [**Vistava**](https://github.com/bauermaximilian/Vistava) | A no-nonsense media browser | — | 4 | GPL-3.0 | `D` |
 | [**Smart Video Processor**](https://github.com/xfuentes/smart-video-processor) | Organize your movies and shows | — | 3 | GPL-3.0 | `D` |
 | [**Diurnals**](https://github.com/SSS-Says-Snek/diurnals) | Get daily Todoist notifications | — | 2 | MIT | `D` |

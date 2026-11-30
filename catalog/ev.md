@@ -6,11 +6,11 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Home Assistant**](https://github.com/home-assistant/core) ★ | Local home automation with 3,000+ integrations. | SmartThings, Google Home | 92.5k | Apache-2.0 | `SH` `W` `Mob` |
+| [**Home Assistant**](https://github.com/home-assistant/core) ★ | Local home automation with 3,000+ integrations. | SmartThings, Google Home | 92.6k | Apache-2.0 | `SH` `W` `Mob` |
 | [**Reactive Resume**](https://github.com/reactive-resume/reactive-resume) | One-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable and portable. | — | 46.2k | MIT | `SH` |
-| [**Frigate**](https://github.com/blakeblackshear/frigate) ★ | NVR with local AI object detection. | Ring, Nest Cam | 38k | MIT | `SH` `W` |
-| [**CasaOS**](https://github.com/IceWhaleTech/CasaOS) ★ | Simple home cloud UI with an app store. | Unraid | 37.7k | Apache-2.0 | `SH` `W` |
-| [**Homepage**](https://github.com/gethomepage/homepage) ★ | Start page for your services with live status. | Start.me, Momentum | 33.8k | GPL-3.0 | `SH` `W` |
+| [**Frigate**](https://github.com/blakeblackshear/frigate) ★ | NVR with local AI object detection. | Ring, Nest Cam | 38.1k | MIT | `SH` `W` |
+| [**CasaOS**](https://github.com/IceWhaleTech/CasaOS) ★ | Simple home cloud UI with an app store. | Unraid | 37.8k | Apache-2.0 | `SH` `W` |
+| [**Homepage**](https://github.com/gethomepage/homepage) ★ | Start page for your services with live status. | Start.me, Momentum | 33.9k | GPL-3.0 | `SH` `W` |
 | [**Dashy**](https://github.com/lissy93/dashy) | Feature-rich homepage for your homelab, with easy YAML configuration. | — | 27.1k | MIT | `SH` |
 | [**Tasmota**](https://github.com/arendst/Tasmota) ★ | Local firmware for ESP-based smart plugs. | Tuya, Sonoff cloud apps | 25k | GPL-3.0 | `SH` |
 | [**Thingsboard**](https://github.com/thingsboard/thingsboard) | IoT Platform - Device management, data collection, processing and visualization. | — | 22.7k | Other | `SH` |
@@ -53,34 +53,34 @@
 | [**Fess**](https://github.com/codelibs/fess) | Powerful and easily deployable Enterprise Search Server. | — | 1.2k | Apache-2.0 | `SH` |
 | [**OFBiz**](https://github.com/apache/ofbiz-framework) | Enterprise Resource Planning system with a suite of business applications flexible enough to be used across any industry. | — | 1.2k | Apache-2.0 | `SH` |
 | [**Chhoto URL**](https://github.com/SinTan1729/chhoto-url) | Simple, lightning-fast URL shortener with no bloat (fork of simply-shorten). | — | 1k | MIT | `SH` |
-| [**pretalx**](https://github.com/pretalx/pretalx) | Web-based event management, including running a Call for Papers, reviewing submissions, and scheduling talks. Exports and imports for various related tools. | — | 961 | Other | `SH` |
+| [**pretalx**](https://github.com/pretalx/pretalx) | Web-based event management, including running a Call for Papers, reviewing submissions, and scheduling talks. Exports and imports for various related tools. | — | 962 | Other | `SH` |
 | [**osem**](https://github.com/openSUSE/osem) | Event management tailored to free Software conferences. | — | 931 | MIT | `SH` |
-| [**DOMJudge**](https://github.com/DOMjudge/domjudge) | System for running a programming contest, like the ICPC regional and world championship programming contests. | — | 927 | GPL-2.0 | `SH` |
+| [**DOMJudge**](https://github.com/DOMjudge/domjudge) | System for running a programming contest, like the ICPC regional and world championship programming contests. | — | 926 | GPL-2.0 | `SH` |
 | [**DOCAT**](https://github.com/docat-org/docat) | Host your docs. Simple. Versioned. Fancy. | — | 916 | MIT | `SH` |
 | [**Mafl**](https://github.com/hywax/mafl) | Minimalistic flexible homepage. | — | 763 | MIT | `SH` |
-| [**Jelu**](https://github.com/bayang/jelu) | Read and to-read list book tracker. | — | 755 | MIT | `SH` |
+| [**Jelu**](https://github.com/bayang/jelu) | Read and to-read list book tracker. | — | 756 | MIT | `SH` |
 | [**mqttui**](https://github.com/EdJoPaTo/mqttui) | Subscribe to a MQTT Topic or publish something quickly from the terminal | — | 749 | GPL-3.0 | `CLI` |
 | [**Kore**](https://github.com/xbmc/Kore) | Kore, Official Remote for Kodi | — | 735 | Apache-2.0 | `Mob` |
-| [**Wishlist**](https://github.com/cmintey/wishlist) | Wishlist application that you can share with your friends and family. | — | 705 | MIT | `SH` |
+| [**Wishlist**](https://github.com/cmintey/wishlist) | Wishlist application that you can share with your friends and family. | — | 708 | MIT | `SH` |
 | [**OpenHAB**](https://github.com/openhab/openhab-android) | Vendor and technology agnostic open source home automation | — | 654 | EPL-2.0 | `Mob` |
-| [**IR Blaster Remote**](https://github.com/iodn/android-ir-blaster) | Control TVs and more with built-in IR or a compatible USB or audio IR adapter. | — | 637 | GPL-3.0 | `Mob` |
+| [**IR Blaster Remote**](https://github.com/iodn/android-ir-blaster) | Control TVs and more with built-in IR or a compatible USB or audio IR adapter. | — | 641 | GPL-3.0 | `Mob` |
+| [**go-hass-agent**](https://github.com/joshuar/go-hass-agent) | Native Home Assistant agent for desktop/laptop devices | — | 607 | MIT | `CLI` |
 | [**homeassistant-cli**](https://github.com/home-assistant-ecosystem/home-assistant-cli) | Command-line utility for Home Assistant | — | 607 | Other | `CLI` |
-| [**go-hass-agent**](https://github.com/joshuar/go-hass-agent) | Native Home Assistant agent for desktop/laptop devices | — | 606 | MIT | `CLI` |
 | [**wolfmqtt**](https://github.com/wolfSSL/wolfMQTT) | Small, fast, portable MQTT client C implementation | — | 598 | GPL-3.0 | `CLI` |
-| [**Starbase 80**](https://github.com/notclickable-jordan/starbase-80) | Simple homepage with an iPad-style application grid, for mobile and desktop. One JSON configuration file. | — | 564 | MIT | `SH` |
+| [**Starbase 80**](https://github.com/notclickable-jordan/starbase-80) | Simple homepage with an iPad-style application grid, for mobile and desktop. One JSON configuration file. | — | 565 | MIT | `SH` |
 | [**Omeka S**](https://github.com/omeka/omeka-s) | Next-generation web publishing platform for institutions interested in connecting digital cultural heritage collections with other resources online. | — | 536 | GPL-3.0 | `SH` |
-| [**Self Host Blocks**](https://github.com/ibizaman/selfhostblocks) | Modular server management based on NixOS modules and focused on best practices. | — | 521 | AGPL-3.0 | `SH` |
+| [**Self Host Blocks**](https://github.com/ibizaman/selfhostblocks) | Modular server management based on NixOS modules and focused on best practices. | — | 522 | AGPL-3.0 | `SH` |
 | [**LNXlink**](https://github.com/bkbilly/lnxlink) | Manage Linux machine with MQTT | — | 498 | MIT | `D` |
-| [**admidio**](https://github.com/Admidio/admidio) | User management system for websites of organizations and groups. The system has a flexible role model so that it’s possible to reflect the structure and permissions of your organization. | — | 491 | GPL-2.0 | `SH` |
+| [**admidio**](https://github.com/Admidio/admidio) | User management system for websites of organizations and groups. The system has a flexible role model so that it’s possible to reflect the structure and permissions of your organization. | — | 492 | GPL-2.0 | `SH` |
 | [**Operational.co**](https://github.com/operational-co/operational.co) | Receive alerts in a live timeline from your product. | — | 478 | AGPL-3.0 | `SH` |
-| [**Sensor Server**](https://github.com/UmerCodez/SensorServer) | Stream phone's sensors to websocket clients | — | 452 | GPL-3.0 | `Mob` |
-| [**MintHCM**](https://github.com/minthcm/minthcm) | Tool for Human Capital Management based on two popular, well-known business applications SugarCRM Community Edition and SuiteCRM. | — | 440 | AGPL-3.0 | `SH` |
-| [**Home Assistant Assist (Wyoming)**](https://github.com/OHF-Voice/wyoming) ★ | Protocol for a local voice assistant. | Alexa, Siri | 422 | MIT | `SH` |
+| [**Sensor Server**](https://github.com/UmerCodez/SensorServer) | Stream phone's sensors to websocket clients | — | 453 | GPL-3.0 | `Mob` |
+| [**MintHCM**](https://github.com/minthcm/minthcm) | Tool for Human Capital Management based on two popular, well-known business applications SugarCRM Community Edition and SuiteCRM. | — | 441 | AGPL-3.0 | `SH` |
+| [**Home Assistant Assist (Wyoming)**](https://github.com/OHF-Voice/wyoming) ★ | Protocol for a local voice assistant. | Alexa, Siri | 423 | MIT | `SH` |
 | [**xsrv**](https://github.com/nodiscc/xsrv) | Install and manage services/applications on your own server(s). | — | 414 | GPL-3.0 | `SH` |
 | [**Droid Pad**](https://github.com/UmerCodez/DroidPad) | Build control interfaces for WebSocket, Bluetooth/LE, MQTT, TCP & UDP protocols. | — | 398 | GPL-3.0 | `Mob` |
 | [**Collective Access - Providence**](https://github.com/collectiveaccess/providence) | Highly configurable Web-based framework for management, description, and discovery of digital and physical collections supporting a variety of metadata standards, data types, and media formats. | — | 389 | GPL-3.0 | `SH` |
 | [**jetlog**](https://github.com/pbogre/jetlog) | Personal flight tracker and viewer. | — | 353 | GPL-2.0 | `SH` |
-| [**Homepage by tomershvueli**](https://github.com/tomershvueli/homepage) | Simple, standalone PHP page that is your window to your server and the web. | — | 323 | MIT | `SH` |
+| [**Homepage by tomershvueli**](https://github.com/tomershvueli/homepage) | Simple, standalone PHP page that is your window to your server and the web. | — | 324 | MIT | `SH` |
 | [**mosparo**](https://github.com/mosparo/mosparo) | Modern spam protection tool. It replaces other captcha methods with a simple and easy to use spam protection solution. | — | 319 | MIT | `SH` |
 | [**string.is**](https://github.com/recurser/string-is) | Online string toolkit for developers. | — | 308 | AGPL-3.0 | `SH` |
 | [**Butler**](https://github.com/cassidyjames/butler) | Companion for Home Assistant | — | 230 | GPL-3.0 | `D` |
@@ -90,18 +90,18 @@
 | [**portkey**](https://github.com/kodehat/portkey) | Simple web portal that serves as a startup page, displaying a compilation of links and URLs, while also allowing the addition of custom pages, all managed through a single configuration file. | — | 185 | AGPL-3.0 | `SH` |
 | [**RoMote**](https://github.com/wseemann/RoMote) | Roku remote | — | 180 | Apache-2.0 | `Mob` |
 | [**Enhanced Music Controller Lite**](https://github.com/mkulesh/onpc) | Remote controller for Onkyo devices | — | 171 | GPL-3.0 | `Mob` |
-| [**Α-Remote**](https://github.com/Staacks/alpharemote) | Bluetooth remote for Sony Alpha Cameras | — | 154 | GPL-3.0 | `Mob` |
+| [**Α-Remote**](https://github.com/Staacks/alpharemote) | Bluetooth remote for Sony Alpha Cameras | — | 156 | GPL-3.0 | `Mob` |
+| [**Bluetooth Remote**](https://github.com/jqssun/android-bt-remote) | Open-source universal serverless Bluetooth HID remote control for Android. | — | 153 | GPL-3.0 | `Mob` |
 | [**motion.tools (Antragsgrün)**](https://github.com/CatoTH/antragsgruen) | Manage motions and amendments for (political) conventions. | — | 151 | AGPL-3.0 | `SH` |
 | [**Home App \| For Philips Hue, Arduino & more**](https://github.com/Domi04151309/HomeApp) | A little smart home app for Philips Hue, Arduino and other devices | — | 149 | GPL-3.0 | `Mob` |
-| [**Bluetooth Remote**](https://github.com/jqssun/android-bt-remote) | Open-source universal serverless Bluetooth HID remote control for Android. | — | 148 | GPL-3.0 | `Mob` |
 | [**Nimbus**](https://github.com/Turbootzz/Nimbus) | Modern drag-and-drop homelab dashboard with visual editor and simple configuration. | — | 139 | Other | `SH` |
-| [**PairFree**](https://github.com/Omega-Destroyer/PairFree) | One light app for earbuds of many brands. No account, no internet, no tracking | — | 125 | GPL-3.0 | `Mob` |
+| [**PairFree**](https://github.com/Omega-Destroyer/PairFree) | One light app for earbuds of many brands. No account, no internet, no tracking | — | 137 | GPL-3.0 | `Mob` |
 | [**Hubleys**](https://github.com/knrdl/hubleys-dashboard) | Personal dashboards to organize links for multiple users via a central yaml config. | — | 123 | MIT | `SH` |
 | [**bit**](https://github.com/sjdonado/bit) | Fast, lightweight, resource-efficient, compiled URL shortener. | — | 115 | MIT | `SH` |
 | [**Presence Publisher**](https://github.com/ostrya/PresencePublisher) | Regularly publish to an MQTT topic | — | 107 | MIT | `Mob` |
 | [**Compass**](https://github.com/adinhodovic/compass) | Landing page for services, dashboards, and documents, with automatic discovery from sources such as Docker, Kubernetes, and Tailscale. | — | 104 | Apache-2.0 | `SH` |
+| [**Nope Remote**](https://github.com/monuk7735/nope-remote) | Universal IR & Android TV remote control with custom remotes, buttons & macros. | — | 101 | GPL-3.0 | `Mob` |
 | [**Mpv remote**](https://github.com/mcastorina/mpv-remote-app) | Android application to control mpv running on another computer. | — | 99 | GPL-3.0 | `Mob` |
-| [**Nope Remote**](https://github.com/monuk7735/nope-remote) | Universal IR & Android TV remote control with custom remotes, buttons & macros. | — | 99 | GPL-3.0 | `Mob` |
 | [**Dropserver**](https://github.com/teleclimber/Dropserver) | Application platform for your personal web services. | — | 94 | Apache-2.0 | `SH` |
 | [**TaskerHA**](https://github.com/db1996/TaskerHa) | A Tasker plugin to fully integrate Home Assistant into your workflow | — | 89 | MIT | `Mob` |
 | [**BootBoi**](https://github.com/BootBoi/android-app) | Turn on/off your remote machine without leaving your couch! | — | 88 | GPL-3.0 | `Mob` |
@@ -115,9 +115,9 @@
 | [**Sam Remote**](https://github.com/mkg20001/SamRemote) | Simple Wi-Fi remote for Samsung TVs | — | 44 | GPL-3.0 | `Mob` |
 | [**Sensors Sandbox**](https://github.com/mustafa01ali/SensorsSandbox) | Probe available sensors | — | 42 | Apache-2.0 | `Mob` |
 | [**digitemp**](https://github.com/bcl/digitemp) | Read temperature sensors in a 1-Wire net | — | 40 | GPL-2.0 | `CLI` |
+| [**NXT Remote Control**](https://github.com/jfedor2/nxt-remote-control) | Control Lego robots | — | 38 | Apache-2.0 | `Mob` |
 | [**Webthingify**](https://github.com/freaktechnik/Webthingify) | Verwandle dein Android Gerät in ein Web Ding (kompatibel mit Mozilla IoT) | — | 38 | MIT | `Mob` |
 | [**HA Bluetooth Proxy**](https://github.com/kvj/hass_Bluetooth_Proxy_Companion) | Home assistant Bluetooth proxy Companion | — | 37 | MIT | `Mob` |
-| [**NXT Remote Control**](https://github.com/jfedor2/nxt-remote-control) | Control Lego robots | — | 37 | Apache-2.0 | `Mob` |
 | [**Duorem**](https://github.com/fralik/Duorem) | Wake up or shutdown remote computer from your phone/tablet. | — | 34 | — | `Mob` |
 | [**EnigmaDroid**](https://github.com/deprec8/enigmadroid) | The smartest Enigma2 companion for Android. | — | 34 | GPL-3.0 | `Mob` |
 | [**Osram Remote**](https://github.com/TalkingPanda0/osram-remote) | An app to turn your phone into a remote for lights | — | 34 | GPL-2.0 | `Mob` |
@@ -130,7 +130,7 @@
 | [**SSH Remote**](https://github.com/stefansundin/SSHRemote) | Use your smartphone to control your computer or HTPC | — | 15 | GPL-3.0 | `Mob` |
 | [**LHA**](https://github.com/javalikescript/lha) | Light Home Automation application that is fully extensible using Blockly, HTML or Lua. It includes extensions such as ConBee, Philips Hue or Z-Wave JS. | — | 13 | MIT | `SH` |
 | [**Panoramicon**](https://github.com/domob1812/panoramicon) | View 360° spherical panoramas using your device's motion sensors | — | 13 | GPL-3.0 | `Mob` |
-| [**Hoverboard Remote**](https://github.com/hoverboardhavoc/hoverboard-firmware) | Drive and tune vehicles built on hoverboard motor controllers over Bluetooth | — | 9 | GPL-3.0 | `Mob` |
+| [**Hoverboard Remote**](https://github.com/hoverboardhavoc/hoverboard-firmware) | Drive and tune vehicles built on hoverboard motor controllers over Bluetooth | — | 11 | GPL-3.0 | `Mob` |
 | [**Webmote – Remote for LG TV**](https://github.com/canapestudio/webmote) | Control your LG webOS TV from your phone: remote, volume keys, widgets, power. | — | 9 | GPL-3.0 | `Mob` |
 | [**Controller for QLC+**](https://github.com/realevanhughes/qlcplus-mobile-controller) | An Android native 3rd party application for controlling QLC+ v4. | — | 8 | Apache-2.0 | `Mob` |
 | [**Edifier RC10E**](https://github.com/norbicki/Edifier-RC10E) | Unofficial remote control for Edifier R1280DB speakers | — | 8 | GPL-3.0 | `Mob` |
@@ -139,14 +139,14 @@
 | [**Mythmote**](https://github.com/pot8oe/mythmote) | Mythtv frontend control interface. | — | 7 | GPL-2.0 | `Mob` |
 | [**Edifier RC10D1**](https://github.com/norbicki/Edifier-RC10D1) | Unofficial remote control for Edifier R2730DB speakers | — | 6 | GPL-3.0 | `Mob` |
 | [**Kompanion**](https://github.com/adpa1013/kompanion) | Remote control companion for KOReader e-readers | — | 6 | GPL-3.0 | `Mob` |
+| [**MoldQueen**](https://github.com/jrichter24/moldqueen) | Drive Mould King building-block RC toys over Bluetooth | — | 6 | MIT | `Mob` |
 | [**Pearlnode**](https://github.com/vandah/pearlnode) | Control Shelly smart home devices on your local network. No cloud, no account. | — | 6 | MIT | `Mob` |
 | [**FullScreendy**](https://github.com/Glenn-Dandy/fullscreendy) | Fullscreen kiosk browser for wall tablets, tied into FHEM over MQTT | — | 5 | MIT | `Mob` |
-| [**MoldQueen**](https://github.com/jrichter24/moldqueen) | Drive Mould King building-block RC toys over Bluetooth | — | 5 | MIT | `Mob` |
 | [**Z2M Dash**](https://github.com/evilbunny2008/Z2mDash) | A Zigbee2MQTT dashboard that talks directly to your own MQTT broker | — | 5 | Unlicense | `Mob` |
+| [**Firehose Remote**](https://github.com/AustrianCanvasSociety/firehose-remote) | Fire TV remote over your own Wi-Fi. No account, no cloud. | — | 4 | MIT | `Mob` |
 | [**HeaterRC**](https://github.com/dynamitetuning/com.dynamite.heaterrc) | Remote control heater via SMS | — | 4 | GPL-2.0 | `Mob` |
+| [**JabraLibre**](https://github.com/pLum0/JabraLibre) | Offline ANC / HearThrough switcher and battery monitor for Jabra Elite 10 | — | 4 | GPL-3.0 | `Mob` |
 | [**Edifier RC18A**](https://github.com/norbicki/Edifier-RC18A) | Unofficial remote control for Edifier R1855DB speakers | — | 3 | GPL-3.0 | `Mob` |
-| [**Firehose Remote**](https://github.com/AustrianCanvasSociety/firehose-remote) | Fire TV remote over your own Wi-Fi. No account, no cloud. | — | 3 | MIT | `Mob` |
-| [**JabraLibre**](https://github.com/pLum0/JabraLibre) | Offline ANC / HearThrough switcher and battery monitor for Jabra Elite 10 | — | 3 | GPL-3.0 | `Mob` |
 | [**SceneDeck**](https://github.com/worxbend/scenedeck-android) | Control OBS scenes, audio, streaming and recording from your Android device | — | 3 | MIT | `Mob` |
 | [**Scrubby: Robot Vacuum**](https://github.com/brandonp2412/Scrubby) | Control Home Assistant robot vacuums, rooms, maps, and schedules. | — | 3 | MIT | `Mob` |
 | [**Bluetooth Remote**](https://gitlab.com/Atharok/BtRemote) | Bluetooth remote control for Android TV. | — | — | — | `Mob` |

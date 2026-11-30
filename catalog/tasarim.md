@@ -6,18 +6,18 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Excalidraw**](https://github.com/excalidraw/excalidraw) ★ | Hand-drawn style whiteboard with real-time collaboration. | Miro, Mural | 136.4k | MIT | `W` `SH` |
+| [**Excalidraw**](https://github.com/excalidraw/excalidraw) ★ | Hand-drawn style whiteboard with real-time collaboration. | Miro, Mural | 136.6k | MIT | `W` `SH` |
 | [**Mermaid**](https://github.com/mermaid-js/mermaid) ★ | Diagrams from text; built into GitHub and most Markdown tools. | Lucidchart | 91.3k | MIT | `CLI` `W` |
-| [**AFFiNE**](https://github.com/toeverything/AFFiNE) ★ | Docs, whiteboard and database on a single canvas. | Miro, Notion | 79.5k | Other | `W` `D` `SH` |
+| [**AFFiNE**](https://github.com/toeverything/AFFiNE) ★ | Docs, whiteboard and database on a single canvas. | Miro, Notion | 80.7k | Other | `W` `D` `SH` |
 | [**Draw.io**](https://github.com/jgraph/drawio-desktop) | Create and share diagrams | — | 64.2k | GPL-3.0 | `D` |
-| [**Penpot**](https://github.com/penpot/penpot) ★ | Browser-based, SVG-native interface design and prototyping. Team collaboration and self-hosting. | Figma, Sketch, Adobe XD | 62.8k | MPL-2.0 | `W` `SH` |
+| [**Penpot**](https://github.com/penpot/penpot) ★ | Browser-based, SVG-native interface design and prototyping. Team collaboration and self-hosting. | Figma, Sketch, Adobe XD | 62.9k | MPL-2.0 | `W` `SH` |
 | [**GrapesJS**](https://github.com/GrapesJS/grapesjs) ★ | Drag-and-drop framework for web pages and email templates. | Framer, Webflow | 26.4k | Other | `W` |
-| [**Lucide**](https://github.com/lucide-icons/lucide) ★ | 1,500+ consistent, openly licensed line icons. | Iconjar, Noun Project | 26k | Other | `W` |
+| [**Lucide**](https://github.com/lucide-icons/lucide) ★ | 1,500+ consistent, openly licensed line icons. | Iconjar, Noun Project | 26.1k | Other | `W` |
 | [**d2**](https://github.com/d2lang/d2) | Modern diagram scripting language that turns text to diagrams | — | 26k | MPL-2.0 | `CLI` |
-| [**lsd**](https://github.com/lsd-rs/lsd) | Clone of ls with colorful output, file type icons, and more | — | 16.3k | Apache-2.0 | `CLI` |
-| [**plantuml**](https://github.com/plantuml/plantuml) | Draw UML diagrams | — | 13.4k | LGPL-3.0 | `CLI` |
+| [**lsd**](https://github.com/lsd-rs/lsd) | Clone of ls with colorful output, file type icons, and more | — | 16.4k | Apache-2.0 | `CLI` |
+| [**plantuml**](https://github.com/plantuml/plantuml) | Draw UML diagrams | — | 13.5k | LGPL-3.0 | `CLI` |
 | [**google-webfonts-helper**](https://github.com/majodev/google-webfonts-helper) | Hassle-Free Way to Self-Host Google Fonts. Get eot, ttf, svg, woff and woff2 files + CSS snippets. | — | 13.1k | MIT | `SH` |
-| [**draw.io**](https://github.com/jgraph/drawio) ★ | Flowcharts, network and architecture diagrams; offline desktop app available. | Visio, Lucidchart | 9.6k | Apache-2.0 | `W` `D` `SH` |
+| [**draw.io**](https://github.com/jgraph/drawio) ★ | Flowcharts, network and architecture diagrams; offline desktop app available. | Visio, Lucidchart | 9.7k | Apache-2.0 | `W` `D` `SH` |
 | [**rswift**](https://github.com/mac-cain13/R.swift) | Get strong typed, autocompleted resources like images, fonts and segues | — | 9.5k | MIT | `CLI` |
 | [**Webstudio**](https://github.com/webstudio-is/webstudio) ★ | Visual website builder, Webflow-like and self-hostable. | Framer, Webflow | 9.2k | AGPL-3.0 | `W` `SH` |
 | [**FontForge**](https://github.com/fontforge/fontforge) | An outline font editor | — | 8.1k | Other | `CLI` `D` |
@@ -33,16 +33,16 @@
 | [**clang-uml**](https://github.com/bkryza/clang-uml) | Customizable automatic UML diagram generator for C++ based on Clang | — | 925 | Apache-2.0 | `CLI` |
 | [**diagram**](https://github.com/esimov/diagram) | CLI app to convert ASCII arts into hand drawn diagrams | — | 902 | MIT | `CLI` |
 | [**hellwal**](https://github.com/danihek/hellwal) | Fast, extensible color palette generator | — | 870 | MIT | `CLI` |
-| [**Openmeetings**](https://github.com/apache/openmeetings) | Video conferencing, instant messaging, whiteboard, collaborative document editing and other groupware tools using API functions of the Red5 Streaming Server for Remoting and Streaming. | — | 690 | Other | `SH` |
-| [**fnt**](https://github.com/alexmyczko/fnt) | Apt for fonts, the missing font manager for macOS/linux | — | 657 | Other | `CLI` |
+| [**Openmeetings**](https://github.com/apache/openmeetings) | Video conferencing, instant messaging, whiteboard, collaborative document editing and other groupware tools using API functions of the Red5 Streaming Server for Remoting and Streaming. | — | 691 | Other | `SH` |
+| [**fnt**](https://github.com/alexmyczko/fnt) | Apt for fonts, the missing font manager for macOS/linux | — | 658 | Other | `CLI` |
 | [**swiftplantuml**](https://github.com/MarcoEidinger/SwiftPlantUML) | Generate UML class diagrams from Swift sources | — | 646 | MIT | `CLI` |
-| [**lutgen**](https://github.com/ozwaldorf/lutgen-rs) | Blazingly fast interpolated LUT generator and applicator for color palettes | — | 610 | MIT | `CLI` |
-| [**termaid**](https://github.com/fasouto/termaid) | Render Mermaid diagrams in the terminal | — | 591 | MIT | `CLI` |
+| [**lutgen**](https://github.com/ozwaldorf/lutgen-rs) | Blazingly fast interpolated LUT generator and applicator for color palettes | — | 612 | MIT | `CLI` |
+| [**termaid**](https://github.com/fasouto/termaid) | Render Mermaid diagrams in the terminal | — | 589 | MIT | `CLI` |
 | [**pixd**](https://github.com/FireyFly/pixd) | Visual binary data using a colour palette | — | 564 | MIT | `CLI` |
-| [**fileicon**](https://github.com/mklement0/fileicon) | MacOS CLI for managing custom icons for files and folders | — | 550 | — | `CLI` |
+| [**fileicon**](https://github.com/mklement0/fileicon) | MacOS CLI for managing custom icons for files and folders | — | 552 | — | `CLI` |
 | [**nerdfix**](https://github.com/loichyan/nerdfix) | Find/fix obsolete Nerd Font icons | — | 473 | Apache-2.0 | `CLI` |
 | [**dipc**](https://github.com/doprz/dipc) | Convert your favorite images/wallpapers with your favorite color palettes/themes | — | 357 | Apache-2.0 | `CLI` |
-| [**sabiql**](https://github.com/riii111/sabiql) | Fast, safe-by-design, driverless, Vim-first DB TUI with ER diagrams | — | 326 | MIT | `CLI` |
+| [**sabiql**](https://github.com/riii111/sabiql) | Fast, safe-by-design, driverless, Vim-first DB TUI with ER diagrams | — | 328 | MIT | `CLI` |
 | [**excalidraw-converter**](https://github.com/sindrel/excalidraw-converter) | Command-line tool for porting Excalidraw diagrams to Gliffy | — | 297 | MIT | `CLI` |
 | [**Fontmatrix**](https://github.com/fontmatrix/fontmatrix) | Organise, inspect and compare your fonts | — | 252 | GPL-2.0 | `D` |
 | [**graphite2**](https://github.com/silnrsi/graphite) | Smart font renderer for non-Roman scripts | — | 194 | Other | `CLI` |
@@ -54,7 +54,7 @@
 | [**utftex**](https://github.com/bartp5/libtexprintf) | Pretty print math in monospace fonts, using a TeX-like syntax | — | 90 | GPL-3.0 | `CLI` |
 | [**Font Gallery**](https://github.com/adeeteya/FontGallery) | An App to display how different fonts families and their variations look. | — | 82 | MIT | `Mob` |
 | [**otf2bdf**](https://github.com/jirutka/otf2bdf) | OpenType to BDF font converter | — | 70 | — | `CLI` |
-| [**Embellish**](https://github.com/getnf/embellish) | Install nerd fonts | — | 67 | GPL-3.0 | `D` |
+| [**Embellish**](https://github.com/getnf/embellish) | Install nerd fonts | — | 68 | GPL-3.0 | `D` |
 | [**Iconic**](https://github.com/youpie/Iconic) | Add icons on top of folders | — | 62 | GPL-3.0 | `D` |
 | [**Sitra**](https://github.com/sitraorg/sitra) | Get fonts from online sources | — | 59 | GPL-3.0 | `D` |
 | [**ClearClipboard**](https://github.com/amnesica/ClearClipboard) | Clear the clipboard with just one tap on the app icon | — | 49 | GPL-3.0 | `Mob` |

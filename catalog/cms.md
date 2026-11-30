@@ -10,7 +10,7 @@
 | [**Strapi**](https://github.com/strapi/strapi) ★ | Headless CMS with REST and GraphQL. | Contentful, Sanity | 73.6k | Other | `SH` `W` |
 | [**Docusaurus**](https://github.com/meta/docusaurus) ★ | Static site generator for documentation. | GitBook, ReadMe | 66.8k | MIT | `W` `CLI` |
 | [**Astro**](https://github.com/withastro/astro) ★ | Fast, content-focused websites. | Webflow | 64.3k | Other | `CLI` |
-| [**Payload**](https://github.com/payloadcms/payload) ★ | TypeScript CMS that lives inside Next.js. | Contentful | 46k | MIT | `SH` `W` |
+| [**Payload**](https://github.com/payloadcms/payload) ★ | TypeScript CMS that lives inside Next.js. | Contentful | 46.1k | MIT | `SH` `W` |
 | [**Outline**](https://github.com/outline/outline) ★ | Fast knowledge base for teams. | Confluence, Notion | 41.4k | Other | `SH` `W` |
 | [**Medusa**](https://github.com/medusajs/medusa) ★ | Modular, headless commerce platform. | Shopify | 37.5k | Other | `SH` |
 | [**Wiki.js**](https://github.com/requarks/wiki) ★ | Modern, powerful wiki with git sync. | Confluence | 29.4k | AGPL-3.0 | `SH` `W` |
@@ -62,14 +62,14 @@
 | [**jbake**](https://github.com/jbake-org/jbake) | Java based static site/blog generator | — | 1.2k | MIT | `CLI` |
 | [**Known**](https://github.com/idno/idno) | Collaborative social publishing platform. | — | 1.1k | Other | `SH` |
 | [**Backdrop CMS**](https://github.com/backdrop/backdrop) | Comprehensive CMS for small to medium sized businesses and non-profits. | — | 1.1k | GPL-2.0 | `SH` |
-| [**Thelia**](https://github.com/thelia/thelia) | Flexible e-commerce solution. | — | 884 | GPL-3.0 | `SH` |
+| [**Thelia**](https://github.com/thelia/thelia) | Flexible e-commerce solution. | — | 885 | GPL-3.0 | `SH` |
 | [**Textpattern**](https://github.com/textpattern/textpattern) | Flexible, elegant and easy-to-use CMS. | — | 883 | GPL-2.0 | `SH` |
 | [**Concrete 5 CMS**](https://github.com/concretecms/concretecms) | Open source content management system. | — | 854 | MIT | `SH` |
 | [**Haven**](https://github.com/havenweb/haven) | Private blogging system with markdown editing and built in RSS reader. | — | 822 | MIT | `SH` |
 | [**Discount Bandit**](https://github.com/Cybrarist/Discount-Bandit) | Track pricing, stock status of products across multiple stores such as Amazon, Ebay, Walmart, etc. | — | 766 | — | `SH` |
 | [**WonderCMS**](https://github.com/WonderCMS/wondercms) | Smallest flat file CMS since 2008. | — | 748 | MIT | `SH` |
-| [**s-cart**](https://github.com/gp247net/s-cart) | E-commerce website for individuals and businesses, built on top of Laravel Framework. | — | 736 | MIT | `SH` |
-| [**Wiki-Go**](https://github.com/leomoon-studios/wiki-go) | Modern, feature-rich, databaseless flat-file wiki platform. | — | 631 | GPL-3.0 | `SH` |
+| [**s-cart**](https://github.com/gp247-official/s-cart) | E-commerce website for individuals and businesses, built on top of Laravel Framework. | — | 736 | MIT | `SH` |
+| [**Wiki-Go**](https://github.com/leomoon-studios/wiki-go) | Modern, feature-rich, databaseless flat-file wiki platform. | — | 632 | GPL-3.0 | `SH` |
 | [**Bolt CMS**](https://github.com/bolt/core) | Content Management Tool, which strives to be as simple and straightforward as possible. | — | 592 | MIT | `SH` |
 | [**WikiDocs**](https://github.com/Zavy86/WikiDocs) | Databaseless markdown flat-file wiki engine. | — | 534 | MIT | `SH` |
 | [**Chyrp Lite**](https://github.com/xenocrat/chyrp-lite) | Extra-awesome, extra-lightweight blog engine. | — | 500 | BSD-3-Clause | `SH` |
@@ -79,7 +79,7 @@
 | [**Mataroa**](https://github.com/mataroablog/mataroa) | Naked blogging platform for minimalists. | — | 373 | AGPL-3.0 | `SH` |
 | [**myCart**](https://github.com/shurco/mycart) | Shopping cart in 1 file (with support for payment by card or cryptocurrency). | — | 363 | MIT | `SH` |
 | [**blades**](https://github.com/grego/blades) | Blazing fast dead simple static site generator | — | 349 | GPL-3.0 | `CLI` |
-| [**bloglite**](https://github.com/rikhuijzer/bloglite) | Micro-blog tool offering built-in syntax highlighting, mobile publishing and more. | Twitter, Bluesky | 342 | MIT | `SH` |
+| [**bloglite**](https://github.com/rikhuijzer/bloglite) | Micro-blog tool offering built-in syntax highlighting, mobile publishing and more. | Twitter, Bluesky | 343 | MIT | `SH` |
 | [**Zenphoto**](https://github.com/zenphoto/zenphoto) | Gallery and CMS project. | — | 319 | Other | `SH` |
 | [**CoreShop**](https://github.com/coreshop/CoreShop) | E-commerce plugin for Pimcore. | — | 292 | Other | `SH` |
 | [**PluXml**](https://github.com/pluxml/PluXml) | XML-based blog/CMS platform. | — | 234 | GPL-3.0 | `SH` |

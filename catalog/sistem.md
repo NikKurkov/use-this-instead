@@ -6,13 +6,13 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**scrcpy**](https://github.com/Genymobile/scrcpy) ★ | Mirror and control an Android screen from your computer. | AirServer, Vysor | 155.9k | Apache-2.0 | `D` `CLI` |
-| [**PowerToys**](https://github.com/microsoft/PowerToys) ★ | FancyZones, color picker, bulk rename and more. | DisplayFusion, Bulk Rename Utility Pro | 141.5k | MIT | `D` |
-| [**Ventoy**](https://github.com/ventoy/Ventoy) ★ | Boot many ISOs from a single USB drive. | UltraISO, PowerISO | 81.2k | GPL-3.0 | `D` |
+| [**scrcpy**](https://github.com/Genymobile/scrcpy) ★ | Mirror and control an Android screen from your computer. | AirServer, Vysor | 156.2k | Apache-2.0 | `D` `CLI` |
+| [**PowerToys**](https://github.com/microsoft/PowerToys) ★ | FancyZones, color picker, bulk rename and more. | DisplayFusion, Bulk Rename Utility Pro | 141.6k | MIT | `D` |
+| [**Ventoy**](https://github.com/ventoy/Ventoy) ★ | Boot many ISOs from a single USB drive. | UltraISO, PowerISO | 81.3k | GPL-3.0 | `D` |
 | [**Magisk**](https://github.com/topjohnwu/Magisk) | The Magic Mask | — | 64.4k | GPL-3.0 | `Mob` |
-| [**Czkawka**](https://github.com/qarmin/czkawka) | Multi functional app to find duplicates, empty folders, similar images, broken files etc. | — | 35.6k | Other | `CLI` `D` |
+| [**Czkawka**](https://github.com/qarmin/czkawka) | Multi functional app to find duplicates, empty folders, similar images, broken files etc. | — | 35.7k | Other | `CLI` `D` |
 | [**btop**](https://github.com/aristocratos/btop) ★ | Beautiful resource monitor for the terminal. | Task Manager Pro, iStat Menus | 35.6k | Apache-2.0 | `CLI` |
-| [**Deskflow**](https://github.com/deskflow/deskflow) ★ | Share one keyboard and mouse across computers (Synergy core). | Synergy, ShareMouse | 31.8k | GPL-2.0 | `D` |
+| [**Deskflow**](https://github.com/deskflow/deskflow) ★ | Share one keyboard and mouse across computers (Synergy core). | Synergy, ShareMouse | 31.9k | GPL-2.0 | `D` |
 | [**Rectangle**](https://github.com/rxhanson/Rectangle) ★ | Window snapping shortcuts for macOS. | Magnet, Rectangle Pro | 30.4k | Other | `D` |
 | [**Ice**](https://github.com/jordanbaird/Ice) ★ | Menu bar item manager for macOS. | Bartender | 30.1k | GPL-3.0 | `D` |
 | [**zstd**](https://github.com/meta/zstd) | Zstandard is a real-time compression algorithm | — | 28.4k | Other | `CLI` |
@@ -36,7 +36,7 @@
 | [**CopyQ**](https://github.com/hluk/CopyQ) | Advanced clipboard manager | — | 12.7k | GPL-3.0 | `D` |
 | [**dufs**](https://github.com/sigoden/dufs) | Static file server | — | 11.2k | Apache-2.0 | `CLI` |
 | [**xmrig**](https://github.com/xmrig/xmrig) | Monero (XMR) CPU miner | — | 10.2k | GPL-3.0 | `CLI` |
-| [**ripgrep-all**](https://github.com/phiresky/ripgrep-all) | Wrapper around ripgrep that adds multiple rich file types | — | 9.9k | Other | `CLI` |
+| [**ripgrep-all**](https://github.com/phiresky/ripgrep-all) | Wrapper around ripgrep that adds multiple rich file types | — | 10k | Other | `CLI` |
 | [**ncc**](https://github.com/vercel/ncc) | Compile a Node.js project into a single file | — | 9.8k | MIT | `CLI` |
 | [**tile38**](https://github.com/tidwall/tile38) | In-memory geolocation data store, spatial index, and realtime geofence | — | 9.8k | MIT | `CLI` |
 | [**unicorn**](https://github.com/unicorn-engine/unicorn) | Lightweight multi-architecture CPU emulation framework | — | 9.6k | GPL-2.0 | `CLI` |
@@ -48,7 +48,7 @@
 | [**confd**](https://github.com/kelseyhightower/confd) | Manage local application configuration files using templates | — | 8.4k | MIT | `CLI` |
 | [**PeaZip**](https://github.com/peazip/PeaZip) ★ | 200+ formats, encrypted archives, polished UI. | WinRAR, WinZip | 8.2k | LGPL-3.0 | `D` |
 | [**dotbot**](https://github.com/anishathalye/dotbot) | Tool that bootstraps your dotfiles | — | 8k | MIT | `CLI` |
-| [**DataBackup**](https://github.com/XayahSuSuSu/Android-DataBackup) | Back up/Restore your data. | — | 7.6k | GPL-3.0 | `Mob` |
+| [**DataBackup**](https://github.com/XayahSuSuSu/Android-DataBackup) | Back up/Restore your data. | — | 7.7k | GPL-3.0 | `Mob` |
 | [**htmlq**](https://github.com/mgdm/htmlq) | Uses CSS selectors to extract bits content from HTML files | — | 7.6k | MIT | `CLI` |
 | [**LibChecker**](https://github.com/LibChecker/LibChecker) | View the third-party libraries used by applications | — | 7.4k | Apache-2.0 | `Mob` |
 | [**watchexec**](https://github.com/watchexec/watchexec) | Execute commands when watched files change | — | 7.4k | Apache-2.0 | `CLI` |
@@ -57,7 +57,7 @@
 | [**gdu**](https://github.com/dundee/gdu) ★ | Fast disk usage analyzer. | WinDirStat Pro, DaisyDisk | 6.2k | MIT | `CLI` |
 | [**JPEXS Free Flash Decompiler**](https://github.com/jindrapetrik/jpexs-decompiler) | Decompile and edit SWF files | — | 6.1k | GPL-3.0 | `D` |
 | [**LACT**](https://github.com/ilya-zlobintsev/LACT) | Control your graphics cards | — | 6k | MIT | `D` |
-| [**Clipboard**](https://github.com/Slackadays/Clipboard) | Cut, copy, and paste anything, anytime, anywhere | — | 5.9k | GPL-3.0 | `CLI` `D` |
+| [**Clipboard**](https://github.com/Slackadays/Clipboard) | Cut, copy, and paste anything, anytime, anywhere | — | 6k | GPL-3.0 | `CLI` `D` |
 | [**MegaBasterd**](https://github.com/tonikelope/megabasterd) | Download, upload or stream files from MEGA | — | 5.9k | GPL-3.0 | `D` |
 | [**tinyxml2**](https://github.com/leethomason/tinyxml2) | Improved tinyxml (in memory efficiency and size) | — | 5.8k | Zlib | `CLI` |
 | [**开屏跳过**](https://github.com/zfdang/Android-Touch-Helper) | Skip opening-screen ads in apps | — | 5.3k | MIT | `Mob` |
@@ -69,7 +69,7 @@
 | [**7-Zip**](https://github.com/ip7z/7zip) ★ | Archiver with a high compression ratio. | WinRAR, WinZip | 4.6k | — | `D` `CLI` |
 | [**FSearch**](https://github.com/cboxdoerfer/fsearch) ★ | Instant file name search for Linux. | Everything Pro, Listary | 4.6k | GPL-2.0 | `D` |
 | [**Ulauncher**](https://github.com/Ulauncher/Ulauncher) ★ | App launcher with extensions for Linux. | Alfred, Raycast | 4.5k | Other | `D` |
-| [**Dhizuku**](https://github.com/iamr0s/Dhizuku) | A tool that can share Device Owner permissions to other applications. | — | 4.3k | GPL-3.0 | `Mob` |
+| [**Dhizuku**](https://github.com/iamr0s/Dhizuku) | A tool that can share Device Owner permissions to other applications. | — | 4.4k | GPL-3.0 | `Mob` |
 | [**KDE Connect**](https://github.com/KDE/kdeconnect-kde) ★ | Phone-computer notifications, files and clipboard. | Your Phone, Pushbullet | 4.2k | — | `D` `Mob` |
 | [**try**](https://github.com/tobi/try) | Quickly manage and navigate project directories for experiments | — | 4.1k | MIT | `CLI` |
 | [**limine**](https://github.com/Limine-Bootloader/Limine) | Modern, secure, portable, multiprotocol bootloader and boot manager | — | 4k | BSD-2-Clause | `CLI` |
@@ -120,8 +120,8 @@
 | [**Vmlinux-to-elf**](https://github.com/marin-m/vmlinux-to-elf) | Convert raw Linux kernel blobs to ELF files | — | 1.9k | GPL-3.0 | `D` |
 | [**Publify**](https://github.com/publify/publify) | Simple but full featured web publishing software. | — | 1.9k | MIT | `SH` |
 | [**cpulimit**](https://github.com/opsengine/cpulimit) | CPU usage limiter | — | 1.8k | Other | `CLI` |
-| [**boot-clj**](https://github.com/boot-clj/boot) | Build tooling for Clojure | — | 1.7k | EPL-1.0 | `CLI` |
 | [**BusyBox**](https://github.com/meefik/busybox) | Install a compact but feature-complete version of basic Linux command line utils | — | 1.7k | GPL-2.0 | `Mob` |
+| [**boot-clj**](https://github.com/boot-clj/boot) | Build tooling for Clojure | — | 1.7k | EPL-1.0 | `CLI` |
 | [**KDiskMark**](https://github.com/JonMagon/KDiskMark) | Disk benchmark tool | — | 1.7k | GPL-3.0 | `D` |
 | [**sitefetch**](https://github.com/egoist/sitefetch) | Fetch an entire site and save it as a text file | — | 1.7k | MIT | `CLI` |
 | [**xz**](https://github.com/tukaani-project/xz) | General-purpose data compression with high compression ratio | — | 1.7k | Other | `CLI` |
@@ -147,8 +147,8 @@
 | [**tcpreplay**](https://github.com/appneta/tcpreplay) | Replay saved tcpdump files at arbitrary speeds | — | 1.4k | GPL-3.0 | `CLI` |
 | [**ratarmount**](https://github.com/mxmlnkn/ratarmount) | Mount and efficiently access archives as filesystems | — | 1.3k | MIT | `CLI` |
 | [**s3ql**](https://github.com/s3ql/s3ql) | POSIX-compliant FUSE filesystem using object store as block storage | — | 1.3k | Other | `CLI` |
-| [**dlpack**](https://github.com/dmlc/dlpack) | Common in-memory tensor structure | — | 1.3k | Apache-2.0 | `CLI` |
 | [**sendme**](https://github.com/n0-computer/sendme) | Tool to send files and directories, based on iroh | — | 1.3k | Apache-2.0 | `CLI` |
+| [**dlpack**](https://github.com/dmlc/dlpack) | Common in-memory tensor structure | — | 1.3k | Apache-2.0 | `CLI` |
 | [**ntfs2btrfs**](https://github.com/maharmstone/ntfs2btrfs) | In-place conversion of NTFS filesystem to Btrfs | — | 1.2k | GPL-2.0 | `CLI` |
 | [**cyme**](https://github.com/tuna-f1sh/cyme) | List system USB buses and devices | — | 1.2k | GPL-3.0 | `CLI` |
 | [**cpuid**](https://github.com/klauspost/cpuid) | CPU feature identification for Go | — | 1.2k | MIT | `CLI` |
@@ -163,88 +163,88 @@
 | [**kin**](https://github.com/Serchinastico/Kin) | Sane PBXProj files | — | 1.1k | Apache-2.0 | `CLI` |
 | [**hdf5**](https://github.com/HDFGroup/hdf5) | File format designed to store large amounts of data | — | 1k | Other | `CLI` |
 | [**Szyszka**](https://github.com/qarmin/szyszka) | Simple but powerful file renamer, written in Rust | — | 989 | MIT | `D` |
-| [**Disky - Find your biggest diskspace thieves!**](https://github.com/newhinton/disky) | A filesystem analyzer that can show you the usage of your storage! | — | 979 | GPL-3.0 | `Mob` |
+| [**Disky - Find your biggest diskspace thieves!**](https://github.com/newhinton/disky) | A filesystem analyzer that can show you the usage of your storage! | — | 980 | GPL-3.0 | `Mob` |
 | [**Automad**](https://github.com/marcantondahmen/automad) | Flat-file content management system and template engine. | — | 967 | Other | `SH` |
-| [**p7zip**](https://github.com/p7zip-project/p7zip) | 7-Zip (high compression file archiver) implementation | — | 965 | Other | `CLI` |
+| [**p7zip**](https://github.com/p7zip-project/p7zip) | 7-Zip (high compression file archiver) implementation | — | 966 | Other | `CLI` |
 | [**hermit**](https://github.com/cashapp/hermit) | Manages isolated, self-bootstrapping sets of tools in software projects | — | 955 | Apache-2.0 | `CLI` |
-| [**mantra**](https://github.com/brosck/mantra) | Tool to hunt down API key leaks in JS files and pages | — | 952 | GPL-3.0 | `CLI` |
+| [**mantra**](https://github.com/brosck/mantra) | Tool to hunt down API key leaks in JS files and pages | — | 955 | GPL-3.0 | `CLI` |
 | [**osx-cpu-temp**](https://github.com/lavoiesl/osx-cpu-temp) | Outputs current CPU temperature for OSX | — | 945 | GPL-2.0 | `CLI` |
 | [**tvnamer**](https://github.com/dbr/tvnamer) | Automatic TV episode file renamer that uses data from thetvdb.com | — | 944 | Unlicense | `CLI` |
 | [**squashfs**](https://github.com/plougher/squashfs-tools) | Compressed read-only file system for Linux | — | 939 | GPL-2.0 | `CLI` |
-| [**custom-install**](https://github.com/ihaveamac/custom-install) | Install CIA files directly to Nintendo 3DS SD card | — | 934 | MIT | `CLI` |
+| [**custom-install**](https://github.com/ihaveamac/custom-install) | Install CIA files directly to Nintendo 3DS SD card | — | 935 | MIT | `CLI` |
 | [**Hardware Probe**](https://github.com/linuxhw/hw-probe) | Check operability of computer hardware and find drivers | — | 934 | Other | `D` |
-| [**yor**](https://github.com/bridgecrewio/yor) | Extensible auto-tagger for your IaC files | — | 932 | Apache-2.0 | `CLI` |
+| [**yor**](https://github.com/bridgecrewio/yor) | Extensible auto-tagger for your IaC files | — | 931 | Apache-2.0 | `CLI` |
 | [**bcftools**](https://github.com/samtools/bcftools) | Tools for BCF/VCF files and variant calling from samtools | — | 906 | Other | `CLI` |
 | [**Logcat Reader**](https://github.com/darshanparajuli/LogcatReader) | A simple app to view logs | — | 901 | MIT | `Mob` |
 | [**zfp**](https://github.com/llnl/zfp) | Compressed numerical arrays that support high-speed random access | — | 894 | BSD-3-Clause | `CLI` |
 | [**hostess**](https://github.com/cbednarski/hostess) | Idempotent command-line utility for managing your /etc/hosts file | — | 880 | MIT | `CLI` |
 | [**dutree**](https://github.com/nachoparker/dutree) | Tool to analyze file system usage written in Rust | — | 875 | GPL-3.0 | `CLI` |
 | [**GDM Settings**](https://github.com/gdm-settings/gdm-settings) | Customize your login screen | — | 873 | AGPL-3.0 | `D` |
-| [**Popsicle**](https://github.com/pop-os/popsicle) | Flash multiple USB devices in parallel | — | 869 | MIT | `D` |
-| [**LibreFind - Find FOSS Alternatives**](https://github.com/jksalcedo/librefind) | Discover and replace proprietary apps with FOSS alternatives | — | 833 | GPL-3.0 | `Mob` |
-| [**hf-mount**](https://github.com/huggingface/hf-mount) | Mount Hugging Face Buckets and repos as local filesystems | — | 831 | Apache-2.0 | `CLI` |
-| [**De-Bloater**](https://github.com/sunilpaulmathew/De-Bloater) | Use the power of Magisk/Kernel SU to de-bloat system applications systemless-ly | — | 811 | GPL-3.0 | `Mob` |
+| [**Popsicle**](https://github.com/pop-os/popsicle) | Flash multiple USB devices in parallel | — | 868 | MIT | `D` |
+| [**LibreFind - Find FOSS Alternatives**](https://github.com/jksalcedo/librefind) | Discover and replace proprietary apps with FOSS alternatives | — | 831 | GPL-3.0 | `Mob` |
+| [**hf-mount**](https://github.com/huggingface/hf-mount) | Mount Hugging Face Buckets and repos as local filesystems | — | 830 | Apache-2.0 | `CLI` |
+| [**De-Bloater**](https://github.com/sunilpaulmathew/De-Bloater) | Use the power of Magisk/Kernel SU to de-bloat system applications systemless-ly | — | 813 | GPL-3.0 | `Mob` |
 | [**watcher**](https://github.com/e-dant/watcher) | Filesystem watcher, works anywhere, simple, efficient and friendly | — | 810 | MIT | `CLI` |
 | [**nzbget**](https://github.com/nzbgetcom/nzbget) | Binary newsgrabber for nzb files | — | 799 | GPL-2.0 | `CLI` |
 | [**Tarnhelm**](https://github.com/lz233/Tarnhelm) | The magic to clean sharing links up | — | 798 | GPL-3.0 | `Mob` |
 | [**pixz**](https://github.com/vasi/pixz) | Parallel, indexed, xz compressor | — | 794 | BSD-2-Clause | `CLI` |
-| [**md5deep**](https://github.com/jessek/hashdeep) | Recursively compute digests on files/directories | — | 792 | Other | `CLI` |
+| [**md5deep**](https://github.com/jessek/hashdeep) | Recursively compute digests on files/directories | — | 793 | Other | `CLI` |
 | [**Limo**](https://github.com/limo-app/limo) | Mod Manager | — | 785 | GPL-3.0 | `D` |
-| [**m1ddc**](https://github.com/waydabber/m1ddc) | Control external displays (USB-C/DisplayPort Alt Mode) using DDC/CI on M1 Macs | — | 774 | MIT | `CLI` |
-| [**aide**](https://github.com/aide/aide) | File and directory integrity checker | — | 771 | GPL-2.0 | `CLI` |
+| [**m1ddc**](https://github.com/waydabber/m1ddc) | Control external displays (USB-C/DisplayPort Alt Mode) using DDC/CI on M1 Macs | — | 779 | MIT | `CLI` |
+| [**aide**](https://github.com/aide/aide) | File and directory integrity checker | — | 772 | GPL-2.0 | `CLI` |
 | [**Cockpit**](https://github.com/Cockpit-HQ/Cockpit) | Simple content platform to manage any structured content. | — | 766 | Other | `SH` |
 | [**gearman**](https://github.com/gearman/gearmand) | Application framework to farm out work to other machines or processes | — | 764 | Other | `CLI` |
 | [**Superdesk**](https://github.com/superdesk/superdesk) | End-to-end news creation, production, curation, distribution, and publishing platform. | — | 760 | AGPL-3.0 | `SH` |
-| [**Hwloc lstopo**](https://github.com/open-mpi/hwloc) | Display the topology of your hardware using the hwloc library and lstopo tool | — | 748 | Other | `Mob` |
-| [**parallel-disk-usage**](https://github.com/KSXGitHub/parallel-disk-usage) | Highly parallelized, blazing fast directory tree analyzer | — | 748 | Apache-2.0 | `CLI` |
+| [**Hwloc lstopo**](https://github.com/open-mpi/hwloc) | Display the topology of your hardware using the hwloc library and lstopo tool | — | 749 | Other | `Mob` |
+| [**parallel-disk-usage**](https://github.com/KSXGitHub/parallel-disk-usage) | Highly parallelized, blazing fast directory tree analyzer | — | 749 | Apache-2.0 | `CLI` |
 | [**osx-trash**](https://github.com/morgant/tools-osx) | Allows trashing of files instead of tempting fate with rm | — | 741 | MIT | `CLI` |
-| [**cmix**](https://github.com/byronknoll/cmix) | Data compression program with high compression ratio | — | 735 | GPL-3.0 | `CLI` |
+| [**cmix**](https://github.com/byronknoll/cmix) | Data compression program with high compression ratio | — | 736 | GPL-3.0 | `CLI` |
 | [**duc**](https://github.com/zevv/duc) | Suite of tools for inspecting disk usage | — | 722 | LGPL-3.0 | `CLI` |
-| [**lizard**](https://github.com/inikep/lizard) | Efficient compressor with very fast decompression | — | 714 | Other | `CLI` |
+| [**lizard**](https://github.com/inikep/lizard) | Efficient compressor with very fast decompression | — | 715 | Other | `CLI` |
 | [**lrzip**](https://github.com/ckolivas/lrzip) | Compression program with a very high compression ratio | — | 711 | GPL-2.0 | `CLI` |
 | [**dashing**](https://github.com/technosophos/dashing) | Generate Dash documentation from HTML files | — | 706 | Other | `CLI` |
 | [**quazip**](https://github.com/stachenov/quazip) | C++ wrapper over Gilles Vollant's ZIP/UNZIP package | — | 700 | Other | `CLI` |
 | [**btdu**](https://github.com/CyberShadow/btdu) | Sampling disk usage profiler for btrfs | — | 693 | GPL-2.0 | `CLI` |
 | [**mp4ff**](https://github.com/Eyevinn/mp4ff) | Tools for parsing and manipulating MP4/ISOBMFF files | — | 671 | MIT | `CLI` |
-| [**editorconfig-checker**](https://github.com/editorconfig-checker/editorconfig-checker) | Tool to verify that your files are in harmony with your .editorconfig | — | 660 | MIT | `CLI` |
-| [**pmtiles**](https://github.com/protomaps/go-pmtiles) | Single-file executable tool for creating, reading and uploading PMTiles archives | — | 643 | BSD-3-Clause | `CLI` |
+| [**editorconfig-checker**](https://github.com/editorconfig-checker/editorconfig-checker) | Tool to verify that your files are in harmony with your .editorconfig | — | 661 | MIT | `CLI` |
+| [**pmtiles**](https://github.com/protomaps/go-pmtiles) | Single-file executable tool for creating, reading and uploading PMTiles archives | — | 645 | BSD-3-Clause | `CLI` |
 | [**Little File Explorer**](https://github.com/martinmimigames/little-file-explorer) | Android 1.0+ mini simple file manager/explorer | — | 640 | GPL-3.0 | `Mob` |
 | [**Warehouse**](https://github.com/flattool/warehouse) | Manage all things Flatpak | — | 638 | GPL-3.0 | `D` |
 | [**DontKillMyApp ✌️ Make apps work**](https://github.com/urbandroid-team/dontkillmy-app) | The official DontKillMyApp app is here - make apps finally work properly even if | — | 624 | Apache-2.0 | `Mob` |
 | [**rnr**](https://github.com/ismaelgv/rnr) | Command-line tool to batch rename files and directories | — | 607 | MIT | `CLI` |
 | [**godu**](https://github.com/viktomas/godu) | Simple golang utility helping to discover large files/folders | — | 599 | MIT | `CLI` |
-| [**OpenSCQ30**](https://github.com/Oppzippy/OpenSCQ30) | Control Soundcore headphones | — | 597 | GPL-3.0 | `D` |
+| [**OpenSCQ30**](https://github.com/Oppzippy/OpenSCQ30) | Control Soundcore headphones | — | 599 | GPL-3.0 | `D` |
+| [**gomi**](https://github.com/babarot/gomi) | Functions like rm but with the ability to restore files | — | 580 | MIT | `CLI` |
 | [**lsof**](https://github.com/lsof-org/lsof) | Utility to list open files | — | 580 | Other | `CLI` |
-| [**gomi**](https://github.com/babarot/gomi) | Functions like rm but with the ability to restore files | — | 579 | MIT | `CLI` |
 | [**wgo**](https://github.com/bokwoon95/wgo) | Watch arbitrary files and respond with arbitrary commands | — | 579 | MIT | `CLI` |
 | [**FakeStandby**](https://github.com/JonasBernard/FakeStandby) | Turn off your screen while keeping apps running | — | 573 | GPL-3.0 | `Mob` |
-| [**Cache Cleaner**](https://github.com/bmx666/android-appcachecleaner) | Clean cache of installed user and system apps using Accessibility | — | 569 | AGPL-3.0 | `Mob` |
-| [**vcftools**](https://github.com/vcftools/vcftools) | Tools for working with VCF files | — | 567 | LGPL-3.0 | `CLI` |
+| [**Cache Cleaner**](https://github.com/bmx666/android-appcachecleaner) | Clean cache of installed user and system apps using Accessibility | — | 571 | AGPL-3.0 | `Mob` |
+| [**vcftools**](https://github.com/vcftools/vcftools) | Tools for working with VCF files | — | 566 | LGPL-3.0 | `CLI` |
 | [**Omeka**](https://github.com/omeka/Omeka) | Create complex narratives and share rich collections, adhering to Dublin Core standards with Omeka on your server, designed for scholars, museums, libraries, archives, and enthusiasts. | — | 563 | GPL-3.0 | `SH` |
-| [**py7zr**](https://github.com/miurahr/py7zr) | 7-zip in Python | — | 561 | LGPL-2.1 | `CLI` |
+| [**py7zr**](https://github.com/miurahr/py7zr) | 7-zip in Python | — | 562 | LGPL-2.1 | `CLI` |
 | [**jellyfish**](https://github.com/gmarcais/Jellyfish) | Fast, memory-efficient counting of DNA k-mers | — | 554 | Other | `CLI` |
 | [**Glmark2**](https://github.com/glmark2/glmark2) | Glmark2 is an OpenGL 2.0 and ES 2.0 benchmark. | — | 531 | GPL-3.0 | `Mob` |
 | [**OpenAndroidInstaller**](https://github.com/openandroidinstaller-dev/openandroidinstaller) | Makes installing alternative Android distributions nice and easy | — | 531 | GPL-3.0 | `D` |
-| [**TalkBack**](https://github.com/google/talkback) | Accessibility improvements | — | 527 | Apache-2.0 | `Mob` |
+| [**TalkBack**](https://github.com/google/talkback) | Accessibility improvements | — | 529 | Apache-2.0 | `Mob` |
 | [**Coffee**](https://github.com/mueller-ma/Coffee) | Keep display awake | — | 521 | Apache-2.0 | `Mob` |
 | [**ibazel**](https://github.com/bazelbuild/bazel-watcher) | Tools for building Bazel targets when source files change | — | 521 | Apache-2.0 | `CLI` |
 | [**ddh**](https://github.com/darakian/ddh) | Fast duplicate file finder | — | 493 | Other | `CLI` |
 | [**RazerGenie**](https://github.com/z3ntu/RazerGenie) | Configure and control your Razer devices | — | 491 | GPL-3.0 | `D` |
-| [**OpenFreebuds**](https://github.com/melianmiko/OpenFreebuds) | Companion app for HUAWEI earphones | — | 488 | GPL-3.0 | `D` |
+| [**OpenFreebuds**](https://github.com/melianmiko/OpenFreebuds) | Companion app for HUAWEI earphones | — | 489 | GPL-3.0 | `D` |
 | [**infat**](https://github.com/philocalyst/infat) | Tool to set default openers for file formats and url schemes on macOS | — | 481 | BlueOak-1.0.0 | `CLI` |
 | [**netatalk**](https://github.com/Netatalk/netatalk) | File server for Macs, compliant with Apple Filing Protocol (AFP) | — | 480 | GPL-2.0 | `CLI` |
+| [**qdl**](https://github.com/qualcomm/qdl) | Flash firmware on Qualcomm-based devices via USB Emergency Download (EDL) mode | — | 477 | BSD-3-Clause | `CLI` |
 | [**enex2notion**](https://github.com/vzhd1701/enex2notion) | Import Evernote ENEX files to Notion | — | 475 | MIT | `CLI` |
-| [**qdl**](https://github.com/qualcomm/qdl) | Flash firmware on Qualcomm-based devices via USB Emergency Download (EDL) mode | — | 473 | BSD-3-Clause | `CLI` |
-| [**dfu-programmer**](https://github.com/dfu-programmer/dfu-programmer) | Device firmware update based USB programmer for Atmel chips | — | 471 | GPL-2.0 | `CLI` |
-| [**DiskUsage**](https://github.com/IvanVolosyuk/diskusage) | Disk usage explorer | — | 471 | GPL-2.0 | `Mob` |
+| [**DiskUsage**](https://github.com/IvanVolosyuk/diskusage) | Disk usage explorer | — | 474 | GPL-2.0 | `Mob` |
+| [**GAMA**](https://github.com/palincat/gama) | A specialized utility to manage and switch GPU rendering APIs via Shizuku | — | 473 | MIT | `Mob` |
+| [**dfu-programmer**](https://github.com/dfu-programmer/dfu-programmer) | Device firmware update based USB programmer for Atmel chips | — | 472 | GPL-2.0 | `CLI` |
 | [**facad**](https://github.com/yellow-footed-honeyguide/facad) | Modern, colorful directory listing tool for the command-line | — | 469 | MIT | `CLI` |
 | [**precomp**](https://github.com/schnaader/precomp-cpp) | Command-line precompressor to achieve better compression | — | 469 | Apache-2.0 | `CLI` |
-| [**GAMA**](https://github.com/palincat/gama) | A specialized utility to manage and switch GPU rendering APIs via Shizuku | — | 466 | MIT | `Mob` |
 | [**macos-trash**](https://github.com/sindresorhus/macos-trash) | Move files and folders to the trash | — | 462 | MIT | `CLI` |
 | [**shadowenv**](https://github.com/Shopify/shadowenv) | Reversible directory-local environment variable manipulations | — | 460 | MIT | `CLI` |
 | [**ArchivesSpace**](https://github.com/archivesspace/archivesspace) | Archives information management application for managing and providing Web access to archives, manuscripts and digital objects. | — | 450 | Other | `SH` |
-| [**unshield**](https://github.com/twogood/unshield) | Extract files from InstallShield cabinet files | — | 441 | MIT | `CLI` |
-| [**jsign**](https://github.com/ebourg/jsign) | Tool for signing Windows executable files, installers and scripts | — | 433 | Apache-2.0 | `CLI` |
+| [**unshield**](https://github.com/twogood/unshield) | Extract files from InstallShield cabinet files | — | 442 | MIT | `CLI` |
+| [**jsign**](https://github.com/ebourg/jsign) | Tool for signing Windows executable files, installers and scripts | — | 434 | Apache-2.0 | `CLI` |
 | [**periscope**](https://github.com/anishathalye/periscope) | Organize and de-duplicate your files without losing data | — | 433 | GPL-3.0 | `CLI` |
 | [**GPU-Viewer**](https://github.com/arunsivaramanneo/GPU-Viewer) | A front-end to glxinfo, vulkaninfo, clinfo and es2_info | — | 428 | GPL-3.0 | `D` |
 | [**streamvbyte**](https://github.com/fast-pack/streamvbyte) | Fast integer compression in C | — | 420 | Apache-2.0 | `CLI` |
@@ -253,28 +253,28 @@
 | [**Ad-silence**](https://github.com/aghontpi/ad-silence) | Silence ads in Accuradio, Spotify.. or any Custom App. Lightweight under 150KB. | — | 407 | GPL-3.0 | `Mob` |
 | [**vcfanno**](https://github.com/brentp/vcfanno) | Annotate a VCF with other VCFs/BEDs/tabixed files | — | 405 | MIT | `CLI` |
 | [**lsusb**](https://github.com/jlhonora/lsusb) | List USB devices, just like the Linux lsusb command | — | 395 | MIT | `CLI` |
-| [**EnforceDoze**](https://github.com/Akylas/EnforceDoze) | Enable Doze mode immediately after screen off and turn off motion sensing | — | 375 | GPL-3.0 | `Mob` |
+| [**EnforceDoze**](https://github.com/Akylas/EnforceDoze) | Enable Doze mode immediately after screen off and turn off motion sensing | — | 376 | GPL-3.0 | `Mob` |
 | [**teensy_loader_cli**](https://github.com/PaulStoffregen/teensy_loader_cli) | Command-line integration for Teensy USB development boards | — | 368 | — | `CLI` |
-| [**REDAXO**](https://github.com/redaxo/core) | Simple, flexible and useful content management system (documentation in German). | — | 356 | Other | `SH` |
+| [**REDAXO**](https://github.com/redaxo/core) | Simple, flexible and useful content management system (documentation in German). | — | 357 | Other | `SH` |
+| [**Fan Control**](https://github.com/wiiznokes/fan-control) | Control your fans with different behaviors | — | 356 | GPL-3.0 | `D` |
 | [**squashfuse**](https://github.com/vasi/squashfuse) | FUSE filesystem to mount squashfs archives | — | 356 | Other | `CLI` |
-| [**Fan Control**](https://github.com/wiiznokes/fan-control) | Control your fans with different behaviors | — | 355 | GPL-3.0 | `D` |
 | [**go-bindata**](https://github.com/kevinburke/go-bindata) | Small utility that generates Go code from any file | — | 346 | Other | `CLI` |
 | [**tree**](https://github.com/Old-Man-Programmer/tree) | Display directories as trees (with optional color/HTML output) | — | 346 | GPL-2.0 | `CLI` |
 | [**Diffuse**](https://github.com/MightyCreak/diffuse) | Graphical tool for merging and comparing text files | — | 339 | GPL-2.0 | `D` |
 | [**funzzy**](https://github.com/cristianoliveira/funzzy) | Lightweight file watcher | — | 331 | MIT | `CLI` |
 | [**pedump**](https://github.com/zed-0xff/pedump) | Dump Windows PE files using Ruby | — | 329 | MIT | `CLI` |
-| [**NoWakeLock**](https://github.com/NoWakeLock/NoWakeLock) | Control wakelocks, alarms & services | — | 327 | GPL-3.0 | `Mob` |
-| [**Tapbar**](https://github.com/Earendel-lab/Tapbar) | Launch apps or quick actions from the status bar or anywhere on your screen | — | 321 | MIT | `Mob` |
+| [**NoWakeLock**](https://github.com/NoWakeLock/NoWakeLock) | Control wakelocks, alarms & services | — | 328 | GPL-3.0 | `Mob` |
+| [**Tapbar**](https://github.com/Earendel-lab/Tapbar) | Launch apps or quick actions from the status bar or anywhere on your screen | — | 324 | MIT | `Mob` |
+| [**dosfstools**](https://github.com/dosfstools/dosfstools) | Tools to create, check and label file systems of the FAT family | — | 317 | GPL-3.0 | `CLI` |
+| [**IPFSDroid**](https://github.com/ligi/IPFSDroid) | IPFS Tool | — | 317 | GPL-3.0 | `Mob` |
 | [**Save on Device**](https://github.com/lmj0011/save-on-device) | Save shareable data to your device | — | 317 | — | `Mob` |
-| [**dosfstools**](https://github.com/dosfstools/dosfstools) | Tools to create, check and label file systems of the FAT family | — | 316 | GPL-3.0 | `CLI` |
-| [**IPFSDroid**](https://github.com/ligi/IPFSDroid) | IPFS Tool | — | 316 | GPL-3.0 | `Mob` |
 | [**slugify**](https://github.com/JabberShare/slugify) | Convert filenames and directories to a web friendly format | — | 315 | MIT | `CLI` |
 | [**fpart**](https://github.com/martymac/fpart) | Sorts file trees and packs them into bags | — | 308 | BSD-2-Clause | `CLI` |
-| [**Deepr**](https://github.com/yogeshpaliyal/Deepr) | Save links and app deep links. Open them in one tap. | — | 307 | GPL-2.0 | `Mob` |
+| [**Deepr**](https://github.com/yogeshpaliyal/Deepr) | Save links and app deep links. Open them in one tap. | — | 306 | GPL-2.0 | `Mob` |
 | [**BaldPhone**](https://github.com/UriahShaulMandel/BaldPhone) | Replace your phone's interface with a big, simple and friendly one | — | 305 | Apache-2.0 | `Mob` |
 | [**Pantheon Tweaks**](https://github.com/pantheon-tweaks/pantheon-tweaks) | Tweak Pantheon settings | — | 304 | GPL-3.0 | `D` |
 | [**punktf**](https://github.com/Shemnei/punktf) | Cross-platform multi-target dotfiles manager | — | 303 | Other | `CLI` |
-| [**Save Locally**](https://github.com/MateusRodCosta/SaveLocally) | Using an app that doesn't allow Saving but allows Sharing? No problem! | — | 303 | AGPL-3.0 | `Mob` |
+| [**Save Locally**](https://github.com/MateusRodCosta/SaveLocally) | Using an app that doesn't allow Saving but allows Sharing? No problem! | — | 302 | AGPL-3.0 | `Mob` |
 | [**packetry**](https://github.com/greatscottgadgets/packetry) | Fast, intuitive USB 2.0 protocol analysis application for use with Cynthion | — | 301 | BSD-3-Clause | `CLI` |
 | [**gffcompare**](https://github.com/gpertea/gffcompare) | Compare, merge and annotate GFF/GTF transcript files | — | 298 | MIT | `CLI` |
 | [**Clapgrep**](https://github.com/luleyleo/clapgrep) | Search through all your files | — | 294 | GPL-3.0 | `D` |
@@ -283,42 +283,42 @@
 | [**graphviz2drawio**](https://github.com/hbmartin/graphviz2drawio) | Convert graphviz (dot) files into draw.io / lucid (mxGraph) format | — | 276 | GPL-3.0 | `CLI` |
 | [**zchunk**](https://github.com/zchunk/zchunk) | Compressed file format for efficient deltas | — | 276 | BSD-2-Clause | `CLI` |
 | [**pmix**](https://github.com/openpmix/openpmix) | Process Management Interface for HPC environments | — | 275 | Other | `CLI` |
-| [**SysD Manager**](https://github.com/plrigaux/sysd-manager) | A user-friendly application to manage systemd's units | — | 271 | GPL-3.0 | `D` |
+| [**SysD Manager**](https://github.com/plrigaux/sysd-manager) | A user-friendly application to manage systemd's units | — | 272 | GPL-3.0 | `D` |
 | [**pkgdiff**](https://github.com/lvc/pkgdiff) | Tool for analyzing changes in software packages (e.g. RPM, DEB, TAR.GZ) | — | 258 | GPL-2.0 | `CLI` |
-| [**flock**](https://github.com/discoteq/flock) | Lock file during command | — | 248 | ISC | `CLI` |
-| [**Alfresco Community Edition**](https://github.com/Alfresco/alfresco-community-repo) | Enterprise Content Management software that handles any type of content, allowing users to easily share and collaborate on content. | — | 244 | LGPL-3.0 | `SH` |
-| [**laszip**](https://github.com/LASzip/LASzip) | Lossless LiDAR compression | — | 241 | Apache-2.0 | `CLI` |
-| [**Extend**](https://github.com/jqssun/android-display-extend) | Extend is an all-purpose display manager for any physical or virtual display. | — | 240 | GPL-3.0 | `Mob` |
-| [**Voyager**](https://github.com/AlanHuang99/Voyager) | Voyager - Material Design 3 file browser with SFTP, FTP, SMB, and WebDAV support | — | 239 | GPL-3.0 | `Mob` |
+| [**flock**](https://github.com/discoteq/flock) | Lock file during command | — | 249 | ISC | `CLI` |
+| [**Alfresco Community Edition**](https://github.com/Alfresco/alfresco-community-repo) | Enterprise Content Management software that handles any type of content, allowing users to easily share and collaborate on content. | — | 246 | LGPL-3.0 | `SH` |
+| [**Extend**](https://github.com/jqssun/android-display-extend) | Extend is an all-purpose display manager for any physical or virtual display. | — | 245 | GPL-3.0 | `Mob` |
+| [**laszip**](https://github.com/LASzip/LASzip) | Lossless LiDAR compression | — | 242 | Apache-2.0 | `CLI` |
+| [**Voyager**](https://github.com/AlanHuang99/Voyager) | Voyager - Material Design 3 file browser with SFTP, FTP, SMB, and WebDAV support | — | 241 | GPL-3.0 | `Mob` |
 | [**sdb**](https://github.com/radareorg/sdb) | Ondisk/memory hashtable based on CDB | — | 235 | MIT | `CLI` |
 | [**afsctool**](https://github.com/RJVB/afsctool) | Utility for manipulating APFS and ZFS compressed files | — | 231 | GPL-3.0 | `CLI` |
 | [**sickle**](https://github.com/najoshi/sickle) | Windowed adaptive trimming for FASTQ files using quality | — | 229 | MIT | `CLI` |
 | [**snzip**](https://github.com/kubo/snzip) | Compression/decompression tool based on snappy | — | 229 | Other | `CLI` |
+| [**Fluffy**](https://github.com/mlm-games/fluffy) | A TV friendly file manager and archive viewer | — | 227 | GPL-3.0 | `Mob` |
 | [**goleft**](https://github.com/brentp/goleft) | Tools for coverage and QC of BAM/CRAM files, including indexcov | — | 227 | MIT | `CLI` |
-| [**Fluffy**](https://github.com/mlm-games/fluffy) | A TV friendly file manager and archive viewer | — | 224 | GPL-3.0 | `Mob` |
 | [**AppEditor**](https://github.com/donadigo/appeditor) | Edit application menu | — | 218 | GPL-3.0 | `D` |
-| [**Autostarts - Block apps from starting automaticall**](https://github.com/miracle2k/android-autostarts) | See what launches at boot | — | 217 | GPL-3.0 | `Mob` |
+| [**Autostarts - Block apps from starting automaticall**](https://github.com/miracle2k/android-autostarts) | See what launches at boot | — | 218 | GPL-3.0 | `Mob` |
+| [**Share to Clipboard**](https://github.com/tengusw/share_to_clipboard) | A way to copy to clipboard straight from the share menu! | — | 206 | GPL-3.0 | `Mob` |
 | [**Lenspect**](https://github.com/vmkspv/lenspect) | Scan files for threats | — | 205 | GPL-3.0 | `D` |
-| [**Share to Clipboard**](https://github.com/tengusw/share_to_clipboard) | A way to copy to clipboard straight from the share menu! | — | 205 | GPL-3.0 | `Mob` |
 | [**stuffbin**](https://github.com/knadh/stuffbin) | Compress and embed static files and assets into Go binaries | — | 205 | Other | `CLI` |
-| [**nco**](https://github.com/nco/nco) | Command-line operators for netCDF and HDF files | — | 198 | Other | `CLI` |
+| [**nco**](https://github.com/nco/nco) | Command-line operators for netCDF and HDF files | — | 199 | Other | `CLI` |
 | [**patchutils**](https://github.com/twaugh/patchutils) | Small collection of programs that operate on patch files | — | 196 | GPL-2.0 | `CLI` |
 | [**Launch on Boot**](https://github.com/ITVlab/Launch-On-Boot) | Launches an application when the device boots | — | 194 | MIT | `Mob` |
+| [**TapDucky**](https://github.com/iodn/tap-ducky) | Run DuckyScript over USB HID. Import, schedule, and manage payloads (root) | — | 194 | GPL-3.0 | `Mob` |
 | [**USB Device Info**](https://github.com/alt236/USB-Device-Info---Android) | List USB Devices | — | 194 | — | `Mob` |
 | [**mp4v2**](https://github.com/enzo1982/mp4v2) | Read, create, and modify MP4 files | — | 191 | Other | `CLI` |
-| [**TapDucky**](https://github.com/iodn/tap-ducky) | Run DuckyScript over USB HID. Import, schedule, and manage payloads (root) | — | 191 | GPL-3.0 | `Mob` |
 | [**Simple Thank You**](https://github.com/SimpleMobileTools/Simple-Thank-You) | A warm Thank You for supporting our modern & easy Simple Mobile Tools apps! | — | 187 | GPL-3.0 | `Mob` |
 | [**chkbit**](https://github.com/laktak/chkbit) | Check your files for data corruption | — | 184 | MIT | `CLI` |
 | [**Text Tools**](https://github.com/corphish/TextTools) | Useful text related functions that can be done on the selected text | — | 184 | Apache-2.0 | `Mob` |
 | [**nfd2nfc**](https://github.com/elgar328/nfd2nfc) | Convert filesystem entry names from NFD to NFC for cross-platform compatibility | — | 183 | MIT | `CLI` |
 | [**scalapack**](https://github.com/Reference-ScaLAPACK/scalapack) | High-performance linear algebra for distributed memory machines | — | 173 | Other | `CLI` |
-| [**Katalog**](https://github.com/StephaneCouturier/Katalog) | File catalog manager | — | 170 | GPL-3.0 | `D` |
+| [**Katalog**](https://github.com/StephaneCouturier/Katalog) | File catalog manager | — | 171 | GPL-3.0 | `D` |
 | [**FileManagerSphere**](https://github.com/Ruan625Br/FileManagerSphere) | Make organizing, navigating and manipulating documents and media more efficient | — | 168 | GPL-3.0 | `Mob` |
 | [**lr**](https://github.com/leahneukirchen/lr) | File list utility with features from ls(1), find(1), stat(1), and du(1) | — | 168 | Other | `CLI` |
 | [**mlc**](https://github.com/becheran/mlc) | Check for broken links in markup files | — | 166 | MIT | `CLI` |
+| [**Biometric Bypass**](https://github.com/hxreborn/biometric-bypass) | Xposed module that skips the confirm step after face unlock | — | 165 | MIT | `Mob` |
 | [**webarchiver**](https://github.com/newzealandpaul/webarchiver) | Allows you to create Safari .webarchive files | — | 165 | GPL-3.0 | `CLI` |
-| [**Biometric Bypass**](https://github.com/hxreborn/biometric-bypass) | Xposed module that skips the confirm step after face unlock | — | 163 | MIT | `Mob` |
-| [**HDFView**](https://github.com/HDFGroup/hdfview) | Browse and edit HDF files | — | 160 | Other | `D` |
+| [**HDFView**](https://github.com/HDFGroup/hdfview) | Browse and edit HDF files | — | 161 | Other | `D` |
 | [**Dropboxignore**](https://github.com/sp1thas/dropboxignore) | It's all about the missing .dropboxignore file | — | 159 | GPL-3.0 | `D` |
 | [**fuzzy-find**](https://github.com/silentbicycle/ff) | Fuzzy filename finder matching across directories as well as files | — | 159 | — | `CLI` |
 | [**NFO Viewer**](https://github.com/otsaloma/nfoview) | Viewer for NFO files | — | 159 | GPL-3.0 | `D` |
@@ -336,8 +336,8 @@
 | [**USB Descriptor Explorer**](https://github.com/iodn/android-usb-device-info) | Inspect USB devices with full descriptor and HID details | — | 138 | GPL-3.0 | `Mob` |
 | [**sarif-fmt**](https://github.com/psastras/sarif-rs) | Pretty print SARIF files to easy human readable output | — | 137 | MIT | `CLI` |
 | [**rename**](https://github.com/ap/rename) | Perl-powered file rename script with many helpful built-ins | — | 136 | Other | `CLI` |
+| [**Just Delete Me**](https://github.com/AmanoTeam/JustDeleteMe) | A directory of direct links to help you delete your account from web services | — | 133 | LGPL-3.0 | `Mob` |
 | [**rmrfrs**](https://github.com/trinhminhtriet/rmrfrs) | Filesystem cleaning tool | — | 133 | MIT | `CLI` |
-| [**Just Delete Me**](https://github.com/AmanoTeam/JustDeleteMe) | A directory of direct links to help you delete your account from web services | — | 132 | LGPL-3.0 | `Mob` |
 | [**hexedit**](https://github.com/pixel/hexedit) | View and edit files in hexadecimal or ASCII | — | 130 | GPL-2.0 | `CLI` |
 | [**Vaults**](https://github.com/mpobaschnig/vaults) | Keep important files safe | — | 130 | GPL-3.0 | `D` |
 | [**marcli**](https://github.com/hectorcorrea/marcli) | Parse MARC (ISO 2709) files | — | 128 | MIT | `CLI` |
@@ -347,12 +347,12 @@
 | [**Registry Spy**](https://github.com/andyjsmith/Registry-Spy) | Browse Windows registry files | — | 122 | GPL-3.0 | `D` |
 | [**ncompress**](https://github.com/vapier/ncompress) | Fast, simple LZW file compressor | — | 117 | Unlicense | `CLI` |
 | [**Rufid**](https://github.com/GPLaider/rufid) | Write and recover bootable USB media | — | 117 | GPL-3.0 | `Mob` |
-| [**SimbaDroid**](https://github.com/buttercookie42/SimbaDroid) | A simple SMB file server (needs root) | — | 117 | MPL-2.0 | `Mob` |
 | [**dfc**](https://github.com/Rolinh/dfc) | Display graphs and colors of file system space/usage | — | 116 | BSD-3-Clause | `CLI` |
-| [**Keysh**](https://github.com/hufrea/keysh) | Volume buttons handler | — | 114 | Apache-2.0 | `Mob` |
+| [**SimbaDroid**](https://github.com/buttercookie42/SimbaDroid) | A simple SMB file server (needs root) | — | 116 | MPL-2.0 | `Mob` |
+| [**Keysh**](https://github.com/hufrea/keysh) | Volume buttons handler | — | 115 | Apache-2.0 | `Mob` |
 | [**YkDroid**](https://github.com/pp3345/ykDroid) | YubiKey challenge-response USB and NFC driver | — | 113 | GPL-3.0 | `Mob` |
 | [**Files**](https://github.com/surf5726/documentsui-shortcut) | Open Android's built-in Files app. | — | 112 | Other | `Mob` |
-| [**Proxmox VE**](https://github.com/proxmox/pve-manager) ★ | KVM and LXC virtualization platform. | VMware vSphere, Hyper-V | 111 | — | `SH` `W` |
+| [**Proxmox VE**](https://github.com/proxmox/pve-manager) ★ | KVM and LXC virtualization platform. | VMware vSphere, Hyper-V | 112 | — | `SH` `W` |
 | [**cmake-lint**](https://github.com/cmake-lint/cmake-lint) | Static code checker for CMake files | — | 110 | Apache-2.0 | `CLI` |
 | [**fits**](https://github.com/fitstool/fits) | File Information Tool Set | — | 110 | LGPL-2.1 | `CLI` |
 | [**KeepOn - Keep your screen on smartly!**](https://github.com/twentynine78/KeepOn) | Keep your screen on smartly and easily with Quick Settings. | — | 109 | Apache-2.0 | `Mob` |
@@ -364,7 +364,7 @@
 | [**OnStop2FinishAndRemoveTask**](https://github.com/takusan23/OnStop2FinishAndRemoveTask) | If change other app, Auto close task in prev app. Required Shizuku APP. | — | 104 | Apache-2.0 | `Mob` |
 | [**duff**](https://github.com/elmindreda/duff) | Quickly find duplicates in a set of files from the command-line | — | 103 | Other | `CLI` |
 | [**t2sz**](https://github.com/martinellimarco/t2sz) | Compress a file into a seekable zstd with per-file seeking for tar archives | — | 101 | GPL-3.0 | `CLI` |
-| [**FileFlow**](https://github.com/BURG3R5/FileFlow) | Organize files automatically | — | 99 | GPL-3.0 | `Mob` |
+| [**FileFlow**](https://github.com/BURG3R5/FileFlow) | Organize files automatically | — | 100 | GPL-3.0 | `Mob` |
 | [**NFC Reader**](https://github.com/mueller-ma/NFCReader) | Read NFC tags | — | 98 | Apache-2.0 | `Mob` |
 | [**mkvtomp4**](https://github.com/gavinbeatty/mkvtomp4) | Convert mkv files to mp4 | — | 97 | MIT | `CLI` |
 | [**vcfexpress**](https://github.com/brentp/vcfexpress) | Filter and format VCF/BCF files with Lua expressions | — | 95 | MIT | `CLI` |
@@ -394,24 +394,24 @@
 | [**Power App \| Simple Power Menu [Root only]**](https://github.com/Domi04151309/PowerApp) | A simple app with power options. Free, no ads and open source. | — | 66 | GPL-3.0 | `Mob` |
 | [**Phone Saver**](https://github.com/ScreamingHawk/phone-saver) | Save files via Share menu | — | 64 | MIT | `Mob` |
 | [**Tap 'n' Turn**](https://github.com/gabm/TapAndTurn) | Confirm before the screen orientation gets applied | — | 63 | GPL-3.0 | `Mob` |
+| [**Buge Files**](https://github.com/BugeStudioTeam/Buge-Files) | A simple, easy-to-use, and powerful file manager | — | 61 | GPL-3.0 | `Mob` |
 | [**Burkan**](https://github.com/barq-al-layl/Burkan) | Keeps your Galaxy S23 on the Vulkan renderer, even after a restart | — | 61 | Apache-2.0 | `Mob` |
 | [**Splitcat**](https://github.com/vogonwann/splitcat) | Simple application for splitting and merging files. | — | 61 | MIT | `D` |
 | [**msktutil**](https://github.com/msktutil/msktutil) | Active Directory keytab management | — | 60 | GPL-2.0 | `CLI` |
 | [**syntaxerl**](https://github.com/ten0s/syntaxerl) | Syntax checker for Erlang code and config files | — | 60 | MIT | `CLI` |
 | [**Serigy**](https://github.com/CleoMenezesJr/Serigy) | Manage your clipboard minimally | — | 58 | GPL-3.0 | `D` |
-| [**Buge Files**](https://github.com/BugeStudioTeam/Buge-Files) | A simple, easy-to-use, and powerful file manager | — | 56 | GPL-3.0 | `Mob` |
+| [**Discover Feed Filter**](https://github.com/hxreborn/discover-ads-filter) | Hides ads, sponsored cards and clickbait in Google Discover | — | 57 | GPL-3.0 | `Mob` |
 | [**Power Button Tile**](https://github.com/rascarlo/PowerButtonTile) | Add up to 3 quick settings tiles to the quick settings layout | — | 56 | GPL-3.0 | `Mob` |
-| [**Discover Feed Filter**](https://github.com/hxreborn/discover-ads-filter) | Hides ads, sponsored cards and clickbait in Google Discover | — | 55 | GPL-3.0 | `Mob` |
 | [**genext2fs**](https://github.com/bestouff/genext2fs) | Generates an ext2 filesystem as a normal (non-root) user | — | 55 | GPL-2.0 | `CLI` |
 | [**Akizip**](https://github.com/AkiZip/AkiZip) | A modern front-end for 7-Zip on GNOME | — | 51 | GPL-3.0 | `D` |
 | [**Mute reminder**](https://github.com/mueller-ma/MuteReminder) | Remind you to mute media | — | 50 | Apache-2.0 | `Mob` |
 | [**quotatool**](https://github.com/ekenberg/quotatool) | Edit disk quotas from the command-line | — | 49 | GPL-2.0 | `CLI` |
 | [**Share 2 Archive Today**](https://github.com/gabefair/Share-2-Archive-Today) | Share a URL to Archive.today and Archive.Is | — | 49 | GPL-3.0 | `Mob` |
 | [**DataStats**](https://github.com/takke/DataStats) | View bandwith usage | — | 47 | Apache-2.0 | `Mob` |
+| [**DevSwitch**](https://github.com/retransmit/DevSwitch) | Toggle developer options, USB and wireless debugging, with Quick Settings tiles | — | 47 | GPL-3.0 | `Mob` |
 | [**Prepaid Balance**](https://github.com/mueller-ma/PrepaidBalance) | Keep track your prepaid balance | — | 46 | Apache-2.0 | `Mob` |
 | [**Fall**](https://github.com/Gh05t-1337/Fall) | Lets your phone scream if it moves too fast | — | 45 | GPL-3.0 | `Mob` |
 | [**cdargs**](https://github.com/cbxbiker61/cdargs) | Directory bookmarking system - Enhanced cd utilities | — | 44 | GPL-2.0 | `CLI` |
-| [**DevSwitch**](https://github.com/retransmit/DevSwitch) | Toggle developer options, USB and wireless debugging, with Quick Settings tiles | — | 44 | GPL-3.0 | `Mob` |
 | [**Auto Shine**](https://github.com/Valent-in/Auto-Shine) | Automatic screen brightness adjustment | — | 43 | GPL-3.0 | `Mob` |
 | [**Scopebuddy GUI**](https://github.com/rfrench3/scopebuddy-gui) | Configure Gamescope and more | — | 43 | LGPL-3.0 | `D` |
 | [**NFC Archiver**](https://github.com/mezinster/nfcarchiver) | Store and restore files across multiple NFC tags | — | 42 | MIT | `Mob` |
@@ -423,17 +423,17 @@
 | [**Teyin**](https://github.com/rama-io/teyin) | Lightweight, privacy-first file manager designed for speed and simplicity | — | 38 | GPL-3.0 | `Mob` |
 | [**Spruce**](https://github.com/shonubot/Spruce) | Reclaim disk space | — | 35 | Other | `D` |
 | [**Caff**](https://github.com/goll72/caff) | Quick settings tile providing caffeine mode functionality (keep display on) | — | 34 | BSD-2-Clause | `Mob` |
+| [**Vadhod APK Extractor**](https://github.com/pgxor/com.vadhod.apkextractor) | Offline, privacy-first APK extractor with proper split-APK support. | — | 34 | GPL-3.0 | `Mob` |
 | [**KeyStoreViewer: App Signatures**](https://github.com/qdsfdhvh/KeyStoreViewer) | Inspect app and APK signing certificates, fingerprints, and public keys. | — | 33 | GPL-3.0 | `Mob` |
 | [**ttf2eot**](https://github.com/wget/ttf2eot) | Convert TTF files to EOT | — | 33 | — | `CLI` |
-| [**Vadhod APK Extractor**](https://github.com/pgxor/com.vadhod.apkextractor) | Offline, privacy-first APK extractor with proper split-APK support. | — | 33 | GPL-3.0 | `Mob` |
 | [**OOS Firmware Extractor**](https://github.com/c4ffein/OOS-firmware-updater) | Extract firmware from official Oneplus roms | — | 32 | MIT | `Mob` |
 | [**Tuned Switcher**](https://github.com/xvitaly/tuned-switcher) | Performance profile manager | — | 32 | GPL-3.0 | `D` |
 | [**Omni Files**](https://github.com/vayun-mathur/Omni-Files) | A powerful file explorer app that can edit many different types of files | — | 31 | GPL-3.0 | `Mob` |
 | [**afio**](https://github.com/kholtman/afio) | Creates cpio-format archives | — | 30 | Other | `CLI` |
 | [**lsusb-laniksj**](https://github.com/LanikSJ/lsusb) | List USB devices, just like the Linux lsusb command | — | 30 | MIT | `CLI` |
 | [**maeparser**](https://github.com/schrodinger/maeparser) | Maestro file parser | — | 30 | MIT | `CLI` |
+| [**ClipHistory**](https://github.com/saroo98/cliphistory-android) | Private clipboard history with an authorised Shizuku recorder | — | 29 | MIT | `Mob` |
 | [**NX Dump Client**](https://github.com/v1993/nxdumpclient) | Client for dumping over USB with nxdumptool | — | 29 | GPL-3.0 | `D` |
-| [**ClipHistory**](https://github.com/saroo98/cliphistory-android) | Private clipboard history with an authorised Shizuku recorder | — | 28 | MIT | `Mob` |
 | [**dwarf**](https://github.com/elboza/dwarf-ng) | Object file manipulation tool | — | 28 | GPL-2.0 | `CLI` |
 | [**OpenDSP-4x4**](https://github.com/GlassOnTin/opendsp-4x4) | Open control for the t.racks DSP 4x4 Mini Pro over USB-OTG. | — | 28 | AGPL-3.0 | `Mob` |
 | [**tenyr**](https://github.com/kulp/tenyr) | 32-bit computing environment (including simulated CPU) | — | 28 | Other | `CLI` |
@@ -441,11 +441,11 @@
 | [**HomeBot**](https://github.com/cu-kha/homebot) | Remap the home button long press | — | 27 | MIT | `Mob` |
 | [**OnePlus ARB Checker**](https://github.com/Bartixxx32/oparbcheckapp) | Check Anti-Rollback (ARB) index for OnePlus devices to ensure safe updates. | — | 27 | GPL-3.0 | `Mob` |
 | [**Middor**](https://github.com/nktnet1/middor) | Mirror applications for HUD display with horizontal flip. | — | 26 | AGPL-3.0 | `Mob` |
-| [**FakeBlankScreen**](https://github.com/TranslucentFoxHuman/FakeBlankScreen) | An application that only displays a black screen to reduce power consumption. | — | 24 | MIT | `Mob` |
+| [**FakeBlankScreen**](https://github.com/TranslucentFoxHuman/FakeBlankScreen) | An application that only displays a black screen to reduce power consumption. | — | 25 | MIT | `Mob` |
 | [**Display Toggle**](https://github.com/UlyssesZh/DisplayToggle) | Toggle the physical display on and off without locking the screen | — | 23 | MIT | `Mob` |
-| [**Circadian Display**](https://github.com/tomar-mohit/circadian-display) | Adaptive screen warmth and dimming curves for better evening comfort and sleep. | — | 22 | Other | `Mob` |
-| [**Pile**](https://github.com/rubenalfon/Pile) | Organize your documents with tags. Private, offline, and built for you. | — | 22 | Apache-2.0 | `Mob` |
-| [**Smashed Pumpkin**](https://github.com/Rotstein007/smashed-pumpkin) | Manage Pumpkin Minecraft servers in GNOME style | — | 22 | Other | `D` |
+| [**Pile**](https://github.com/rubenalfon/Pile) | Organize your documents with tags. Private, offline, and built for you. | — | 23 | Apache-2.0 | `Mob` |
+| [**Smashed Pumpkin**](https://github.com/Rotstein007/smashed-pumpkin) | Manage Pumpkin Minecraft servers in GNOME style | — | 23 | Other | `D` |
+| [**Circadian Display**](https://github.com/tomar-mohit/circadian-display) | Adaptive screen warmth and dimming curves for better evening comfort. | — | 22 | Other | `Mob` |
 | [**signify-osx**](https://github.com/jpouellet/signify-osx) | Cryptographically sign and verify files | — | 21 | ISC | `CLI` |
 | [**Stims**](https://github.com/AquilaIgnis/stims) | Keep your screen awake while specific apps are in the foreground. | — | 21 | GPL-3.0 | `Mob` |
 | [**Enroll**](https://github.com/cosmic-ext-orbit/enroll) | Register fingerprints | — | 20 | MPL-2.0 | `D` |
@@ -457,13 +457,13 @@
 | [**Init.d Light**](https://github.com/x1125/initd-light) | Add missing init.d support | — | 17 | MIT | `Mob` |
 | [**MobiloSignal**](https://github.com/Eb43/phonesignalstrength) | Find the best spot for calls and mobile internet by seeing signal strength | — | 17 | GPL-3.0 | `Mob` |
 | [**ClipVault**](https://github.com/kaduvert/AClipBoardManager) | ClipBoard Manager with history, selection and management. Needs LSPosed / Root | — | 16 | CC0-1.0 | `Mob` |
+| [**Homelab**](https://github.com/AnARCHIS12/homelab) | Modern native all-in-one dashboard for self-hosted services and homelabs | — | 16 | Apache-2.0 | `Mob` |
 | [**OpenDefault**](https://github.com/rickymohk/OpenDefault) | Help opening URLs with default App | — | 16 | Apache-2.0 | `Mob` |
 | [**Photometry**](https://github.com/dlippok/photometric-viewer) | View photometric files | — | 16 | MIT | `D` |
 | [**RedTrigger**](https://github.com/zampierilucas/RedTrigger) | System-wide shoulder triggers for Nubia Red Magic phones | — | 16 | MIT | `Mob` |
 | [**Ant Renamer Qt**](https://github.com/morfredus/ant-renamer-qt) | Rename many files at once | — | 15 | GPL-2.0 | `D` |
 | [**BackgroundWorkAround**](https://github.com/confidenseuide/BackgroundWorkAround) | BackgroundWorkAround: app for background survival. | — | 15 | Unlicense | `Mob` |
 | [**Battery Tile**](https://github.com/pgaskin/batterytile) | QS tile with detailed battery information. | — | 15 | MIT | `Mob` |
-| [**Homelab**](https://github.com/AnARCHIS12/homelab) | Modern native all-in-one dashboard for self-hosted services and homelabs | — | 15 | Apache-2.0 | `Mob` |
 | [**Mimic**](https://github.com/ArijanJ/Mimic) | Easily manage default applications | — | 15 | GPL-2.0 | `D` |
 | [**OpenShift**](https://github.com/LibreShift/OpenShift) | Adjust screen color values | — | 15 | GPL-3.0 | `Mob` |
 | [**Installalogs**](https://github.com/seoulcodingcafe/Installalogs) | Installation logs: Log application installations and updates | — | 13 | GPL-3.0 | `Mob` |
@@ -471,18 +471,18 @@
 | [**SimpleAppDowngrader [ROOT]**](https://github.com/GaryOderNichts/SimpleAppDowngrader) | Downgrades installed apps with an apk-file | — | 13 | Apache-2.0 | `Mob` |
 | [**Get Foreground Activity**](https://github.com/seguri/GetForegroundActivity) | Show current foreground activity | — | 12 | Apache-2.0 | `Mob` |
 | [**SaveAsTxt**](https://github.com/seoulcodingcafe/SaveAsTxt) | Very small tool to save as txt from share menu of other applications | — | 12 | GPL-3.0 | `Mob` |
+| [**Simple Cleanup**](https://github.com/EmmanuelMess/Simple-Cleanup) | Clean unneeded files with one click | — | 12 | GPL-3.0 | `Mob` |
 | [**Voice Mail Player**](https://github.com/Groomiac/voicemailplayer) | Play media files through phone's ear-piece | — | 12 | GPL-3.0 | `Mob` |
 | [**Fairphone Checkup**](https://github.com/WeAreFairphone/FP2-Checkup) | Test various components of your device | — | 11 | Other | `Mob` |
 | [**MuseAmp**](https://github.com/TAPSOSS/MuseAmp) | Normalize the volume in audio files | — | 11 | BSD-3-Clause | `D` |
-| [**Simple Cleanup**](https://github.com/EmmanuelMess/Simple-Cleanup) | Clean unneeded files with one click | — | 11 | GPL-3.0 | `Mob` |
 | [**Folderlogs**](https://github.com/seoulcodingcafe/Folderlogs) | Scan and log changes in folders | — | 9 | GPL-3.0 | `Mob` |
+| [**USB Debug Guard**](https://github.com/Nongfsq/usb-debug-guard) | Turn the screen off during long USB debugging sessions while keeping ADB alive | — | 9 | Apache-2.0 | `Mob` |
 | [**OnePlus Laser Tool**](https://github.com/Bartixxx32/OpLaserTool) | Professional laser rangefinder for OnePlus devices with Laser AF hardware. | — | 8 | GPL-3.0 | `Mob` |
 | [**Scrunch**](https://github.com/DenyTheFlowerpot/Scrunch) | Play sounds whenever you fold or unfold your Galaxy Z Fold. | — | 8 | EUPL-1.2 | `Mob` |
 | [**bibtexconv**](https://github.com/dreibh/bibtexconv) | BibTeX file converter | — | 7 | GPL-3.0 | `CLI` |
 | [**Make Some Noise**](https://github.com/psa-jforestier/makesomenoise) | Push a button, or move your phone, to make some noise | — | 7 | GPL-3.0 | `Mob` |
 | [**Rebooter**](https://github.com/GIRATOR/Rebooter) | Reboot device on schedule or variety of conditions | — | 7 | GPL-3.0 | `Mob` |
 | [**TouchDetector**](https://github.com/sujithkanna/TouchDetector) | Show touches on screen | — | 7 | Apache-2.0 | `Mob` |
-| [**USB Debug Guard**](https://github.com/Nongfsq/usb-debug-guard) | Turn the screen off during long USB debugging sessions while keeping ADB alive | — | 7 | Apache-2.0 | `Mob` |
 | [**Battery Info**](https://github.com/her01n/battery-info) | Shows informations about the system battery. | — | 6 | GPL-3.0 | `D` |
 | [**QuickAccess**](https://github.com/g-fb/quickaccess) | A global menu giving you quick access to folders and custom commands. | — | 6 | LGPL-3.0 | `D` |
 | [**Recent Filter**](https://github.com/Unrud/recent-filter) | Exclude files and folders from recently used files | — | 6 | GPL-3.0 | `D` |
@@ -492,10 +492,10 @@
 | [**Simple File Manager**](https://github.com/jaival-11/Simple-File-Manager) | No bloat simple file manager | — | 5 | GPL-3.0 | `Mob` |
 | [**Yanklog**](https://github.com/act1labs/yanklog-linux) | Searchable clipboard history | — | 5 | MIT | `D` |
 | [**Clipboard Server**](https://github.com/q962/ClipboardServer) | Clipboard data collector | — | 4 | MIT | `D` |
+| [**CPU Spy**](https://github.com/zoff99/cpuspy) | CPU frequency stats | — | 4 | Other | `Mob` |
 | [**Dnd Toggle**](https://github.com/BackSlasher/dnd-toggle) | Toggle DND from a Quick Settings tile | — | 4 | GPL-3.0 | `Mob` |
 | [**File85Toolkit**](https://github.com/goofwear/File85Toolkit) | Lightweight file compression and decompression using LZMA + Base85. | — | 4 | Other | `Mob` |
 | [**Web Archive**](https://github.com/mhhemati0/WebArchive) | Browse Websites Offline! | — | 4 | GPL-3.0 | `D` |
-| [**CPU Spy**](https://github.com/zoff99/cpuspy) | CPU frequency stats | — | 3 | Other | `Mob` |
 | [**Auto Profiles**](https://github.com/The-First-King/Auto-Profiles) | Lightweight utility for LineageOS that switches System Profiles automatically | — | 2 | GPL-3.0 | `Mob` |
 | [**ps2eps**](https://github.com/roland-bless/ps2eps) | Convert PostScript to EPS files | — | 2 | GPL-2.0 | `CLI` |
 | [**Tapjacking Bypass**](https://github.com/ephemera42/TapjackingBypass) | Allow obscured touches for specific apps | — | 2 | GPL-3.0 | `Mob` |

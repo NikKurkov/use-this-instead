@@ -6,27 +6,27 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Supabase**](https://github.com/supabase/supabase) ★ | Postgres, auth, storage, realtime and edge functions. | Firebase | 115.5k | Apache-2.0 | `SH` `W` |
-| [**Meilisearch**](https://github.com/meilisearch/meilisearch) ★ | Search engine with instant search-as-you-type. | Algolia | 60k | Other | `SH` |
-| [**Appwrite**](https://github.com/appwrite/appwrite) ★ | Complete backend server for web and mobile. | Firebase | 58.6k | BSD-3-Clause | `SH` |
-| [**ClickHouse**](https://github.com/ClickHouse/ClickHouse) ★ | Column-oriented analytical database. | Snowflake, BigQuery | 51.2k | Apache-2.0 | `SH` |
-| [**DuckDB**](https://github.com/duckdb/duckdb) ★ | Embedded, very fast analytical SQL engine. | Snowflake (local analytics) | 43.4k | MIT | `CLI` |
+| [**Supabase**](https://github.com/supabase/supabase) ★ | Postgres, auth, storage, realtime and edge functions. | Firebase | 115.7k | Apache-2.0 | `SH` `W` |
+| [**Meilisearch**](https://github.com/meilisearch/meilisearch) ★ | Search engine with instant search-as-you-type. | Algolia | 60.1k | Other | `SH` |
+| [**Appwrite**](https://github.com/appwrite/appwrite) ★ | Complete backend server for web and mobile. | Firebase | 58.7k | BSD-3-Clause | `SH` |
+| [**ClickHouse**](https://github.com/ClickHouse/ClickHouse) ★ | Column-oriented analytical database. | Snowflake, BigQuery | 51.3k | Apache-2.0 | `SH` |
+| [**DuckDB**](https://github.com/duckdb/duckdb) ★ | Embedded, very fast analytical SQL engine. | Snowflake (local analytics) | 43.5k | MIT | `CLI` |
 | [**dumpling**](https://github.com/pingcap/tidb) | Creating SQL dump from a MySQL-compatible database | — | 40.8k | Apache-2.0 | `CLI` |
 | [**drawDB**](https://github.com/drawdb-io/drawdb) | Browser-based visual and DBML database diagram editor and SQL generator for MySQL, PostgreSQL, SQLite, MariaDB, MSSQL and Oracle. | — | 40.5k | AGPL-3.0 | `SH` |
 | [**sqlmap**](https://github.com/sqlmapproject/sqlmap) | Penetration testing for SQL injection and database servers | — | 39.1k | Other | `CLI` |
-| [**Qdrant**](https://github.com/qdrant/qdrant) ★ | Vector search database. | Pinecone, Weaviate Cloud | 35.7k | Apache-2.0 | `SH` |
-| [**rocksdb**](https://github.com/meta/rocksdb) | Embeddable, persistent key-value store for fast storage | — | 32.3k | GPL-2.0 | `CLI` |
+| [**Qdrant**](https://github.com/qdrant/qdrant) ★ | Vector search database. | Pinecone, Weaviate Cloud | 35.8k | Apache-2.0 | `SH` |
+| [**rocksdb**](https://github.com/meta/rocksdb) | Embeddable, persistent key-value store for fast storage | — | 32.4k | GPL-2.0 | `CLI` |
 | [**Hasura GraphQL Engine**](https://github.com/hasura/graphql-engine) ★ | Instant GraphQL API from your database. | Hasura Cloud | 32.1k | Apache-2.0 | `SH` |
 | [**Dragonfly**](https://github.com/dragonflydb/dragonfly) ★ | High-performance in-memory store compatible with Redis and Memcached. | Redis | 32k | Other | `SH` |
+| [**dbx-cli**](https://github.com/t8y2/dbx) | Command-line interface for DBX database connections, schema, and safe queries | — | 31.9k | Apache-2.0 | `CLI` |
 | [**influxdb**](https://github.com/influxdata/influxdb) | Time series, events, and metrics database | — | 31.8k | Apache-2.0 | `CLI` |
-| [**dbx-cli**](https://github.com/t8y2/dbx) | Command-line interface for DBX database connections, schema, and safe queries | — | 31.7k | Apache-2.0 | `CLI` |
 | [**Chroma**](https://github.com/chroma-core/chroma) ★ | Embeddable vector database for AI apps. | Pinecone | 29.8k | Apache-2.0 | `SH` |
 | [**Valkey**](https://github.com/valkey-io/valkey) ★ | BSD-licensed Redis fork under the Linux Foundation. | Redis (after the license change) | 27.9k | BSD-3-Clause | `SH` |
 | [**postgrest**](https://github.com/PostgREST/postgrest) | Serves a fully RESTful API from any existing PostgreSQL database | — | 27.8k | MIT | `CLI` |
 | [**Typesense**](https://github.com/typesense/typesense) ★ | Fast, typo-tolerant search. | Algolia | 27.2k | GPL-3.0 | `SH` |
 | [**turso**](https://github.com/tursodatabase/turso) | Interactive SQL shell for Turso | — | 25.4k | MIT | `CLI` |
 | [**Dub**](https://github.com/dubinc/dub.link) ★ | Modern link management and analytics. | Bitly | 25.2k | Other | `SH` `W` |
-| [**pgvector**](https://github.com/pgvector/pgvector) | Open-source vector similarity search for Postgres | — | 23.8k | Other | `CLI` |
+| [**pgvector**](https://github.com/pgvector/pgvector) | Open-source vector similarity search for Postgres | — | 23.9k | Other | `CLI` |
 | [**ChartDB**](https://github.com/chartdb/chartdb) | Database diagrams editor that allows you to visualize and design your DB with a single query. | — | 23.2k | AGPL-3.0 | `SH` |
 | [**PostgreSQL**](https://github.com/postgres/postgres) ★ | Advanced relational database. | Oracle, SQL Server | 23k | Other | `SH` |
 | [**vitess**](https://github.com/vitessio/vitess) | Database clustering system for horizontal scaling of MySQL | — | 21.4k | Apache-2.0 | `CLI` |
@@ -34,7 +34,7 @@
 | [**NATS**](https://github.com/nats-io/nats-server) ★ | Lightweight, high-performance messaging system. | Kafka (Confluent Cloud) | 21.2k | Apache-2.0 | `SH` |
 | [**golang-migrate**](https://github.com/golang-migrate/migrate) | Database migrations CLI tool | — | 19.1k | Other | `CLI` |
 | [**sqlc**](https://github.com/sqlc-dev/sqlc) | Generate type safe Go from SQL | — | 18.5k | MIT | `CLI` |
-| [**victoriametrics**](https://github.com/VictoriaMetrics/VictoriaMetrics) | Cost-effective and scalable monitoring solution and time series database | — | 18.2k | Apache-2.0 | `CLI` |
+| [**victoriametrics**](https://github.com/VictoriaMetrics/VictoriaMetrics) | Cost-effective and scalable monitoring solution and time series database | — | 18.3k | Apache-2.0 | `CLI` |
 | [**rqlite**](https://github.com/rqlite/rqlite) | Lightweight, distributed relational database built on SQLite | — | 18k | MIT | `CLI` |
 | [**sqlx-cli**](https://github.com/transact-rs/sqlx) | Command-line utility for SQLx, the Rust SQL toolkit | — | 17.8k | Apache-2.0 | `CLI` |
 | [**questdb**](https://github.com/questdb/questdb) | Time Series Database | — | 17.6k | Apache-2.0 | `CLI` |
@@ -43,7 +43,7 @@
 | [**cayley**](https://github.com/cayleygraph/cayley) | Graph database inspired by Freebase and Knowledge Graph | — | 15.1k | Apache-2.0 | `CLI` |
 | [**juicefs**](https://github.com/juicedata/juicefs) | Cloud-based, distributed POSIX file system built on top of Redis and S3 | — | 14.8k | Apache-2.0 | `CLI` |
 | [**Bytebase**](https://github.com/bytebase/bytebase) | Safe database schema change and version control for DevOps teams, supports MySQL, PostgreSQL, TiDB, ClickHouse, and Snowflake. | — | 14.8k | Other | `SH` |
-| [**Unleash**](https://github.com/Unleash/unleash) ★ | Feature flags and gradual rollouts. | LaunchDarkly | 14.3k | AGPL-3.0 | `SH` `W` |
+| [**Unleash**](https://github.com/Unleash/unleash) ★ | Feature flags and gradual rollouts. | LaunchDarkly | 14.4k | AGPL-3.0 | `SH` `W` |
 | [**OpenSearch**](https://github.com/opensearch-project/OpenSearch) ★ | Elasticsearch fork for search and log analytics. | Elastic Cloud | 14.1k | Apache-2.0 | `SH` |
 | [**gh-ost**](https://github.com/github/gh-ost) | Triggerless online schema migration solution for MySQL | — | 13.7k | MIT | `CLI` |
 | [**trino**](https://github.com/trinodb/trino) | Distributed SQL query engine for big data | — | 13.6k | Apache-2.0 | `CLI` |
@@ -53,16 +53,16 @@
 | [**Manticore Search**](https://github.com/manticoresoftware/manticoresearch) | Full-text search and data analytics, with fast response time for small, medium and big data. | Elasticsearch | 12.1k | GPL-3.0 | `CLI` `SH` |
 | [**goose**](https://github.com/pressly/goose) | Go Language's command-line interface for database migrations | — | 11.8k | Other | `CLI` |
 | [**Datasette**](https://github.com/simonw/datasette) | Explore and publish data with easy import and export and database management. | — | 11.7k | Apache-2.0 | `SH` |
-| [**osv-scanner**](https://github.com/google/osv-scanner) | Vulnerability scanner which uses the OSV database | — | 11.6k | Apache-2.0 | `CLI` |
+| [**osv-scanner**](https://github.com/google/osv-scanner) | Vulnerability scanner which uses the OSV database | — | 11.7k | Apache-2.0 | `CLI` |
 | [**FerretDB**](https://github.com/FerretDB/FerretDB) ★ | MongoDB-compatible database on top of Postgres. | MongoDB Atlas | 11.1k | Apache-2.0 | `SH` |
-| [**prqlc**](https://github.com/PRQL/prql) | Simple, powerful, pipelined SQL replacement | — | 10.9k | Apache-2.0 | `CLI` |
+| [**prqlc**](https://github.com/PRQL/prql) | Simple, powerful, pipelined SQL replacement | — | 11k | Apache-2.0 | `CLI` |
+| [**Flagsmith**](https://github.com/Flagsmith/flagsmith) ★ | Feature flags and remote config. | LaunchDarkly | 10.6k | BSD-3-Clause | `SH` `W` |
 | [**electric**](https://github.com/neondatabase/electric) | Real-time sync for Postgres | — | 10.4k | Apache-2.0 | `CLI` |
-| [**Flagsmith**](https://github.com/Flagsmith/flagsmith) ★ | Feature flags and remote config. | LaunchDarkly | 10.4k | BSD-3-Clause | `SH` `W` |
 | [**flyway**](https://github.com/flyway/flyway) | Database version control to control migrations | — | 10.2k | Apache-2.0 | `CLI` |
 | [**pgweb**](https://github.com/sosedoff/pgweb) | Web-based PostgreSQL database browser | — | 9.6k | MIT | `CLI` |
 | [**immudb**](https://github.com/codenotary/immudb) | Lightweight, high-speed immutable database | — | 9.1k | Other | `CLI` |
 | [**Redis Insight**](https://github.com/redis/RedisInsight) | Developer GUI for Redis, by Redis | — | 8.9k | Other | `D` |
-| [**atlas**](https://github.com/ariga/atlas) | Database toolkit | — | 8.8k | Apache-2.0 | `CLI` |
+| [**atlas**](https://github.com/ariga/atlas) | Database toolkit | — | 8.9k | Apache-2.0 | `CLI` |
 | [**GrowthBook**](https://github.com/growthbook/growthbook) ★ | Feature flags and A/B testing. | LaunchDarkly, Optimizely | 8.7k | Other | `SH` `W` |
 | [**ssdb**](https://github.com/ideawu/ssdb) | NoSQL database supporting many data structures: Redis alternative | — | 8.3k | BSD-3-Clause | `CLI` |
 | [**steampipe**](https://github.com/turbot/steampipe) | Use SQL to instantly query your cloud services | — | 8k | AGPL-3.0 | `CLI` |
@@ -93,7 +93,7 @@
 | [**redka**](https://github.com/nalgeon/redka) | Redis re-implemented with SQLite | — | 4.6k | BSD-3-Clause | `CLI` |
 | [**typedb**](https://github.com/typedb/typedb) | Strongly-typed database with a rich and logical type system | — | 4.5k | MPL-2.0 | `CLI` |
 | [**fselect**](https://github.com/jhspetersson/fselect) | Find files with SQL-like queries | — | 4.5k | Apache-2.0 | `CLI` |
-| [**lazysql**](https://github.com/jorgerojas26/lazysql) | Cross-platform TUI database management tool | — | 4.4k | MIT | `CLI` |
+| [**lazysql**](https://github.com/jorgerojas26/lazysql) | Cross-platform TUI database management tool | — | 4.5k | MIT | `CLI` |
 | [**dqlite**](https://github.com/canonical/dqlite) | Embeddable, replicated and fault-tolerant SQLite-powered engine | — | 4.4k | Other | `CLI` |
 | [**tbls**](https://github.com/k1LoW/tbls) | CI-Friendly tool to document a database | — | 4.4k | MIT | `CLI` |
 | [**wal-g**](https://github.com/wal-g/wal-g) | Archival restoration tool for databases | — | 4.4k | Other | `CLI` |
@@ -127,8 +127,8 @@
 | [**dexter**](https://github.com/ankane/dexter) | Automatic indexer for Postgres | — | 2.1k | MIT | `CLI` |
 | [**graphql-cli**](https://github.com/Urigo/graphql-cli) | Command-line tool for common GraphQL development workflows | — | 2k | MIT | `CLI` |
 | [**resterm**](https://github.com/unkn0wn-root/resterm) | Terminal client for .http/.rest files with HTTP, GraphQL, and gRPC support | — | 2k | Apache-2.0 | `CLI` |
-| [**pgformatter**](https://github.com/darold/pgFormatter) | PostgreSQL syntax beautifier | — | 2k | PostgreSQL | `CLI` |
 | [**ladybug**](https://github.com/LadybugDB/ladybug) | Embedded graph database built for query speed and scalability | — | 2k | MIT | `CLI` |
+| [**pgformatter**](https://github.com/darold/pgFormatter) | PostgreSQL syntax beautifier | — | 2k | PostgreSQL | `CLI` |
 | [**reshape**](https://github.com/fabianlindfors/reshape) | Easy-to-use, zero-downtime schema migration tool for Postgres | — | 1.9k | MIT | `CLI` |
 | [**greenmask**](https://github.com/GreenmaskIO/greenmask) | PostgreSQL dump and obfuscation tool | — | 1.8k | Apache-2.0 | `CLI` |
 | [**anyquery**](https://github.com/julien040/anyquery) | Query anything with SQL | — | 1.8k | Other | `CLI` |
@@ -163,11 +163,11 @@
 | [**temporal_tables**](https://github.com/arkhipov/temporal_tables) | Temporal Tables PostgreSQL Extension | — | 1.1k | BSD-2-Clause | `CLI` |
 | [**memtier_benchmark**](https://github.com/redis/memtier_benchmark) | Redis and Memcache traffic generation and benchmarking tool | — | 1.1k | GPL-2.0 | `CLI` |
 | [**kaskade**](https://github.com/sauljabin/kaskade) | TUI for Kafka | — | 1k | MIT | `CLI` |
-| [**geoipupdate**](https://github.com/maxmind/geoipupdate) | Automatic updates of GeoIP2 and GeoIP Legacy databases | — | 993 | Apache-2.0 | `CLI` |
+| [**geoipupdate**](https://github.com/maxmind/geoipupdate) | Automatic updates of GeoIP2 and GeoIP Legacy databases | — | 992 | Apache-2.0 | `CLI` |
 | [**virtuoso**](https://github.com/openlink/virtuoso-opensource) | High-performance object-relational SQL database | — | 980 | Other | `CLI` |
 | [**pg-schema-diff**](https://github.com/stripe/pg-schema-diff) | Diff Postgres schemas and generating SQL migrations | — | 909 | MIT | `CLI` |
 | [**mongo-c-driver**](https://github.com/mongodb/mongo-c-driver) | C driver for MongoDB | — | 884 | Apache-2.0 | `CLI` |
-| [**uni**](https://github.com/arp242/uni) | Unicode database query tool for the command-line | — | 873 | MIT | `CLI` |
+| [**uni**](https://github.com/arp242/uni) | Unicode database query tool for the command-line | — | 872 | MIT | `CLI` |
 | [**sqlsmith**](https://github.com/anse1/sqlsmith) | Random SQL query generator | — | 863 | GPL-3.0 | `CLI` |
 | [**Sequeler**](https://github.com/ellie-commons/sequeler) | Friendly SQL Client | — | 844 | GPL-3.0 | `D` |
 | [**innotop**](https://github.com/innotop/innotop) | Top clone for MySQL | — | 801 | GPL-2.0 | `CLI` |
@@ -186,10 +186,10 @@
 | [**historian**](https://github.com/jcsalterego/historian) | Command-line utility for managing shell history in a SQLite database | — | 552 | Other | `CLI` |
 | [**tccutil**](https://github.com/jacobsalmela/tccutil) | Utility to modify the macOS Accessibility Database (TCC.db) | — | 551 | GPL-2.0 | `CLI` |
 | [**clangql**](https://github.com/AmrDeveloper/ClangQL) | Run a SQL like language to perform queries on C/C++ files | — | 539 | MIT | `CLI` |
-| [**graphqlite**](https://github.com/colliery-io/graphqlite) | SQLite graph database extension | — | 537 | MIT | `CLI` |
-| [**govulncheck**](https://github.com/golang/vuln) | Database client and tools for the Go vulnerability database | — | 536 | BSD-3-Clause | `CLI` |
-| [**sql-lint**](https://github.com/joereynolds/sql-lint) | SQL linter to do sanity checks on your queries and bring errors back from the DB | — | 462 | MIT | `CLI` |
+| [**graphqlite**](https://github.com/colliery-io/graphqlite) | SQLite graph database extension | — | 538 | MIT | `CLI` |
+| [**govulncheck**](https://github.com/golang/vuln) | Database client and tools for the Go vulnerability database | — | 537 | BSD-3-Clause | `CLI` |
 | [**rsql**](https://github.com/theseus-rs/rsql) | CLI for relational databases and common data file formats | — | 461 | Apache-2.0 | `CLI` |
+| [**sql-lint**](https://github.com/joereynolds/sql-lint) | SQL linter to do sanity checks on your queries and bring errors back from the DB | — | 461 | MIT | `CLI` |
 | [**Expressa**](https://github.com/thomas4019/expressa) | Content Management System for powering database driven websites using JSON schemas. Provides permission management and automatic REST APIs. | — | 451 | MIT | `SH` |
 | [**ktea**](https://github.com/jonas-grgt/ktea) | Kafka TUI client | — | 448 | Apache-2.0 | `CLI` |
 | [**sqlfmt**](https://github.com/madelynnblue/sqlfmt) | SQL formatter with width-aware output | — | 433 | Apache-2.0 | `CLI` |
@@ -197,7 +197,7 @@
 | [**qo**](https://github.com/kiki-ki/go-qo) | Interactive minimalist TUI to query JSON, CSV, and TSV using SQL | — | 406 | MIT | `CLI` |
 | [**apgdiff**](https://github.com/fordfrog/apgdiff) | Another PostgreSQL diff tool | — | 377 | MIT | `CLI` |
 | [**sqlbench**](https://github.com/felixge/sqlbench) | Measures and compares the execution time of one or more SQL queries | — | 374 | MIT | `CLI` |
-| [**sqlmux**](https://github.com/kackerx/sqlmux) | Terminal database client with tmux-style panes and Vim keybindings | — | 335 | MIT | `CLI` |
+| [**sqlmux**](https://github.com/kackerx/sqlmux) | Terminal database client with tmux-style panes and Vim keybindings | — | 337 | MIT | `CLI` |
 | [**osm2pgrouting**](https://github.com/pgRouting/osm2pgrouting) | Import OSM data into pgRouting database | — | 333 | GPL-2.0 | `CLI` |
 | [**redli**](https://github.com/IBM-Cloud/redli) | Humane alternative to redis-cli with TLS support | — | 308 | Apache-2.0 | `CLI` |
 | [**kitchen-sync**](https://github.com/willbryant/kitchen_sync) | Fast efficiently sync database without dumping & reloading | — | 294 | MIT | `CLI` |
@@ -214,22 +214,22 @@
 | [**mmdbinspect**](https://github.com/maxmind/mmdbinspect) | Look up records for one or more IPs/networks in one or more .mmdb databases | — | 222 | Apache-2.0 | `CLI` |
 | [**vi-sql**](https://github.com/kopecmaciej/vi-sql) | Terminal UI for SQL databases | — | 215 | Other | `CLI` |
 | [**redis-leveldb**](https://github.com/KDr2/redis-leveldb) | Redis-protocol compatible frontend to leveldb | — | 203 | MIT | `CLI` |
-| [**mongodb-atlas-cli**](https://github.com/mongodb/mongodb-atlas-cli) | Atlas CLI enables you to manage your MongoDB Atlas | — | 189 | Apache-2.0 | `CLI` |
+| [**mongodb-atlas-cli**](https://github.com/mongodb/mongodb-atlas-cli) | Atlas CLI enables you to manage your MongoDB Atlas | — | 190 | Apache-2.0 | `CLI` |
 | [**d9**](https://github.com/LaWebcapsule/d9) | Turn SQL databases into secure APIs through an intuitive admin interface. Data platform and headless CMS (fork of Directus). | — | 187 | GPL-3.0 | `SH` |
 | [**mmdbctl**](https://github.com/ipinfo/mmdbctl) | MMDB file management CLI supporting various operations on MMDB database files | — | 186 | Apache-2.0 | `CLI` |
 | [**pgtoolkit**](https://github.com/grayhemp/pgtoolkit) | Tools for PostgreSQL maintenance | — | 181 | Other | `CLI` |
 | [**khaos**](https://github.com/aleksandarskrbic/khaos) | Kafka traffic simulator for observability and chaos engineering | — | 165 | Apache-2.0 | `CLI` |
 | [**pgdbf**](https://github.com/kstrauser/pgdbf) | Converter of XBase/FoxPro tables to PostgreSQL | — | 146 | GPL-3.0 | `CLI` |
 | [**rem**](https://github.com/kykim/rem) | Command-line tool to access OSX Reminders.app database | — | 130 | Other | `CLI` |
-| [**Bobby**](https://github.com/hbons/Bobby) | View SQLite databases | — | 112 | GPL-3.0 | `D` |
-| [**Codd**](https://github.com/anil-e/codd) | Lightweight PostgreSQL client | — | 103 | AGPL-3.0 | `D` |
+| [**Bobby**](https://github.com/hbons/Bobby) | View SQLite databases | — | 113 | GPL-3.0 | `D` |
+| [**Codd**](https://github.com/anil-e/codd) | Lightweight PostgreSQL client | — | 104 | AGPL-3.0 | `D` |
 | [**pex**](https://github.com/petere/pex) | Package manager for PostgreSQL | — | 101 | Other | `CLI` |
 | [**save3ds_fuse**](https://github.com/wwylele/save3ds) | Extract/Import/FUSE for 3DS save/extdata/database | — | 81 | Apache-2.0 | `CLI` |
 | [**sql-translator**](https://github.com/dbsrgits/sql-translator) | Manipulate structured data definitions (SQL and more) | — | 81 | — | `CLI` |
 | [**beanquery**](https://github.com/beancount/beanquery) | Customizable lightweight SQL query tool | — | 67 | GPL-2.0 | `CLI` |
 | [**bee**](https://github.com/bluesoft/bee) | Tool for managing database changes | — | 60 | Other | `CLI` |
+| [**psqlodbc**](https://github.com/postgresql-interfaces/psqlodbc) | Official PostgreSQL ODBC driver | — | 60 | Other | `CLI` |
 | [**Limbas**](https://github.com/limbas/limbas) | Database framework for creating database-driven business applications. As a graphical database frontend, it enables the efficient processing of data stocks and the flexible development of comfortable database… | — | 59 | GPL-2.0 | `SH` |
-| [**psqlodbc**](https://github.com/postgresql-interfaces/psqlodbc) | Official PostgreSQL ODBC driver | — | 59 | Other | `CLI` |
 | [**Squealer**](https://github.com/FuturisticGoo/squealer) | Explore SQLite databases | — | 38 | GPL-3.0 | `Mob` |
 | [**mysqltuner**](https://github.com/jmrenouard/MySQLTuner-perl) | Increase performance and stability of a MySQL installation | — | 18 | GPL-3.0 | `CLI` |
 | [**mongocli**](https://github.com/mongodb/mongodb-cli) | MongoDB CLI enables you to manage your MongoDB in the Cloud | — | 10 | Apache-2.0 | `CLI` |
