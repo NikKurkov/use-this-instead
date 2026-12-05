@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=ai)
 
-228 entries, sorted by GitHub stars.
+227 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -179,8 +179,8 @@
 | [**ChineseTtsTflite**](https://github.com/benjaminwan/ChineseTtsTflite) | Chinese TTS Engine Based On Tensorflow TTS | — | 415 | Apache-2.0 | `Mob` |
 | [**ImgCompress**](https://github.com/karimz1/imgcompress) | Image processing tool that runs entirely in Docker. Compress, convert, resize, batch-process images, and remove backgrounds using local AI without cloud dependencies. | — | 388 | GPL-3.0 | `SH` |
 | [**zot**](https://github.com/patriceckhart/zot) | Lightweight coding agent harness written in Go | — | 374 | MIT | `CLI` |
-| [**tfmcp**](https://github.com/nwiizo/tfmcp) | Terraform Model Context Protocol (MCP) Tool | — | 373 | MIT | `CLI` |
 | [**openlore**](https://github.com/clay-good/OpenLore) | Persistent architectural memory and structural cognition for AI coding agents | — | 372 | MIT | `CLI` |
+| [**tfmcp**](https://github.com/nwiizo/tfmcp) | Terraform Model Context Protocol (MCP) Tool | — | 372 | MIT | `CLI` |
 | [**mcpsnoop**](https://github.com/kerlenton/mcpsnoop) | Transparent proxy and TUI for debugging MCP traffic | — | 370 | MIT | `CLI` |
 | [**hf-mcp-server**](https://github.com/huggingface/hf-mcp-server) | MCP Server for Hugging Face | — | 328 | MIT | `CLI` |
 | [**GPROXY**](https://github.com/LeenHawk/gproxy) | An open-source AI API gateway for providers you choose | — | 311 | AGPL-3.0 | `Mob` |
@@ -220,7 +220,6 @@
 | [**Voice Keyboard**](https://github.com/rustemar/voice-keyboard) | Speech-to-text keyboard that uses your own Whisper API key | — | 36 | MIT | `Mob` |
 | [**Lfy**](https://github.com/ldrfy/lfy) | Translation software designed for reading scientific research literature, supporting mainstream online engines and Ollama for local LLM workflows. | — | 34 | GPL-3.0 | `D` |
 | [**Parakeetype**](https://github.com/theScrabi/Parakeetype) | Fast on-device speech-to-text keyboard and voice input - no cloud, no tracking. | — | 29 | GPL-3.0 | `Mob` |
-| [**Follamac**](https://github.com/pejuko/follamac) | Work with Ollama from GUI | — | 28 | MIT | `D` |
 | [**Polished Recognition**](https://github.com/georgernstgraf/polished-recognition) | Voice input for any keyboard — transcribe with your own API endpoints | — | 16 | MIT | `Mob` |
 | [**WhisperType Keyboard**](https://github.com/Trion129/WhisperTypeKeyboard) | Offline Android keyboard with QWERTY typing and on-device speech dictation | — | 16 | Other | `Mob` |
 | [**Rouse Context**](https://github.com/Monkopedia/rouse-context) | Turn your phone into a secure, on-demand MCP server for AI clients | — | 15 | Apache-2.0 | `Mob` |

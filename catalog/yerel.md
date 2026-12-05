@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=yerel)
 
-50 entries, sorted by GitHub stars.
+51 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -50,6 +50,7 @@
 | [**Galnet Dictionary**](https://github.com/xavier-gz/digalnet) | Multilingual dictionary with translations and synonyms for 10 languages | — | 4 | GPL-3.0 | `Mob` |
 | [**Jiten Japanese Dictionary [Online]**](https://github.com/obfusk/jiten-webview) | Japanese dictionary based on jmdict/kanjidic (online version) | — | 3 | GPL-3.0 | `Mob` |
 | [**regldg**](https://github.com/PatrickCronin/regldg) | Regular expression grammar language dictionary generator | — | 3 | MIT | `CLI` |
+| [**Tafsiri**](https://github.com/rdOxalis/tafsiri) | AI translation with voice and image input — bring your own API key | — | 2 | MIT | `Mob` |
 | [**SinGal Dictionary**](https://github.com/xavier-gz/singal) | Galician Synonyms Dictionary | — | 1 | GPL-3.0 | `Mob` |
 | [**Kotoba**](https://gitlab.gnome.org/haydn/kotoba) | Japanese–English dictionary | — | — | — | `D` |
 | [**OmegaT**](https://sourceforge.net/projects/omegat/) ★ | Translation memory (CAT) tool. | SDL Trados | — | — | `D` |

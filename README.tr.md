@@ -6,7 +6,7 @@
 
 **Ücretli yazılımların yerine kullanabileceğin ücretsiz, açık kaynak alternatifler.**
 
-12,791 açık kaynak uygulama · 595 elle seçilmiş alternatif · 44 kategori · 62 tersine mühendislik · 42.1M GitHub yıldızı
+12,812 açık kaynak uygulama · 595 elle seçilmiş alternatif · 44 kategori · 62 tersine mühendislik · 42.1M GitHub yıldızı
 
 [**Aranabilir siteyi aç →**](https://kaandgnsh.github.io/use-this-instead/?lang=tr)
 
@@ -22,50 +22,50 @@ Her girdi GitHub API ile doğrulanır: repo gerçekten var mı, kaç yıldızı 
 
 ## Tam katalog
 
-12,791 yaşayan açık kaynak proje: yerine geçtiği ücretli ürünle eşleştirilmiş 595 elle seçilmiş alternatif ve awesome-selfhosted, Flathub, F-Droid ve Homebrew'den içe aktarılan geniş katalog. Arşivlenen ve kaybolan repolar kendiliğinden çıkarılır. Site hepsinde arama yapar. Katalog sayfaları İngilizcedir.
+12,812 yaşayan açık kaynak proje: yerine geçtiği ücretli ürünle eşleştirilmiş 595 elle seçilmiş alternatif ve awesome-selfhosted, Flathub, F-Droid ve Homebrew'den içe aktarılan geniş katalog. Arşivlenen ve kaybolan repolar kendiliğinden çıkarılır. Site hepsinde arama yapar. Katalog sayfaları İngilizcedir.
 
 | Kategori | Elle seçilmiş | Tümü |
 |---|--:|--:|
-| Terminal ve kabuk araçları | — | [1,951](catalog/cli.md) |
+| Terminal ve kabuk araçları | — | [1,958](catalog/cli.md) |
 | Oyunlar | — | [905](catalog/games.md) |
-| Sistem araçları ve sanallaştırma | [24](#sistem-araçları-ve-sanallaştırma) | [557](catalog/sistem.md) |
-| Mobil sistem ve kişiselleştirme | — | [505](catalog/phone.md) |
+| Sistem araçları ve sanallaştırma | [24](#sistem-araçları-ve-sanallaştırma) | [556](catalog/sistem.md) |
+| Mobil sistem ve kişiselleştirme | — | [510](catalog/phone.md) |
 | VPN, ağ ve uzak erişim | [21](#vpn-ağ-ve-uzak-erişim) | [503](catalog/ag.md) |
-| Bilim, mühendislik ve eğitim | [30](#bilim-mühendislik-ve-eğitim) | [494](catalog/bilim.md) |
+| Bilim, mühendislik ve eğitim | [30](#bilim-mühendislik-ve-eğitim) | [495](catalog/bilim.md) |
 | Kod editörü ve geliştirici araçları | [28](#kod-editörü-ve-geliştirici-araçları) | [480](catalog/editor.md) |
-| Ses ve müzik | [15](#ses-ve-müzik) | [437](catalog/ses.md) |
-| Programlama dilleri ve derleme araçları | — | [381](catalog/lang.md) |
+| Ses ve müzik | [15](#ses-ve-müzik) | [439](catalog/ses.md) |
+| Programlama dilleri ve derleme araçları | — | [382](catalog/lang.md) |
 | Not alma ve bilgi yönetimi | [20](#not-alma-ve-bilgi-yönetimi) | [338](catalog/notlar.md) |
-| Güvenlik ve gizlilik | [18](#güvenlik-ve-gizlilik) | [338](catalog/guvenlik.md) |
-| CRM, ERP, finans ve insan kaynakları | [19](#crm-erp-finans-ve-insan-kaynakları) | [334](catalog/is.md) |
+| Güvenlik ve gizlilik | [18](#güvenlik-ve-gizlilik) | [337](catalog/guvenlik.md) |
+| CRM, ERP, finans ve insan kaynakları | [19](#crm-erp-finans-ve-insan-kaynakları) | [335](catalog/is.md) |
 | Ofis paketi ve PDF | [16](#ofis-paketi-ve-pdf) | [332](catalog/ofis.md) |
 | Bulut, konteyner ve DevOps | [16](#bulut-konteyner-ve-devops) | [317](catalog/devops.md) |
-| Yardımcı araçlar | — | [307](catalog/utility.md) |
-| Grafik ve fotoğraf | [12](#grafik-ve-fotoğraf) | [300](catalog/grafik.md) |
-| Ekip iletişimi ve mesajlaşma | [16](#ekip-iletişimi-ve-mesajlaşma) | [288](catalog/iletisim.md) |
+| Yardımcı araçlar | — | [304](catalog/utility.md) |
+| Grafik ve fotoğraf | [12](#grafik-ve-fotoğraf) | [299](catalog/grafik.md) |
+| Ekip iletişimi ve mesajlaşma | [16](#ekip-iletişimi-ve-mesajlaşma) | [291](catalog/iletisim.md) |
 | Harita, seyahat ve hava durumu | — | [288](catalog/maps.md) |
-| Sağlık ve spor | — | [263](catalog/health.md) |
+| Sağlık ve spor | — | [264](catalog/health.md) |
 | Bulut depolama ve dosya paylaşımı | [13](#bulut-depolama-ve-dosya-paylaşımı) | [244](catalog/bulut.md) |
-| Kitap, çizgi roman ve okuma | [5](#kitap-çizgi-roman-ve-okuma) | [240](catalog/reading.md) |
+| Kitap, çizgi roman ve okuma | [5](#kitap-çizgi-roman-ve-okuma) | [242](catalog/reading.md) |
 | Backend, veritabanı ve arama | [24](#backend-veritabanı-ve-arama) | [234](catalog/backend.md) |
 | Proje yönetimi ve görev takibi | [18](#proje-yönetimi-ve-görev-takibi) | [229](catalog/proje.md) |
 | Medya sunucuları, oynatıcılar ve fotoğraf | [10](#medya-sunucuları-oynatıcılar-ve-fotoğraf) | [229](catalog/medya.md) |
 | E-posta, takvim ve bülten | [13](#e-posta-takvim-ve-bülten) | [228](catalog/eposta.md) |
-| Yapay zekâ ve makine öğrenimi | [29](#yapay-zekâ-ve-makine-öğrenimi) | [228](catalog/ai.md) |
 | Git barındırma ve CI/CD | [11](#git-barındırma-ve-cicd) | [227](catalog/git-ci.md) |
+| Yapay zekâ ve makine öğrenimi | [29](#yapay-zekâ-ve-makine-öğrenimi) | [227](catalog/ai.md) |
 | Video kurgu ve efekt | [13](#video-kurgu-ve-efekt) | [192](catalog/video.md) |
-| Oyun geliştirme ve oyun araçları | [31](#oyun-geliştirme-ve-oyun-araçları) | [184](catalog/oyun.md) |
-| Sunucu izleme, günlük ve analitik | [23](#sunucu-izleme-günlük-ve-analitik) | [183](catalog/izleme.md) |
+| Oyun geliştirme ve oyun araçları | [31](#oyun-geliştirme-ve-oyun-araçları) | [185](catalog/oyun.md) |
+| Sunucu izleme, günlük ve analitik | [23](#sunucu-izleme-günlük-ve-analitik) | [184](catalog/izleme.md) |
 | Ev otomasyonu ve kendi sunucun | [15](#ev-otomasyonu-ve-kendi-sunucun) | [164](catalog/ev.md) |
-| Tarayıcılar ve internet | — | [160](catalog/internet.md) |
-| Parola ve kimlik yönetimi | [14](#parola-ve-kimlik-yönetimi) | [131](catalog/parola.md) |
-| Sosyal medya ve topluluk | [15](#sosyal-medya-ve-topluluk) | [128](catalog/sosyal.md) |
+| Tarayıcılar ve internet | — | [161](catalog/internet.md) |
+| Parola ve kimlik yönetimi | [14](#parola-ve-kimlik-yönetimi) | [132](catalog/parola.md) |
+| Sosyal medya ve topluluk | [15](#sosyal-medya-ve-topluluk) | [127](catalog/sosyal.md) |
 | Web sitesi, CMS ve e-ticaret | [19](#web-sitesi-cms-ve-e-ticaret) | [87](catalog/cms.md) |
 | No-code, form ve otomasyon | [17](#no-code-form-ve-otomasyon) | [77](catalog/nocode.md) |
 | Arayüz ve ürün tasarımı | [8](#arayüz-ve-ürün-tasarımı) | [68](catalog/tasarim.md) |
 | Yedekleme ve kurtarma | [9](#yedekleme-ve-kurtarma) | [54](catalog/yedek.md) |
-| Çeviri ve yerelleştirme | [5](#çeviri-ve-yerelleştirme) | [50](catalog/yerel.md) |
-| Video konferans ve webinar | [7](#video-konferans-ve-webinar) | [35](catalog/konferans.md) |
+| Çeviri ve yerelleştirme | [5](#çeviri-ve-yerelleştirme) | [51](catalog/yerel.md) |
+| Video konferans ve webinar | [7](#video-konferans-ve-webinar) | [36](catalog/konferans.md) |
 | Ekran kaydı, görüntü ve yayın | [10](#ekran-kaydı-görüntü-ve-yayın) | [30](catalog/kayit.md) |
 | 3B modelleme ve animasyon | [9](#3b-modelleme-ve-animasyon) | [29](catalog/3d.md) |
 | Donanım ve üretici uygulamaları | [25](#donanım-ve-üretici-uygulamaları) | [25](catalog/donanim.md) |
@@ -107,7 +107,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Illustrator, CorelDRAW | [**Inkscape**](https://gitlab.com/inkscape/inkscape) | Profesyonel vektör çizim; SVG yerel biçim, PDF/AI içe aktarma. | — | — | `D` |
 | Lightroom (katalog) | [**digiKam**](https://invent.kde.org/graphics/digikam) | Büyük fotoğraf arşivleri için etiketleme, yüz tanıma ve arama. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/grafik.md">bu kategorideki 300 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/grafik.md">bu kategorideki 299 girdinin tamamı</a></div>
 
 ### 3B modelleme ve animasyon
 
@@ -165,7 +165,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Guitar Pro | [**TuxGuitar**](https://github.com/helge17/tuxguitar) | Tablatür editörü; GP dosyalarını açar. | 1.7k | — | `D` `RE` |
 | Adobe Audition | [**Tenacity**](https://codeberg.org/tenacityteam/tenacity) | Audacity çatallaması; telemetrisiz. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ses.md">bu kategorideki 437 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ses.md">bu kategorideki 439 girdinin tamamı</a></div>
 
 ### Ekran kaydı, görüntü ve yayın
 
@@ -280,7 +280,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Telegram (masaüstü) | [**Delta Chat**](https://github.com/deltachat/deltachat-desktop) | E-posta altyapısı üzerinde şifreli sohbet. | 1.7k | GPL-3.0 | `D` `Mob` |
 | WhatsApp | [**Session**](https://github.com/session-foundation/session-android) | Telefon numarası istemeyen, onion yönlendirmeli mesajlaşma. | 970 | GPL-3.0 | `Mob` `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/iletisim.md">bu kategorideki 288 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/iletisim.md">bu kategorideki 291 girdinin tamamı</a></div>
 
 ### Video konferans ve webinar
 
@@ -294,7 +294,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Slido, Mentimeter | [**Claper**](https://github.com/ClaperCo/Claper) | Sunumlara canlı anket ve soru-cevap. | 839 | AGPL-3.0 | `W` `SH` |
 | Kahoot | [**ClassQuiz**](https://github.com/mawoka-myblock/ClassQuiz) | Canlı sınıf içi yarışmalar. | 745 | MPL-2.0 | `W` `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/konferans.md">bu kategorideki 35 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/konferans.md">bu kategorideki 36 girdinin tamamı</a></div>
 
 ### E-posta, takvim ve bülten
 
@@ -363,7 +363,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Audible | [**Audiobookshelf**](https://github.com/advplyr/audiobookshelf) | Sesli kitap ve podcast sunucusu. | 15.2k | GPL-3.0 | `SH` `Mob` `W` |
 | Kindle Unlimited, Comixology | [**Kavita**](https://github.com/Kareadita/Kavita) | Çizgi roman, manga ve e-kitap okuma sunucusu. | 12.2k | GPL-3.0 | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/reading.md">bu kategorideki 240 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/reading.md">bu kategorideki 242 girdinin tamamı</a></div>
 
 ### Parola ve kimlik yönetimi
 
@@ -384,7 +384,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | 1Password, Proton Pass | [**Padloc**](https://github.com/padloc/padloc) | Sade, ekip paylaşımlı parola yöneticisi. | 2.9k | Diğer | `W` `SH` |
 | Authy | [**2FAS**](https://github.com/twofas/2fas-android) | Yedeklemeli 2FA uygulaması. | 1.6k | GPL-3.0 | `Mob` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/parola.md">bu kategorideki 131 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/parola.md">bu kategorideki 132 girdinin tamamı</a></div>
 
 ### VPN, ağ ve uzak erişim
 
@@ -437,7 +437,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Splunk | [**Security Onion**](https://github.com/Security-Onion-Solutions/securityonion) | Tehdit avı, ağ güvenliği izleme dağıtımı. | 5k | Diğer | `SH` |
 | Nessus, Qualys | [**OpenVAS**](https://github.com/greenbone/openvas-scanner) | Ağ açık tarayıcısı. | 5k | GPL-2.0 | `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/guvenlik.md">bu kategorideki 338 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/guvenlik.md">bu kategorideki 337 girdinin tamamı</a></div>
 
 ### Yedekleme ve kurtarma
 
@@ -484,7 +484,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Partition Magic, EaseUS Partition | [**GParted**](https://gitlab.gnome.org/GNOME/gparted) | Disk bölümü oluşturma, taşıma, boyutlandırma. | — | — | `D` |
 | UltraISO | [**Impression**](https://gitlab.com/adhami3310/Impression) | Sade önyüklenebilir USB oluşturucu. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/sistem.md">bu kategorideki 557 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/sistem.md">bu kategorideki 556 girdinin tamamı</a></div>
 
 ### Kod editörü ve geliştirici araçları
 
@@ -621,7 +621,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Looker Studio | [**Evidence**](https://github.com/evidence-dev/evidence) | SQL + Markdown ile kod olarak BI raporları. | 7.2k | MIT | `W` `CLI` |
 | Sentry (SaaS), Bugsnag | [**GlitchTip**](https://gitlab.com/glitchtip/glitchtip-backend) | Sentry SDK'larıyla uyumlu hata takibi. | — | — | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/izleme.md">bu kategorideki 183 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/izleme.md">bu kategorideki 184 girdinin tamamı</a></div>
 
 ### No-code, form ve otomasyon
 
@@ -697,7 +697,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | BambooHR | [**OrangeHRM**](https://github.com/orangehrm/orangehrm) | İnsan kaynakları yönetimi. | 1.2k | GPL-3.0 | `SH` `W` |
 | Greenhouse, Lever | [**OpenCATS**](https://github.com/opencats/OpenCATS) | İşe alım ve aday takip sistemi. | 795 | Diğer | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/is.md">bu kategorideki 334 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/is.md">bu kategorideki 335 girdinin tamamı</a></div>
 
 ### Yapay zekâ ve makine öğrenimi
 
@@ -733,7 +733,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | ElevenLabs | [**Piper**](https://github.com/OHF-Voice/piper1-gpl) | Hızlı, yerel metinden sese (Türkçe ses var). | 6.5k | GPL-3.0 | `CLI` |
 | ElevenLabs (ses klonlama) | [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | Birkaç saniyelik örnekle ses klonlama. | 128 | MIT | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ai.md">bu kategorideki 228 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ai.md">bu kategorideki 227 girdinin tamamı</a></div>
 
 ### Bilim, mühendislik ve eğitim
 
@@ -770,7 +770,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Altium, OrCAD, Eagle | [**KiCad**](https://gitlab.com/kicad/code/kicad) | Şema ve PCB tasarımı; profesyonel düzey. | — | — | `D` |
 | MATLAB, Simulink | [**Scilab**](https://gitlab.com/scilab/scilab) | Sayısal hesap ve Xcos ile blok diyagram simülasyonu. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/bilim.md">bu kategorideki 494 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/bilim.md">bu kategorideki 495 girdinin tamamı</a></div>
 
 ### Oyun geliştirme ve oyun araçları
 
@@ -808,7 +808,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | FMOD, Wwise (efekt üretimi) | [**jsfxr**](https://github.com/chr15m/jsfxr) | Retro oyun ses efekti üreteci. | 486 | Unlicense | `W` |
 | The Elder Scrolls III: Morrowind (özgün motor) | [**OpenMW**](https://gitlab.com/OpenMW/openmw) | Açık motor yeniden yazımı; özgün oyun dosyaları gerekir. | — | — | `D` `RE` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/oyun.md">bu kategorideki 184 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/oyun.md">bu kategorideki 185 girdinin tamamı</a></div>
 
 ### Sosyal medya ve topluluk
 
@@ -830,7 +830,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | vBulletin, XenForo | [**Flarum**](https://github.com/flarum/framework) | Hafif, şık forum yazılımı. | 6.8k | MIT | `SH` `W` |
 | Facebook Events, Meetup | [**Mobilizon**](https://framagit.org/framasoft/mobilizon) | Federasyonlu etkinlik ve grup platformu. | — | — | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/sosyal.md">bu kategorideki 128 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/sosyal.md">bu kategorideki 127 girdinin tamamı</a></div>
 
 ### Ev otomasyonu ve kendi sunucun
 
@@ -864,7 +864,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Poedit Pro | [**Lokalize**](https://github.com/KDE/lokalize) | Gettext/XLIFF çeviri editörü. | 32 | — | `D` |
 | SDL Trados | [**OmegaT**](https://sourceforge.net/projects/omegat/) | Çeviri belleği (CAT) aracı. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/yerel.md">bu kategorideki 50 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/yerel.md">bu kategorideki 51 girdinin tamamı</a></div>
 
 ### Donanım ve üretici uygulamaları
 

@@ -6,7 +6,7 @@
 
 **Free and open-source alternatives to paid software.**
 
-12,791 open-source apps · 595 hand-picked alternatives · 44 categories · 62 reverse-engineered · 42.1M GitHub stars
+12,812 open-source apps · 595 hand-picked alternatives · 44 categories · 62 reverse-engineered · 42.1M GitHub stars
 
 [**Open the searchable site →**](https://kaandgnsh.github.io/use-this-instead/)
 
@@ -22,50 +22,50 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 
 ## Full catalog
 
-12,791 live open-source projects: 595 hand-picked alternatives with the paid product they replace, plus a broad catalog imported from awesome-selfhosted, Flathub, F-Droid and Homebrew. Archived and missing repositories are removed automatically. The site searches all of them.
+12,812 live open-source projects: 595 hand-picked alternatives with the paid product they replace, plus a broad catalog imported from awesome-selfhosted, Flathub, F-Droid and Homebrew. Archived and missing repositories are removed automatically. The site searches all of them.
 
 | Category | Hand-picked | All entries |
 |---|--:|--:|
-| Terminal & shell utilities | — | [1,951](catalog/cli.md) |
+| Terminal & shell utilities | — | [1,958](catalog/cli.md) |
 | Games | — | [905](catalog/games.md) |
-| System tools & virtualization | [24](#system-tools--virtualization) | [557](catalog/sistem.md) |
-| Mobile system & customization | — | [505](catalog/phone.md) |
+| System tools & virtualization | [24](#system-tools--virtualization) | [556](catalog/sistem.md) |
+| Mobile system & customization | — | [510](catalog/phone.md) |
 | VPN, networking & remote access | [21](#vpn-networking--remote-access) | [503](catalog/ag.md) |
-| Science, engineering & education | [30](#science-engineering--education) | [494](catalog/bilim.md) |
+| Science, engineering & education | [30](#science-engineering--education) | [495](catalog/bilim.md) |
 | Code editors & developer tools | [28](#code-editors--developer-tools) | [480](catalog/editor.md) |
-| Audio & music | [15](#audio--music) | [437](catalog/ses.md) |
-| Programming languages & build tools | — | [381](catalog/lang.md) |
+| Audio & music | [15](#audio--music) | [439](catalog/ses.md) |
+| Programming languages & build tools | — | [382](catalog/lang.md) |
 | Notes & knowledge management | [20](#notes--knowledge-management) | [338](catalog/notlar.md) |
-| Security & privacy | [18](#security--privacy) | [338](catalog/guvenlik.md) |
-| CRM, ERP, finance & HR | [19](#crm-erp-finance--hr) | [334](catalog/is.md) |
+| Security & privacy | [18](#security--privacy) | [337](catalog/guvenlik.md) |
+| CRM, ERP, finance & HR | [19](#crm-erp-finance--hr) | [335](catalog/is.md) |
 | Office suites & PDF | [16](#office-suites--pdf) | [332](catalog/ofis.md) |
 | Cloud, containers & DevOps | [16](#cloud-containers--devops) | [317](catalog/devops.md) |
-| Utilities | — | [307](catalog/utility.md) |
-| Graphics & photo | [12](#graphics--photo) | [300](catalog/grafik.md) |
-| Team chat & messaging | [16](#team-chat--messaging) | [288](catalog/iletisim.md) |
+| Utilities | — | [304](catalog/utility.md) |
+| Graphics & photo | [12](#graphics--photo) | [299](catalog/grafik.md) |
+| Team chat & messaging | [16](#team-chat--messaging) | [291](catalog/iletisim.md) |
 | Maps, travel & weather | — | [288](catalog/maps.md) |
-| Health & fitness | — | [263](catalog/health.md) |
+| Health & fitness | — | [264](catalog/health.md) |
 | Cloud storage & file sharing | [13](#cloud-storage--file-sharing) | [244](catalog/bulut.md) |
-| Books, comics & reading | [5](#books-comics--reading) | [240](catalog/reading.md) |
+| Books, comics & reading | [5](#books-comics--reading) | [242](catalog/reading.md) |
 | Backend, databases & search | [24](#backend-databases--search) | [234](catalog/backend.md) |
 | Project management & tasks | [18](#project-management--tasks) | [229](catalog/proje.md) |
 | Media servers, players & photos | [10](#media-servers-players--photos) | [229](catalog/medya.md) |
 | Email, calendar & newsletters | [13](#email-calendar--newsletters) | [228](catalog/eposta.md) |
-| AI & machine learning | [29](#ai--machine-learning) | [228](catalog/ai.md) |
 | Git hosting & CI/CD | [11](#git-hosting--cicd) | [227](catalog/git-ci.md) |
+| AI & machine learning | [29](#ai--machine-learning) | [227](catalog/ai.md) |
 | Video editing & effects | [13](#video-editing--effects) | [192](catalog/video.md) |
-| Game development & gaming tools | [31](#game-development--gaming-tools) | [184](catalog/oyun.md) |
-| Monitoring, logging & analytics | [23](#monitoring-logging--analytics) | [183](catalog/izleme.md) |
+| Game development & gaming tools | [31](#game-development--gaming-tools) | [185](catalog/oyun.md) |
+| Monitoring, logging & analytics | [23](#monitoring-logging--analytics) | [184](catalog/izleme.md) |
 | Home automation & self-hosting | [15](#home-automation--self-hosting) | [164](catalog/ev.md) |
-| Browsers & internet | — | [160](catalog/internet.md) |
-| Passwords & identity | [14](#passwords--identity) | [131](catalog/parola.md) |
-| Social media & community | [15](#social-media--community) | [128](catalog/sosyal.md) |
+| Browsers & internet | — | [161](catalog/internet.md) |
+| Passwords & identity | [14](#passwords--identity) | [132](catalog/parola.md) |
+| Social media & community | [15](#social-media--community) | [127](catalog/sosyal.md) |
 | Websites, CMS & e-commerce | [19](#websites-cms--e-commerce) | [87](catalog/cms.md) |
 | No-code, forms & automation | [17](#no-code-forms--automation) | [77](catalog/nocode.md) |
 | UI & product design | [8](#ui--product-design) | [68](catalog/tasarim.md) |
 | Backup & recovery | [9](#backup--recovery) | [54](catalog/yedek.md) |
-| Translation & localization | [5](#translation--localization) | [50](catalog/yerel.md) |
-| Video conferencing & webinars | [7](#video-conferencing--webinars) | [35](catalog/konferans.md) |
+| Translation & localization | [5](#translation--localization) | [51](catalog/yerel.md) |
+| Video conferencing & webinars | [7](#video-conferencing--webinars) | [36](catalog/konferans.md) |
 | Screen capture & streaming | [10](#screen-capture--streaming) | [30](catalog/kayit.md) |
 | 3D modeling & animation | [9](#3d-modeling--animation) | [29](catalog/3d.md) |
 | Hardware & vendor apps | [25](#hardware--vendor-apps) | [25](catalog/donanim.md) |
@@ -107,7 +107,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Illustrator, CorelDRAW | [**Inkscape**](https://gitlab.com/inkscape/inkscape) | Professional vector drawing; native SVG, PDF/AI import. | — | — | `D` |
 | Lightroom (catalog) | [**digiKam**](https://invent.kde.org/graphics/digikam) | Tagging, face recognition and search for large photo libraries. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/grafik.md">all 300 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/grafik.md">all 299 in this category</a></div>
 
 ### 3D modeling & animation
 
@@ -165,7 +165,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Guitar Pro | [**TuxGuitar**](https://github.com/helge17/tuxguitar) | Tablature editor that opens Guitar Pro files. | 1.7k | — | `D` `RE` |
 | Adobe Audition | [**Tenacity**](https://codeberg.org/tenacityteam/tenacity) | Audacity fork without telemetry. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ses.md">all 437 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ses.md">all 439 in this category</a></div>
 
 ### Screen capture & streaming
 
@@ -280,7 +280,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Telegram (desktop) | [**Delta Chat**](https://github.com/deltachat/deltachat-desktop) | Encrypted chat over email infrastructure. | 1.7k | GPL-3.0 | `D` `Mob` |
 | WhatsApp | [**Session**](https://github.com/session-foundation/session-android) | Onion-routed messaging without a phone number. | 970 | GPL-3.0 | `Mob` `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/iletisim.md">all 288 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/iletisim.md">all 291 in this category</a></div>
 
 ### Video conferencing & webinars
 
@@ -294,7 +294,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Slido, Mentimeter | [**Claper**](https://github.com/ClaperCo/Claper) | Live polls and Q&A for presentations. | 839 | AGPL-3.0 | `W` `SH` |
 | Kahoot | [**ClassQuiz**](https://github.com/mawoka-myblock/ClassQuiz) | Live classroom quizzes. | 745 | MPL-2.0 | `W` `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/konferans.md">all 35 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/konferans.md">all 36 in this category</a></div>
 
 ### Email, calendar & newsletters
 
@@ -363,7 +363,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Audible | [**Audiobookshelf**](https://github.com/advplyr/audiobookshelf) | Audiobook and podcast server. | 15.2k | GPL-3.0 | `SH` `Mob` `W` |
 | Kindle Unlimited, Comixology | [**Kavita**](https://github.com/Kareadita/Kavita) | Reading server for comics, manga and e-books. | 12.2k | GPL-3.0 | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/reading.md">all 240 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/reading.md">all 242 in this category</a></div>
 
 ### Passwords & identity
 
@@ -384,7 +384,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | 1Password, Proton Pass | [**Padloc**](https://github.com/padloc/padloc) | Simple password manager with team sharing. | 2.9k | Other | `W` `SH` |
 | Authy | [**2FAS**](https://github.com/twofas/2fas-android) | 2FA app with backups. | 1.6k | GPL-3.0 | `Mob` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/parola.md">all 131 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/parola.md">all 132 in this category</a></div>
 
 ### VPN, networking & remote access
 
@@ -437,7 +437,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Splunk | [**Security Onion**](https://github.com/Security-Onion-Solutions/securityonion) | Distribution for threat hunting and network security monitoring. | 5k | Other | `SH` |
 | Nessus, Qualys | [**OpenVAS**](https://github.com/greenbone/openvas-scanner) | Network vulnerability scanner. | 5k | GPL-2.0 | `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/guvenlik.md">all 338 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/guvenlik.md">all 337 in this category</a></div>
 
 ### Backup & recovery
 
@@ -484,7 +484,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Partition Magic, EaseUS Partition | [**GParted**](https://gitlab.gnome.org/GNOME/gparted) | Create, move and resize disk partitions. | — | — | `D` |
 | UltraISO | [**Impression**](https://gitlab.com/adhami3310/Impression) | Simple bootable USB creator. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sistem.md">all 557 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sistem.md">all 556 in this category</a></div>
 
 ### Code editors & developer tools
 
@@ -621,7 +621,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Looker Studio | [**Evidence**](https://github.com/evidence-dev/evidence) | BI reports as code with SQL and Markdown. | 7.2k | MIT | `W` `CLI` |
 | Sentry (SaaS), Bugsnag | [**GlitchTip**](https://gitlab.com/glitchtip/glitchtip-backend) | Error tracking compatible with Sentry SDKs. | — | — | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/izleme.md">all 183 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/izleme.md">all 184 in this category</a></div>
 
 ### No-code, forms & automation
 
@@ -697,7 +697,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | BambooHR | [**OrangeHRM**](https://github.com/orangehrm/orangehrm) | Human resources management. | 1.2k | GPL-3.0 | `SH` `W` |
 | Greenhouse, Lever | [**OpenCATS**](https://github.com/opencats/OpenCATS) | Recruiting and applicant tracking system. | 795 | Other | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/is.md">all 334 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/is.md">all 335 in this category</a></div>
 
 ### AI & machine learning
 
@@ -733,7 +733,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | ElevenLabs | [**Piper**](https://github.com/OHF-Voice/piper1-gpl) | Fast local text-to-speech in many languages. | 6.5k | GPL-3.0 | `CLI` |
 | ElevenLabs (voice cloning) | [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | Voice cloning from a few seconds of audio. | 128 | MIT | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ai.md">all 228 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ai.md">all 227 in this category</a></div>
 
 ### Science, engineering & education
 
@@ -770,7 +770,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Altium, OrCAD, Eagle | [**KiCad**](https://gitlab.com/kicad/code/kicad) | Professional-grade schematic and PCB design. | — | — | `D` |
 | MATLAB, Simulink | [**Scilab**](https://gitlab.com/scilab/scilab) | Numerical computing with Xcos block-diagram simulation. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/bilim.md">all 494 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/bilim.md">all 495 in this category</a></div>
 
 ### Game development & gaming tools
 
@@ -808,7 +808,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | FMOD, Wwise (sound effects) | [**jsfxr**](https://github.com/chr15m/jsfxr) | Retro game sound effect generator. | 486 | Unlicense | `W` |
 | The Elder Scrolls III: Morrowind (original engine) | [**OpenMW**](https://gitlab.com/OpenMW/openmw) | Open engine reimplementation; needs the original game data. | — | — | `D` `RE` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/oyun.md">all 184 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/oyun.md">all 185 in this category</a></div>
 
 ### Social media & community
 
@@ -830,7 +830,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | vBulletin, XenForo | [**Flarum**](https://github.com/flarum/framework) | Lightweight, elegant forum software. | 6.8k | MIT | `SH` `W` |
 | Facebook Events, Meetup | [**Mobilizon**](https://framagit.org/framasoft/mobilizon) | Federated events and groups platform. | — | — | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sosyal.md">all 128 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sosyal.md">all 127 in this category</a></div>
 
 ### Home automation & self-hosting
 
@@ -864,7 +864,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Poedit Pro | [**Lokalize**](https://github.com/KDE/lokalize) | Gettext/XLIFF translation editor. | 32 | — | `D` |
 | SDL Trados | [**OmegaT**](https://sourceforge.net/projects/omegat/) | Translation memory (CAT) tool. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/yerel.md">all 50 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/yerel.md">all 51 in this category</a></div>
 
 ### Hardware & vendor apps
 

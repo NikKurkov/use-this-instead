@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=grafik)
 
-300 entries, sorted by GitHub stars.
+299 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -62,7 +62,6 @@
 | [**ScanTailor Advanced**](https://github.com/4lex4/scantailor-advanced) | Interactive post-processing tool for scanned pages | — | 1.6k | GPL-3.0 | `D` |
 | [**Tev**](https://github.com/Tom94/tev) | High dynamic range image viewer | — | 1.5k | GPL-3.0 | `D` |
 | [**Gromit-MPX**](https://github.com/bk138/gromit-mpx) | Make annotations on the screen | — | 1.4k | GPL-2.0 | `D` |
-| [**TextSnatcher**](https://github.com/RajSolai/TextSnatcher) | Snatch Text with just a Drag | — | 1.4k | GPL-3.0 | `D` |
 | [**Drawpile**](https://github.com/drawpile/Drawpile) | A collaborative drawing program | — | 1.4k | GPL-3.0 | `Mob` |
 | [**Inochi Creator**](https://github.com/Inochi2D/inochi-creator) | Create and edit Inochi2D puppets | — | 1.3k | BSD-2-Clause | `D` |
 | [**Penpot Desktop**](https://github.com/author-more/penpot-desktop) | Design and code beautiful products together | — | 1.3k | AGPL-3.0 | `D` |

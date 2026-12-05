@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=lang)
 
-381 entries, sorted by GitHub stars.
+382 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -210,6 +210,7 @@
 | [**codebook-lsp**](https://github.com/blopker/codebook) | Code-aware spell checker language server | — | 944 | MIT | `CLI` |
 | [**iblinter**](https://github.com/IBDecodable/IBLinter) | Linter tool for Interface Builder | — | 938 | MIT | `CLI` |
 | [**run-kit**](https://github.com/Esubaalew/run) | Universal multi-language runner and smart REPL | — | 936 | Apache-2.0 | `CLI` |
+| [**fracturedjson**](https://github.com/j-brooke/FracturedJson) | JSON formatter that produces highly readable but fairly compact output | — | 922 | MIT | `CLI` |
 | [**typstyle**](https://github.com/typstyle-rs/typstyle) | Beautiful and reliable typst code formatter | — | 919 | Apache-2.0 | `CLI` |
 | [**eva**](https://github.com/oppiliappan/eva) | Calculator REPL, similar to bc(1) | — | 918 | MIT | `CLI` |
 | [**gauche**](https://github.com/shirok/Gauche) | R7RS Scheme implementation, developed to be a handy script interpreter | — | 912 | Other | `CLI` |

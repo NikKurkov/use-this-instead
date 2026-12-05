@@ -33,7 +33,6 @@
 | [**kitty**](https://github.com/kovidgoyal/kitty) ★ | Fast, feature-rich GPU terminal. | Warp | 36k | GPL-3.0 | `D` |
 | [**Another Redis Desktop Manager**](https://github.com/qishibo/AnotherRedisDesktopManager) ★ | Fast desktop manager for Redis. | Redis Insight, Medis | 34.9k | MIT | `D` |
 | [**VSCodium**](https://github.com/VSCodium/vscodium) ★ | VS Code without Microsoft telemetry and license. | Visual Studio Code (Microsoft build) | 34.4k | MIT | `D` |
-| [**YesPlayMusic**](https://github.com/qier222/YesPlayMusic) | A High Appearance Third-Party Netease CloudMusic Player | — | 33.9k | GPL-3.0 | `D` |
 | [**nuclei**](https://github.com/projectdiscovery/nuclei) | HTTP/DNS scanner configurable via YAML templates | — | 33.6k | MIT | `CLI` |
 | [**DevToys**](https://github.com/DevToys-app/DevToys) ★ | JSON, Base64, JWT, regex and 30+ developer tools. | DevUtils, Boop | 32.4k | MIT | `D` |
 | [**WezTerm**](https://github.com/wezterm/wezterm) ★ | GPU-accelerated terminal configured in Lua. | iTerm2 Pro, Warp | 29.8k | Other | `D` |
@@ -133,7 +132,7 @@
 | [**Friction**](https://github.com/friction2d/friction) | Motion graphics and animation | — | 2.1k | GPL-3.0 | `D` |
 | [**Fusio**](https://github.com/apioo/fusio) | API management platform which helps to build and manage REST APIs. | — | 2.1k | Apache-2.0 | `SH` |
 | [**Ossia score**](https://github.com/ossia/score) | Sequencer for media artists | — | 2.1k | Other | `D` |
-| [**SongRec**](https://github.com/marin-m/SongRec) | Recognize songs from audio easily | — | 2.1k | GPL-3.0 | `D` |
+| [**SongRec**](https://github.com/marin-m/SongRec) | Recognize songs from audio easily | — | 2.1k | GPL-3.0 | `CLI` `D` |
 | [**Aegisub**](https://github.com/TypesettingTools/Aegisub) | Create and modify subtitles | — | 2.1k | Other | `D` |
 | [**Praat**](https://github.com/praat/praat.github.io) | Analyze, synthesize, and manipulate speech | — | 2k | — | `D` |
 | [**Kopuz**](https://github.com/Kopuz-org/kopuz) | Hi-Res multi-backend music player | — | 2k | EUPL-1.2 | `D` |
@@ -222,6 +221,7 @@
 | [**melange**](https://github.com/chainguard-dev/melange) | Build APKs from source code | — | 633 | Apache-2.0 | `CLI` |
 | [**QPrompt**](https://github.com/Cuperino/QPrompt-Teleprompter) | Personal teleprompter software for all video creators | — | 627 | GPL-3.0 | `D` |
 | [**re-flex**](https://github.com/Genivia/RE-flex) | Regex-centric, fast and flexible scanner generator for C++ | — | 604 | BSD-3-Clause | `CLI` |
+| [**mitos**](https://github.com/mitos-editor/mitos) | Fast and minimal text editor | — | 600 | MPL-2.0 | `CLI` |
 | [**Blue Recorder**](https://github.com/xlmnxp/blue-recorder) | A simple screen recorder for Linux desktop. Supports Wayland & Xorg | — | 599 | Other | `D` |
 | [**KDevelop**](https://github.com/KDE/kdevelop) ★ | IDE for C/C++, Python and PHP. | Qt Creator (commercial), CLion | 598 | Other | `D` |
 | [**ne**](https://github.com/vigna/ne) | Text editor based on the POSIX standard | — | 590 | GPL-3.0 | `CLI` |
@@ -413,8 +413,8 @@
 | [**SafeScript**](https://github.com/BrainScanMedia/SafeScript) | Organize and manage code snippets | — | 5 | MIT | `D` |
 | [**ldapvi**](https://github.com/ldapvi/ldapvi) | Update LDAP entries with a text editor | — | 4 | — | `CLI` |
 | [**Needly**](https://github.com/lruzicka/needly) | Python Needle Editor for openQA | — | 4 | — | `D` |
-| [**Vistava**](https://github.com/bauermaximilian/Vistava) | A no-nonsense media browser | — | 4 | GPL-3.0 | `D` |
 | [**Smart Video Processor**](https://github.com/xfuentes/smart-video-processor) | Organize your movies and shows | — | 3 | GPL-3.0 | `D` |
+| [**DevToys**](https://github.com/Cir0cuit/devtoys-android) | 57 offline developer tools: JSON, JWT, Base64, QR codes, hashes, regex and more | — | 2 | Apache-2.0 | `Mob` |
 | [**Diurnals**](https://github.com/SSS-Says-Snek/diurnals) | Get daily Todoist notifications | — | 2 | MIT | `D` |
 | [**Hegelmote**](https://github.com/Jacalz/hegelmote) | Control Hegel amplifier remotely | — | 2 | Apache-2.0 | `D` |
 | [**OmniDev**](https://github.com/avomar/dev-toolbox) | Utilities for developers | — | 2 | GPL-3.0 | `D` |

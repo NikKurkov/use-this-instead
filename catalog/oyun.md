@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=oyun)
 
-184 entries, sorted by GitHub stars.
+185 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -87,6 +87,7 @@
 | [**UniPatcher**](https://github.com/btimofeev/UniPatcher) | Utility to apply patches to ROMs | — | 319 | GPL-3.0 | `Mob` |
 | [**MTG Familiar**](https://github.com/AEFeinstein/mtg-familiar) | MTG Familiar is a collection of utilities for playing "Magic: The Gathering" | — | 311 | Other | `Mob` |
 | [**ZSNES**](https://github.com/xyproto/zsnes) | Super Nintendo emulator | — | 281 | GPL-2.0 | `D` |
+| [**Pocket Foundry**](https://github.com/JulioFerrero/pocket-foundry) | Play your own copy of Factorio on Android, on the phone's GPU | — | 241 | GPL-3.0 | `Mob` |
 | [**game-music-emu**](https://github.com/libgme/game-music-emu) | Videogame music file emulator collection | — | 211 | LGPL-2.1 | `CLI` |
 | [**Bluke**](https://github.com/arnav-kr/Bluke) | Use your phone as a Bluetooth keyboard, gamepad, trackpad, and media remote | — | 205 | AGPL-3.0 | `Mob` |
 | [**VRChat Android Assistant**](https://github.com/Nyabsi/VRCAA) | VRChat Friend Management Application for Android devices. | — | 162 | Apache-2.0 | `Mob` |

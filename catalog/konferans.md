@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=konferans)
 
-35 entries, sorted by GitHub stars.
+36 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -36,6 +36,7 @@
 | [**ThreatScoopOnionChat**](https://github.com/R00tedbrain/ThreadScoopOnionChatV2) | A Forked Version focused on privacy from SESSION | — | 11 | GPL-3.0 | `Mob` |
 | [**WebRTCCheck**](https://github.com/mehrvarz/webrtc-check) | WebRTC-Check for Android | — | 9 | GPL-3.0 | `Mob` |
 | [**DigitalValut Logos**](https://github.com/digitalvalut/logos-protocol) | Encrypted peer-to-peer chat and calls. No account, no server, no phone number. | — | 6 | Apache-2.0 | `Mob` |
+| [**TRIfAma**](https://github.com/zoff99/trifa_ma) | Modern open-source Tox client with encrypted chats, groups and calls. | — | 2 | GPL-3.0 | `Mob` |
 | [**Conversations**](https://codeberg.org/iNPUTmice/Conversations) | Encrypted, easy-to-use XMPP instant messenger for your mobile device | — | — | — | `Mob` |
 | [**Duetto**](https://gitlab.com/paolobenve/duetto) | A tiny Discord for two, on your own server: a permanent voice and video channel. | — | — | — | `Mob` |
 | [**Monocles chat**](https://codeberg.org/monocles/monocles_chat) | Is a full-featured XMPP chat client | — | — | — | `Mob` |

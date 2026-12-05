@@ -53,7 +53,6 @@
 | [**linecast**](https://github.com/ashuttl/linecast) | Weather, tides, the sun, the moon, and maps, drawn for the terminal | — | 709 | MIT | `CLI` |
 | [**Navit**](https://github.com/navit-gps/navit) | Car navigation system | — | 676 | Other | `Mob` |
 | [**Metrodroid**](https://github.com/metrodroid/metrodroid) | Metrodroid can read information from some public transport NFC smartcards | — | 674 | GPL-3.0 | `Mob` |
-| [**mapcrafter**](https://github.com/mapcrafter/mapcrafter) | Minecraft map renderer | — | 645 | GPL-3.0 | `CLI` |
 | [**Cirrus**](https://github.com/woheller69/omweather) | Weather and rain radar for any location - worldwide | — | 624 | GPL-3.0 | `Mob` |
 | [**MBCompass**](https://github.com/CompassMB/MBCompass) | Compass, GPS tracker & offline maps. No ads, no tracking. | — | 619 | GPL-3.0 | `Mob` |
 | [**Every Door**](https://github.com/Zverik/every_door) | Mobile OpenStreetMap editor for POI & micromapping | — | 569 | GPL-3.0 | `Mob` |
@@ -122,7 +121,6 @@
 | [**Typhoon**](https://github.com/archisman-panigrahi/typhoon) | Check the weather with style | — | 53 | GPL-3.0 | `D` |
 | [**AltLocationServices**](https://github.com/vayun-mathur/Alternative-Location-Services) | Connects to BeaconDB geolocation service to provide network location services. | — | 52 | MIT | `Mob` |
 | [**MeteoCompare**](https://github.com/Pat0chat/meteocompare) | Compare 21 weather models, 10-day forecasts, local alerts and detailed charts. | — | 51 | Apache-2.0 | `Mob` |
-| [**Nextcloud Maps Geobookmarks**](https://github.com/penguin86/nextcloud-maps-client) | Manage Nextcloud Maps Geofavorites on your phone | — | 48 | GPL-3.0 | `Mob` |
 | [**Clauncher**](https://github.com/mlm-games/CLauncher) | Yet Another Olauncher Fork, But With All Apps Hidden | — | 46 | GPL-3.0 | `Mob` |
 | [**GetBack GPS**](https://github.com/ruleant/getback_gps) | Find your way back to a previously visited location using GPS coordinates. | — | 45 | Other | `Mob` |
 | [**✉➡🌍 Acastus-Photon**](https://github.com/gjedeer/Acastus) | An online address/POI search for navigation apps | — | 45 | LGPL-3.0 | `Mob` |
@@ -130,6 +128,7 @@
 | [**Location Map Viewer**](https://github.com/k3b/locationMapViewer) | Display geografic information from url or local gpx/kml file in a map | — | 43 | GPL-3.0 | `Mob` |
 | [**SmsLoc**](https://github.com/wandomium/SmsLoc) | SMS based location query | — | 43 | GPL-3.0 | `Mob` |
 | [**Tridenta**](https://github.com/Stypox/tridenta) | Trentino public transport: trips, lines and stops | — | 43 | GPL-3.0 | `Mob` |
+| [**SnapKey Map**](https://github.com/heykay-47/SnapKeyMap) | Map the Oppo Find X9 Snap Key to apps and actions | — | 41 | GPL-3.0 | `Mob` |
 | [**Luftlinie**](https://github.com/westnordost/Luftlinie) | Navigation for Birds | — | 40 | GPL-3.0 | `Mob` |
 | [**GraphHopper Maps**](https://github.com/boldtrn/graphhopper-maps-capacitor) | Online route planner and experimental GPS navigation | — | 37 | Apache-2.0 | `Mob` |
 | [**GPS Locker**](https://github.com/MrRar/gps_locker) | Keep the GPS locked at all times on an Android device. | — | 36 | GPL-2.0 | `Mob` |
@@ -141,7 +140,7 @@
 | [**ParkenDD**](https://github.com/jklmnn/ParkenDD) | Show available parking slots in major cities | — | 27 | GPL-3.0 | `Mob` |
 | [**Insigno**](https://github.com/MindsHub/insigno_frontend) | Report and collect garbage, earning points! | — | 26 | GPL-3.0 | `Mob` |
 | [**Meteocool - Rain radar**](https://github.com/meteocool/android) | Live rain radar with a 45-minute nowcast. Open core, no ads | — | 26 | AGPL-3.0 | `Mob` |
-| [**Pimi widget**](https://github.com/kolakek/pimi-widget) | Your day, at a glance - with built-in weather app | — | 26 | LGPL-3.0 | `Mob` |
+| [**Pimi widget**](https://github.com/kolakek/pimi-widget) | Your day, at a glance – weather, birthdays & more | — | 26 | LGPL-3.0 | `Mob` |
 | [**PhoneTrack SMS**](https://github.com/gideontek/phonetrack) | Location sharing over SMS — so simple. GPS phone tracking with permission. | — | 25 | GPL-3.0 | `Mob` |
 | [**PMetro**](https://github.com/Utyff/pMetro) | Calculate shortest metro routes in Russia | — | 24 | Other | `Mob` |
 | [**NextCompanion**](https://github.com/cybre-finn/next-companion) | Rogue client for nextbike (unofficial) | — | 23 | GPL-3.0 | `Mob` |
@@ -212,7 +211,7 @@
 | [**Bivouac**](https://github.com/sebastienraison/Bivouac) | Plan multi-day hikes, relive and analyse the ones already done | — | 3 | GPL-3.0 | `Mob` |
 | [**GSAK for Locus**](https://github.com/bubendorf/LocusAddonGsakDatabase) | Add-on for Locus map to import geocaches from GSAK databases | — | 3 | WTFPL | `Mob` |
 | [**JRBP Survey**](https://github.com/samcrow/JRBPSurvey) | Jasper Ridge ant survey navigation and data entry | — | 3 | — | `Mob` |
-| [**London Transport**](https://github.com/DavidVentura/london-transport-android) | Shows transport (Tube, Bus, Cycle) in London | — | 3 | MIT | `Mob` |
+| [**London Transport**](https://github.com/DavidVentura/london-transport-android) | Lets you rent a Santander cycle and shows transport (Tube, Bus) in London | — | 3 | MIT | `Mob` |
 | [**Point Forecast**](https://github.com/crome1394/point-forecast) | NWS point forecasts with maps, tides, and weather hazards | — | 3 | MIT | `Mob` |
 | [**Rando GPX**](https://github.com/Pierre-21-git/rando-gpx) | Record your hikes and export them as GPX, no Google Play Services required. | — | 3 | GPL-3.0 | `Mob` |
 | [**WeatherGrid**](https://github.com/sanderbaas/WeatherGrid) | A clean, modern 3-hour forecast grid widget for your home screen. | — | 3 | MIT | `Mob` |
@@ -220,6 +219,7 @@
 | [**Mapple: Redirect Apple Maps**](https://github.com/pluscubed/am2geo) | Open Apple Maps links in your default maps app | — | 2 | GPL-3.0 | `Mob` |
 | [**MaripànaTokana**](https://github.com/mpilasy/maripanaTokana) | Weather app showing metric and imperial units side by side in 8 languages | — | 2 | AGPL-3.0 | `Mob` |
 | [**Megalith LiDAR**](https://github.com/GlassOnTin/megalith-lidar) | UK 1 m LiDAR & aerial cropmark monument atlas with OsmAnd GPS exports | — | 2 | AGPL-3.0 | `Mob` |
+| [**PeakPing: GPS Altimeter**](https://github.com/mbootsman/PeakPing) | Free altimeter: live GPS elevation, accuracy & pressure. Offline, no ads. | — | 2 | GPL-3.0 | `Mob` |
 | [**Weather Forecast USA**](https://github.com/vbresan/WeatherForecastUSA) | 7-day forecast; weather watches, warnings and advisories for any location in US | — | 2 | MIT | `Mob` |
 | [**BikeRoutePlanner**](https://github.com/anka1981/bike-route-planner) | Plan bike routes with bbbike, save them as GPX and navigate in OsmAnd | — | 1 | GPL-3.0 | `Mob` |
 | [**Bucharest Transit**](https://github.com/Dlex925/Bucharest-Transit) | Real-time Bucharest public transport, without Google. | — | 1 | GPL-3.0 | `Mob` |

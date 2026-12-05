@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=utility)
 
-307 entries, sorted by GitHub stars.
+304 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -23,7 +23,6 @@
 | [**Live Captions**](https://github.com/abb128/LiveCaptions) | Live Captioning for the desktop | — | 1.8k | GPL-3.0 | `D` |
 | [**Safe Eyes**](https://github.com/slgobinath/safeeyes) | Protect your eyes from eye strain | — | 1.8k | GPL-3.0 | `D` |
 | [**Extension Manager**](https://github.com/mjakeman/extension-manager) | Install GNOME Extensions | — | 1.4k | GPL-3.0 | `D` |
-| [**Ponysay**](https://github.com/erkin/ponysay) | Cowsay reimplemention for ponies | — | 1.3k | GPL-3.0 | `CLI` `D` |
 | [**Chameleon Ultra GUI**](https://github.com/GameTec-live/ChameleonUltraGUI) | Cross-platform Chameleon Ultra GUI | — | 1.3k | GPL-3.0 | `D` |
 | [**Artisan scope**](https://github.com/artisan-roaster-scope/artisan) | Visual scope for coffee roasters | — | 1.3k | AGPL-3.0 | `D` |
 | [**Clock**](https://github.com/BlackyHawky/Clock) | Alarm, clock, timer and stopwatch mode | — | 1.2k | GPL-3.0 | `Mob` |
@@ -83,7 +82,6 @@
 | [**Pins**](https://github.com/fabrialberio/Pins) | Create and edit app shortcuts | — | 138 | GPL-3.0 | `D` |
 | [**Ignition**](https://github.com/flattool/ignition) | Manage startup apps and scripts | — | 137 | GPL-3.0 | `D` |
 | [**Share Preview**](https://github.com/rafaelmardojai/share-preview) | Test social media cards locally | — | 127 | GPL-3.0 | `D` |
-| [**EspansoGUI**](https://github.com/unobserved-io/espanso-gui) | GUI interface for espanso | — | 122 | GPL-3.0 | `D` |
 | [**Mihrab: The Muslim Companion**](https://github.com/MihrabHQ/Mihrab) | Prayer times matching Diyanet, Kemenag & more to the minute. Quran, dua, qibla. | — | 109 | AGPL-3.0 | `Mob` |
 | [**Passes**](https://github.com/pablo-s/passes) | Manage your digital passes | — | 109 | GPL-3.0 | `D` |
 | [**Sane Break**](https://github.com/AllanChain/sane-break) | Break reminder, no mindless skips | — | 108 | GPL-3.0 | `D` |
@@ -136,13 +134,12 @@
 | [**Emojify**](https://github.com/riothedev/emojify) | Find and copy emojis quickly | — | 43 | GPL-3.0 | `D` |
 | [**Keenetic Manager**](https://github.com/Toxblh/Keenetic-Manager) | Provides the ability to manage some features of the Keenetic router more easily | — | 42 | MIT | `D` |
 | [**Telegraph**](https://github.com/fkinoshita/Telegraph) | Write and decode morse | — | 42 | GPL-3.0 | `D` |
-| [**C2K — Couch to 5K & 10K**](https://github.com/AnalogGhost/c2k) | Offline Couch to 5K & 10K trainer with voice cues. No ads, no tracking. | — | 41 | GPL-3.0 | `Mob` |
+| [**C2K — Couch to 5K & 10K**](https://github.com/AnalogGhost/c2k) | Offline beginner running coach for 5K and 10K, with hands-free voice cues. | — | 41 | GPL-3.0 | `Mob` |
 | [**Shortcut**](https://github.com/andreibachim/shortcut) | Make app shortcuts | — | 41 | GPL-3.0 | `D` |
 | [**Clairvoyant**](https://github.com/cassidyjames/clairvoyant) | Ask questions, get psychic answers | — | 40 | GPL-3.0 | `D` |
 | [**Lux Alarm**](https://github.com/salmundani/LuxAlarm) | Wake up with light! This alarm can only be turned off when your room is bright | — | 39 | GPL-3.0 | `Mob` |
 | [**Vakt-i Salah**](https://github.com/eminfedar/vaktisalah-gtk-rs) | Simple prayer/adhan times app | — | 38 | MIT | `D` |
 | [**Wardrobe**](https://github.com/SwordPuffin/Wardrobe) | Prettify your desktop effortlessly | — | 38 | GPL-3.0 | `D` |
-| [**Wineglass**](https://github.com/aggalex/Wineglass) | A GUI for Wine | — | 38 | GPL-3.0 | `D` |
 | [**Length**](https://github.com/herve4m/length) | Measure objects on screen | — | 37 | GPL-3.0 | `D` |
 | [**Barcode Buddy**](https://github.com/Forceu/barcodebuddy-android) | App for Barcode Buddy | — | 35 | GPL-3.0 | `Mob` |
 | [**LocReminder**](https://github.com/zaifears/locreminder) | Reminds you at the right place | — | 35 | Other | `Mob` |
@@ -210,7 +207,7 @@
 | [**Cyclic Alarms**](https://github.com/pramodbeema/cyclic-alarms) | Alarm app for shift schedules — repeats every N days, not just weekly | — | 9 | Apache-2.0 | `Mob` |
 | [**JRomManager**](https://github.com/optyfr-org/JRomManager) | A Mame and Retrogaming Rom Manager | — | 9 | GPL-2.0 | `D` |
 | [**Picker**](https://github.com/mezoahmedii/picker) | Randomly pick something to do | — | 9 | GPL-3.0 | `D` |
-| [**GX52**](https://github.com/leinardi/gx52) | Configure your X52 joystick | — | 8 | GPL-3.0 | `D` |
+| [**GX52**](https://github.com/leinardi/gx52) | Configure your X52 HOTAS | — | 8 | GPL-3.0 | `D` |
 | [**Wake Me**](https://github.com/anka1981/WeckMich) | Alarm clock for alternating weeks, timetables and rules like every 1st Tuesday | — | 8 | GPL-3.0 | `Mob` |
 | [**Dynamic Night Light**](https://github.com/quaddy-services/DynamicNightLight) | Low brightness clock | — | 7 | — | `Mob` |
 | [**Turbo Clicker**](https://github.com/heathcliff26/turbo-clicker) | Graphical auto-clicker app | — | 7 | Apache-2.0 | `D` |

@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=parola)
 
-131 entries, sorted by GitHub stars.
+132 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -83,7 +83,7 @@
 | [**TinyKeePass**](https://github.com/sorz/TinyKeePass) | Another simple read-only KeePass app | — | 50 | Other | `Mob` |
 | [**POMjs**](https://github.com/joho1968/POMjs) | Random password generator. | — | 47 | GPL-2.0 | `SH` |
 | [**Clockode**](https://github.com/mariinkys/clockode) | TOTP Client | — | 45 | GPL-3.0 | `D` |
-| [**AIPOS Password Manager**](https://github.com/gininaba/AIPOSPasswordManager) | Premium, fully offline, and secure Android password and 2FA TOTP manager. | — | 44 | Apache-2.0 | `Mob` |
+| [**AIPOS Password Manager**](https://github.com/gininaba/AIPOSPasswordManager) | 100% offline Android password, passkey, API key & 2FA manager with Autofill. | — | 44 | Apache-2.0 | `Mob` |
 | [**PDF Unlocker**](https://github.com/OpenAppex/pdfunlocker) | Unlock password-protected PDF files locally on Android. | — | 40 | Apache-2.0 | `Mob` |
 | [**1Key Password Manager**](https://github.com/roufsyed/1Key) | Offline password manager. 2FA + notes. No account, no network, no telemetry. | — | 39 | GPL-3.0 | `Mob` |
 | [**Valentin's PowerTools #002 - Passwords to remember**](https://github.com/v4lpt/pwg) | Generates human speakable and readable passwords | — | 36 | GPL-3.0 | `Mob` |
@@ -121,6 +121,7 @@
 | [**Mooltifill**](https://github.com/mathfactory/mooltifill-android) | Use the Android Autofill service with the Mooltipass BLE hardware authenticator | — | 2 | GPL-3.0 | `Mob` |
 | [**Password Generator**](https://github.com/danst0/passwordgenerator) | Create strong passwords in seconds | — | 2 | CC-BY-SA-4.0 | `D` |
 | [**TrovePass**](https://github.com/20240816/TrovePass) | Offline password generator — one master password for every site | — | 2 | GPL-3.0 | `Mob` |
+| [**Passky**](https://github.com/Rabbit-Company/Passky-Client) | Secure password manager | — | 1 | EUPL-1.2 | `D` |
 | [**BitRitter**](https://codeberg.org/Chfkch/bitritter) | Interact with Bitwarden/Vaultwarden vaults | — | — | — | `D` |
 | [**ChiPass**](https://codeberg.org/ChiPass/ChiPass) | Password manager with desktop and browser integration | — | — | — | `D` |
 | [**CryptoPass**](https://bitbucket.org/zeac/cryptopass/src) | Strong passwords for different websites using a single secret key | — | — | — | `Mob` |

@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=izleme)
 
-183 entries, sorted by GitHub stars.
+184 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -155,6 +155,7 @@
 | [**ANALOG**](https://github.com/orangecoloured/analog) | Minimal analytics tool. Tracks events in a span of 10-30 days. | — | 56 | MIT | `SH` |
 | [**Webmon**](https://github.com/theAkito/webmon) | Monitor web services and get notified, if a service becomes unavailable. | — | 51 | GPL-3.0 | `Mob` |
 | [**PC HW Monitor**](https://github.com/Xeakaes/PcHWmonitor) | Real-time Windows PC hardware stats (CPU, GPU, RAM) on your phone over Wi-Fi | — | 42 | AGPL-3.0 | `Mob` |
+| [**Yet Another LuCI App**](https://github.com/nightcodex7/yala) | Easily manage, monitor, and control your OpenWrt router from your phone | — | 40 | GPL-3.0 | `Mob` |
 | [**URSA**](https://github.com/greyfoundry/ursa-android) | Native Android client for Uptime Kuma with FOSS push, no Google services. | — | 38 | MIT | `Mob` |
 | [**MeshCore Signal Tester**](https://github.com/kybl/meshcore-signal-tester) | Real-time mesh signal monitor for MeshCore companion radios & repeaters | — | 28 | MIT | `Mob` |
 | [**Tauno Monitor**](https://github.com/taunoe/tauno-monitor) | Serial port monitor and plotter | — | 27 | GPL-3.0 | `D` |

@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=health)
 
-263 entries, sorted by GitHub stars.
+264 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -181,6 +181,7 @@
 | [**Custom Routes**](https://github.com/customroutes/custom-routes-android) | Mark custom climbing routes on gym photos and export shareable images. | — | 3 | GPL-3.0 | `Mob` |
 | [**Fencing Scores**](https://github.com/leodp/Fencing_scores) | Pool and tournament management for fencing competitions | — | 3 | GPL-3.0 | `Mob` |
 | [**GymLog**](https://github.com/dcmcand/gymlog) | Simple offline workout tracker. No accounts, no cloud, no tracking | — | 3 | MIT | `Mob` |
+| [**Nemi**](https://github.com/sjaramillo10/Nemi) | Life, one step at a time. A simple daily step tracker | — | 3 | Apache-2.0 | `Mob` |
 | [**OpenJump**](https://github.com/cortig00/OpenJump) | Analyze jumps and exercise velocity from video, offline | — | 3 | GPL-3.0 | `Mob` |
 | [**PsyJournal**](https://github.com/FSeixasPT/PsyJournal) | Keep track of substance usage to gain insights on consumption patterns | — | 3 | GPL-3.0 | `Mob` |
 | [**Tabata Xtreme**](https://github.com/shorttw/TabataXtreme) | Tabata-style workout timer with a sneaky little twist - a variable time base! | — | 3 | MIT | `Mob` |

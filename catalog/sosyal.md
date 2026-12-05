@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=sosyal)
 
-128 entries, sorted by GitHub stars.
+127 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -111,7 +111,6 @@
 | [**Archlinux Forums**](https://gitlab.com/Kanedias/archforums-android) | Satellite application for bbs.archlinux.org forums | — | — | — | `Mob` |
 | [**Eternity**](https://codeberg.org/Bazsalanszky/Eternity) | An Lemmy client for Android, forked from the Infinity for Reddit project. | — | — | — | `Mob` |
 | [**Fedilab**](https://codeberg.org/tom79/Fedilab) | فِديلاب - عميل لنظام أندرويد متعدد الوظائف للوصول إلى فِديڤِرس الموزع، ويتكون من | — | — | — | `Mob` |
-| [**Fedinspect**](https://codeberg.org/andypiper/fedinspect-gtk) | Analyse Fediverse servers | — | — | — | `D` |
 | [**FediPhoto-Lineage**](https://codeberg.org/silkevicious/fediphoto-lineage) | FediPhoto-Lineage - quickly post photos to the Fediverse. | — | — | — | `Mob` |
 | [**Fediplan**](https://codeberg.org/tom79/FediplanApp) | Schedule your messages on Mastodon/Pleroma | — | — | — | `Mob` |
 | [**GoToSocial**](https://codeberg.org/superseriousbusiness/gotosocial) | ActivityPub federated social network server implementing the Mastodon client API. | — | — | — | `SH` |

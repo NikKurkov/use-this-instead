@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=guvenlik)
 
-338 entries, sorted by GitHub stars.
+337 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -111,7 +111,7 @@
 | [**Picocrypt NG**](https://github.com/Picocrypt-NG/Picocrypt-NG) | A very small, very simple, yet very secure encryption tool | — | 507 | GPL-3.0 | `D` `Mob` |
 | [**medusa**](https://github.com/crytic/medusa) | Solidity smart contract fuzzer powered by go-ethereum | — | 502 | AGPL-3.0 | `CLI` |
 | [**E-Passport Reader**](https://github.com/tananaev/passport-reader) | Use the NFC chip to communicate with an electronic passport | — | 462 | — | `Mob` |
-| [**GtkHash**](https://github.com/gtkhash/gtkhash) | Calculate message digests or checksums | — | 461 | GPL-2.0 | `D` |
+| [**GtkHash**](https://github.com/gtkhash/gtkhash) | Compute and verify file checksums | — | 461 | GPL-2.0 | `D` |
 | [**PicoForge**](https://github.com/librekeys/picoforge) | Security keys configuration tool | — | 450 | AGPL-3.0 | `D` |
 | [**zzuf**](https://github.com/samhocevar/zzuf) | Transparent application input fuzzer | — | 448 | WTFPL | `CLI` |
 | [**Port Authority**](https://github.com/aaronjwood/PortAuthority) | Port scanner | — | 434 | GPL-3.0 | `Mob` |
@@ -194,7 +194,6 @@
 | [**sss-cli**](https://github.com/dsprenkels/sss-cli) | Shamir secret share command-line interface | — | 102 | MIT | `CLI` |
 | [**cycode**](https://github.com/cycodehq/cycode-cli) | Boost security in your dev lifecycle via SAST, SCA, Secrets & IaC scanning | — | 101 | MIT | `CLI` |
 | [**EteSync Notes - End-to-end Encrypted Notes**](https://github.com/etesync/etesync-notes) | Secure, end-to-end encrypted, and privacy respecting note taking. | — | 101 | Other | `Mob` |
-| [**Ojo RTSP IP Camera viewer**](https://github.com/penguin86/ojo) | Ojo is a basic IP Camera surveillance wall. | — | 101 | GPL-3.0 | `Mob` |
 | [**OONI Probe**](https://github.com/ooni/probe-multiplatform) | Measure Internet Censorship, Speed & Performance | — | 101 | GPL-3.0 | `Mob` |
 | [**Router Keygen YoloSec**](https://github.com/yolosec/routerkeygenAndroid) | Generate default WPA/WEP keys | — | 100 | GPL-3.0 | `Mob` |
 | [**Projectpad**](https://github.com/emmanueltouzery/projectpad2) | Projectpad allows to manage secret credentials and server information that you need to handle as a software developer or sysadmin. | — | 97 | MIT | `D` |

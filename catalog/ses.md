@@ -2,12 +2,13 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=ses)
 
-437 entries, sorted by GitHub stars.
+439 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
 | [**LX Music Desktop**](https://github.com/lyswhut/lx-music-desktop) | LX Music Desktop | — | 56k | Apache-2.0 | `D` |
 | [**Spotube**](https://github.com/team-spotube/spotube) | Plugin powered, open source music streaming client | — | 51.2k | AGPL-3.0 | `D` |
+| [**YesPlayMusic**](https://github.com/qier222/YesPlayMusic) | All your music, in one refined player | — | 33.9k | GPL-3.0 | `D` |
 | [**Ultimate Vocal Remover**](https://github.com/Anjok07/ultimatevocalremovergui) ★ | Vocal/instrument separation with a GUI. | iZotope RX | 27.5k | MIT | `D` |
 | [**Navidrome**](https://github.com/navidrome/navidrome) ★ | Stream your own music library to any device; Subsonic-compatible. | Spotify | 25.2k | GPL-3.0 | `SH` `W` |
 | [**Audacity**](https://github.com/audacity/audacity) ★ | Audio recording, editing, noise reduction and effects. | Adobe Audition | 19.2k | Other | `D` |
@@ -129,7 +130,7 @@
 | [**RiPlay**](https://github.com/fast4x/RiPlay) | Multiplatform Music Player | — | 518 | GPL-3.0 | `Mob` |
 | [**Phocid**](https://github.com/tjysunset/phocid) | A modern offline music player with familiar designs | — | 517 | GPL-3.0 | `Mob` |
 | [**Gelly**](https://github.com/Fingel/gelly) | Jellyfin and Subsonic music player | — | 516 | GPL-3.0 | `D` |
-| [**PixelPlayerOSS**](https://github.com/PixelPlayerHQ/PixelPlayerOSS) | Local-first Android music player for offline and self-hosted libraries. | — | 472 | GPL-3.0 | `Mob` |
+| [**PixelPlayerOSS**](https://github.com/PixelPlayerHQ/PixelPlayerOSS) | Local-first Android music player for offline and self-hosted libraries. | — | 473 | GPL-3.0 | `Mob` |
 | [**Audio Source**](https://github.com/gdzx/audiosource) | Use an Android device as a USB microphone | — | 447 | MIT | `Mob` |
 | [**Chora**](https://github.com/CraftWorksMC/Chora) | Listen to music from Subsonic or Navidrome servers. | — | 446 | Apache-2.0 | `Mob` |
 | [**Elektroid**](https://github.com/dagargo/elektroid) | Sample and MIDI device manager | — | 446 | GPL-3.0 | `D` |
@@ -140,7 +141,7 @@
 | [**Open Orpheus**](https://github.com/YUCLing/open-orpheus) | Netease Cloud Music for Linux | — | 384 | MIT | `D` |
 | [**ClassiPod**](https://github.com/adeeteya/Classipod) | 🎵 iPod Classic player for local music and Subsonic/Navidrome streaming | — | 377 | BSD-4-Clause | `Mob` |
 | [**asak**](https://github.com/chaosprint/asak) | Cross-platform audio recording/playback CLI tool with TUI | — | 376 | MIT | `CLI` |
-| [**Rufin**](https://github.com/rufin-app/rufin) | All-in-one music player | — | 358 | GPL-3.0 | `D` |
+| [**Rufin**](https://github.com/rufin-app/rufin) | All-in-one music player | — | 358 | GPL-3.0 | `D` `Mob` |
 | [**Echo**](https://github.com/mafik/echo) | Time travelling audio recorder for Android. | — | 337 | GPL-3.0 | `Mob` |
 | [**Lune**](https://github.com/MrDemonc/Lune) | Modern open source local music player for Android | — | 327 | GPL-3.0 | `Mob` |
 | [**mkvdts2ac3**](https://github.com/JakeWharton/mkvdts2ac3) | Convert DTS audio to AC3 within a matroska file | — | 325 | Apache-2.0 | `CLI` |
@@ -246,7 +247,7 @@
 | [**MetroMusic**](https://github.com/Diffechento/MetroMusic) | A music player in the Windows Phone 8 idiom, for the music on your phone. | — | 38 | GPL-3.0 | `Mob` |
 | [**Simple Audio Converter**](https://github.com/TechnicJelle/SimpleAudioConverter) | A simple audio converter app for Android | — | 37 | MPL-2.0 | `Mob` |
 | [**Soundscape**](https://github.com/ddanilov/soundscape) | Desktop soundscape application | — | 37 | GPL-3.0 | `D` |
-| [**Ccgt**](https://github.com/pterodactylus42/ccgt) | Console chromatic guitar tuner. | — | 36 | GPL-3.0 | `Mob` |
+| [**CCGT**](https://github.com/pterodactylus42/ccgt) | Confident Chromatic Gradient Tuner: Ad-free. Multiple designs. Customizable. Noi | — | 36 | GPL-3.0 | `Mob` |
 | [**Timidity AE**](https://github.com/xperia64/timidity-ae) | MIDI player using Timidity++ library | — | 36 | GPL-2.0 | `Mob` |
 | [**MIDICtrl**](https://github.com/MartiniMoe/MIDICtrl) | Simple MIDI Controller for Android. | — | 35 | GPL-3.0 | `Mob` |
 | [**SoundTree Recorder**](https://github.com/CodeMarbles/SoundTree) | Audio recorder with topic organization, marks, and page-like waveforms. | — | 35 | GPL-3.0 | `Mob` |
@@ -311,7 +312,7 @@
 | [**StreamPlayer**](https://github.com/codejq/live-player) | Live internet radio and audio streaming | — | 11 | — | `Mob` |
 | [**Tuner**](https://github.com/Kr0oked/Tuner) | A simple and precise tuner | — | 11 | GPL-3.0 | `Mob` |
 | [**DuWave**](https://github.com/POL0i/DuWave) | Dynamic local and online music player | — | 10 | Apache-2.0 | `Mob` |
-| [**GrooveForge**](https://github.com/yakari/grooveforge) | MIDI synth with soundfonts, 92 microtonal scales, and offline band rehearsals | — | 10 | MIT | `Mob` |
+| [**GrooveForge**](https://github.com/yakari/grooveforge) | MIDI synth with soundfonts, 92 scales (61 microtonal), offline band rehearsals | — | 10 | MIT | `Mob` |
 | [**Mirlo**](https://github.com/funmusicplace/mirlo-mobile) | Buy and stream music directly from independent artists | — | 10 | AGPL-3.0 | `Mob` |
 | [**mp3unicode**](https://github.com/alonbl/mp3unicode) | Command-line utility to convert mp3 tags between different encodings | — | 10 | GPL-2.0 | `CLI` |
 | [**CloudMusicPlayer**](https://github.com/b1ngggg/CloudMusicPlayer) | Linux music player for NetEase Cloud Music | — | 9 | GPL-3.0 | `D` |
@@ -326,6 +327,7 @@
 | [**BinauralPlayer**](https://github.com/alamahant/BinauralPlayer) | Full-featured media player with brainwave audio generation | — | 8 | GPL-3.0 | `D` |
 | [**Clavier Tuner**](https://github.com/clavierhaus/clavier-tuner-foss) | Piano tuning from the piano in front of you: measured, not assumed | — | 8 | Apache-2.0 | `Mob` |
 | [**Kalorite**](https://github.com/Monsler/Kalorite) | Lightweight audio player | — | 8 | GPL-3.0 | `D` |
+| [**Melodify**](https://github.com/UranophileLab/Melodify-Android) | A clean, ad-free Android music streaming app | — | 8 | MIT | `Mob` |
 | [**Open Open Radio**](https://github.com/cghislai/openopenradio) | Browse and play thousands of web radios, with Android Auto support | — | 8 | MIT | `Mob` |
 | [**Verse**](https://github.com/TanmayPatil105/verse) | Get currently playing Spotify song lyrics | — | 8 | Apache-2.0 | `D` |
 | [**Vibe - Music Player**](https://github.com/fiedri/vibe-player) | Fast, minimalist local music player, 100% offline. | — | 8 | GPL-3.0 | `Mob` |
@@ -355,7 +357,7 @@
 | [**Xlog2**](https://github.com/yo6ssw/xlog2) | Peer-to-peer amateur-radio field logbook that syncs with the xlog2 desktop | — | 4 | GPL-3.0 | `Mob` |
 | [**ClipRecorder**](https://github.com/udonnko/ClipRecorder) | A privacy-friendly video recorder with clip management, effects, and merging | — | 3 | Other | `Mob` |
 | [**Lalumo**](https://github.com/Eastcoast-Laboratories/Lalumo) | Kids learn music with animal friends, melodies, and puzzles - playful and colorf | — | 3 | Other | `Mob` |
-| [**OpenSetList**](https://github.com/OpenSetList/opensetlist-app) | Setlists, ChordPro chords and key transposition for musicians, offline. | — | 3 | MIT | `Mob` |
+| [**OpenSetList**](https://github.com/OpenSetList/opensetlist-app) | Setlists, ChordPro chords, key transposition - offline, optional web search | — | 3 | MIT | `Mob` |
 | [**SG AOD**](https://github.com/LuterGS/android-custom-aod) | Custom always-on display with a clock, battery, notifications and music status | — | 3 | MIT | `Mob` |
 | [**Sublaky**](https://github.com/pelikano3491/sublaky) | Local music player with a cassette design and audio spectrum | — | 3 | MIT | `Mob` |
 | [**Ching Machine**](https://github.com/dlbeswick/kreuung-ching) | Automatic "ching" for Thai music. | — | 2 | Other | `Mob` |

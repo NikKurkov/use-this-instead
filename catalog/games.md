@@ -186,7 +186,6 @@
 | [**nudoku**](https://github.com/jubalh/nudoku) | Ncurses based sudoku game | — | 376 | GPL-3.0 | `CLI` |
 | [**2048 Open Fun Game**](https://github.com/andstatus/game2048) | 2048 game with AI, Replay, History and other fun features, Open Source, no ads | — | 366 | Apache-2.0 | `Mob` |
 | [**curseofwar**](https://github.com/a-nikolaev/curseofwar) | Fast-paced action strategy game | — | 365 | GPL-3.0 | `CLI` |
-| [**MegaMek**](https://github.com/MegaMek/megamek) | TableTop BattleTech on your computer | — | 364 | Other | `D` |
 | [**tty-solitaire**](https://github.com/mpereira/tty-solitaire) | Ncurses-based klondike solitaire game | — | 363 | MIT | `CLI` |
 | [**Braincup - Brain Training**](https://github.com/SimonSchubert/Braincup) | Train your focus, memory and math skills. | — | 359 | Apache-2.0 | `Mob` |
 | [**Quetoo**](https://github.com/jdolan/quetoo) | A free first person shooter for Mac, PC and Linux | — | 352 | — | `D` |
@@ -246,7 +245,7 @@
 | [**Endless Sky**](https://github.com/thewierdnut/endless-mobile) | Android port of endless-sky space trading game. | — | 177 | GPL-3.0 | `Mob` |
 | [**Form-N-Fun**](https://github.com/Rohithkvsp/Form-N-Fun) | Draw a custom maze on paper and play it on your device using the accelerometer | — | 176 | MIT | `Mob` |
 | [**enigma**](https://github.com/Enigma-Game/Enigma) | Puzzle game inspired by Oxyd and Rock'n'Roll | — | 174 | GPL-2.0 | `CLI` |
-| [**Nomm**](https://github.com/nomm-team/nomm-app) | Modern Linux-First Mod Manager | — | 168 | GPL-3.0 | `D` |
+| [**NOMM**](https://github.com/nomm-team/nomm-app) | Modern Linux-First Mod Manager | — | 168 | GPL-3.0 | `D` |
 | [**Astro Loop**](https://github.com/PubDeer/astro-loop) | Open-source roguelike shooter. Simple to play, no ads, no tracking, offline. | — | 167 | GPL-3.0 | `Mob` |
 | [**Chooser**](https://github.com/UrAvgCode/Chooser) | Select random fingers on the screen | — | 166 | GPL-3.0 | `Mob` |
 | [**X-Moto**](https://github.com/xmoto/xmoto) | 2D motocross platform game | — | 166 | GPL-2.0 | `D` |
@@ -275,7 +274,6 @@
 | [**L'Abbaye des morts**](https://github.com/nevat/abbayedesmorts-gpl) | An obsolete video game for a dark passage of history | — | 110 | GPL-3.0 | `D` |
 | [**Nanosaur 2: Hatchling**](https://github.com/jorio/Nanosaur2) | Fly a pterodactyl who’s loaded with hi-tech weaponry | — | 109 | Other | `D` |
 | [**Dooz**](https://github.com/yamin8000/Dooz) | A Tic-Tac-Tao clone, a simple pen-and-paper game | — | 107 | GPL-3.0 | `Mob` |
-| [**HyperPlay**](https://github.com/HyperPlay-Gaming/hyperplay-desktop-client) | Play Windows and Linux Games | — | 107 | GPL-3.0 | `D` |
 | [**Tremulous**](https://github.com/GrangerHub/tremulous) | Aliens vs Humans, First Person Shooter game with elements of Real Time Strategy | — | 106 | Other | `D` |
 | [**ReGeX**](https://github.com/phikal/ReGeX) | A regular expression matching game | — | 105 | GPL-3.0 | `Mob` |
 | [**Flowit — Block Puzzle**](https://github.com/Flowit-Game/Flowit) | Fill all boxes with the color of their border | — | 104 | GPL-3.0 | `Mob` |
@@ -340,7 +338,7 @@
 | [**Minus Games**](https://github.com/Accessory/minus_games) | Sync games and save files across multiple devices. | — | 47 | MIT | `D` `SH` |
 | [**Pirate Solitaire**](https://github.com/Pheonyxior/Pirate-Solitaire-Git-Repo) | Custom variant of the Free-Cell solitaire with pirate themed cards in pixel art. | — | 47 | MIT | `Mob` |
 | [**Dungeon Crawl: Stone Soup for Android**](https://github.com/michaelbarlow7/dungeon-crawl-android) | An ASCII port of Dungeon Crawl: Stone Soup. | — | 43 | Other | `Mob` |
-| [**Mobile Maia**](https://github.com/Dash1971/maia-chess-android) | Play human-like chess offline and review your games with Maia and Stockfish | — | 43 | AGPL-3.0 | `Mob` |
+| [**Mobile Maia**](https://github.com/Dash1971/maia-chess-android) | Offline Maia chess with saved analysis, PGN transfer and electronic-board play | — | 43 | AGPL-3.0 | `Mob` |
 | [**Planes Android**](https://github.com/xxxcucus/planes) | Planes Android is a variant of the Battleships game for Android | — | 42 | MIT | `Mob` |
 | [**ScidCommunity**](https://github.com/whelanh/scidCommunity) | Community-enhanced chess database and analysis application | — | 42 | Other | `D` |
 | [**TuxPusher**](https://github.com/mrbid/TuxPusher) | Coin pusher game featuring Tux | — | 42 | GPL-2.0 | `D` |
@@ -521,7 +519,7 @@
 | [**Flow: Connect Dots Puzzle**](https://github.com/sidhant947/Flow) | Relax your brain with satisfying color line puzzles. Connect dots & clear boards | — | 12 | GPL-3.0 | `Mob` |
 | [**FreeTheBugs**](https://github.com/mlm-games/free-the-bugs) | A short game on fixing java bugs | — | 12 | GPL-3.0 | `D` `Mob` |
 | [**IntelPy**](https://github.com/Riftr/intelpy) | IntelPy is a cross-platform chat log monitor and alert system for the game Eve Online | — | 12 | Other | `D` |
-| [**MoveAPiece: Offline Chess**](https://github.com/egdels/moveapiece) | Offline chess vs Stockfish or Maia, opening trainer, Pegasus & Chessnut boards | — | 12 | GPL-3.0 | `Mob` |
+| [**MoveAPiece: Offline Chess**](https://github.com/egdels/moveapiece) | Offline chess vs Stockfish or Maia, puzzles, openings, Pegasus & Chessnut boards | — | 12 | GPL-3.0 | `Mob` |
 | [**Nounours and friends**](https://github.com/caarmen/nounours-android) | Nounours the teddy bear and friends | — | 12 | GPL-3.0 | `Mob` |
 | [**Pipes: Water Flow Puzzle**](https://github.com/sidhant947/Pipes) | Tap and rotate pipes to solve the water network. Relaxing offline logic puzzles! | — | 12 | GPL-3.0 | `Mob` |
 | [**TuxScape2**](https://github.com/mrbid/tuxscape2) | SpaceTux adventure | — | 12 | AGPL-3.0 | `D` |
@@ -654,6 +652,7 @@
 | [**BreakThrough**](https://github.com/Halftab/BreakThrough) | Offline side-scrolling glass-breaking game | — | 3 | Other | `Mob` |
 | [**ConnectFour Studio**](https://github.com/Patrick-Ric/connectfour-studio-android) | Connect Four with 15 levels, 20 boards, match mode and perfect analysis | — | 3 | AGPL-3.0 | `Mob` |
 | [**Draughts**](https://github.com/tobagin/Draughts) | Play 16 draughts variants online | — | 3 | GPL-3.0 | `D` |
+| [**GoDroid**](https://github.com/samthegliderpilot/GoDroid) | Play Go against GnuGo, Pachi, or a friend, on your phone or tablet | — | 3 | GPL-3.0 | `Mob` |
 | [**Liquid Wars OS**](https://github.com/xenris/liquid-wars-android) | Liquid War game remake | — | 3 | MIT | `Mob` |
 | [**MeshMC**](https://github.com/Project-Tick/MeshMC) | Custom Minecraft Launcher to easily manage multiple Minecraft installations at once | — | 3 | Other | `D` |
 | [**No Thanks!**](https://github.com/VelbazhdSoftwareLLC/No-Thanks-for-Android) | No Thanks! is a popular card game | — | 3 | MIT | `Mob` |
@@ -695,7 +694,6 @@
 | [**Schule**](https://github.com/ailin-nemui/Primary) | Simple educational practice game for kids and adults: maths, clock, spelling | — | 2 | GPL-3.0 | `Mob` |
 | [**Shapebound**](https://github.com/Lluciocc/Shapebound) | A relaxing polyomino puzzle game for GNOME | — | 2 | GPL-3.0 | `D` |
 | [**Six Shooter**](https://github.com/PedePedersen/sixshooter-apk) | Western revolver drum spinner — pick a winner among up to six players | — | 2 | MIT | `Mob` |
-| [**Sonic Robo Blast 2 Kart Galaxy AZERTY**](https://github.com/AlexPoilrouge/Kart-Public_azerty) | Modded SRB2Kart adding many custom features with azerty french-keyboard layout | — | 2 | GPL-2.0 | `D` |
 | [**T-Crisis 4 110% A.I. Turbo Remix**](https://github.com/savantsavior/t-crisis4) | Tetris-like falling blocks puzzle game with 4-player local multiplayer | — | 2 | MIT | `D` |
 | [**Timing Trainer**](https://github.com/adil192/timing_flutter) | Learn to identify sub-second timing intervals | — | 2 | GPL-3.0 | `D` |
 | [**Tri PeaksSolitaire for Android**](https://github.com/VelbazhdSoftwareLLC/Tri-Peaks-Solitaire-for-Android) | TriPeaks Solitaire for Android is a card game. | — | 2 | GPL-3.0 | `Mob` |
@@ -719,6 +717,7 @@
 | [**Slitherlink: Logic Loop Puzzle**](https://github.com/sidhant947/Slitherlink) | Connect the dots to form a single continuous loop. Pure, relaxing logic puzzle. | — | 1 | GPL-3.0 | `Mob` |
 | [**Sopa de Letras**](https://github.com/SyscallBrain/SopaDeLetras) | Offline word search with a 300-level campaign, daily challenge and time attack | — | 1 | MIT | `Mob` |
 | [**Splices**](https://github.com/SwordPuffin/Splices) | A word making game | — | 1 | GPL-3.0 | `D` |
+| [**Tichu Counter**](https://github.com/chuderluri/TichuCounter) | Tichu scorekeeper for your group: quick play, undo, Tichu tracking. | — | 1 | Other | `Mob` |
 | [**Triple Match**](https://github.com/sidhant947/TripleMatch) | A minimal, open-source 3D tile-matching puzzle game. | — | 1 | GPL-3.0 | `Mob` |
 | [**Tunneler**](https://github.com/kaniansky/tunneler) | Dig tunnels, hunt the enemy tank | — | 1 | Unlicense | `D` |
 | [**Zahlenschatzjagd**](https://github.com/GlasiDe/zahlenschatzjagd) | Maths practice for school years 1 and 2 – offline, ad-free, in German | — | 1 | GPL-3.0 | `Mob` |
@@ -830,6 +829,7 @@
 | [**Mahjongg**](https://gitlab.gnome.org/GNOME/gnome-mahjongg) | Match tiles and clear the board | — | — | — | `D` |
 | [**Make Them Fall**](https://github.com/sugarlabs/make-them-fall-activity) | It is a multilevel arcade game | — | 0 | GPL-3.0 | `D` |
 | [**Math Hurdler**](https://github.com/sugarlabs/math-hurdler) | Engaging math game for children | — | 0 | MIT | `D` |
+| [**MegaMek Launcher**](https://github.com/MegaMek/mm-launcher) | Install, update and play MegaMek, MekHQ and MegaMekLab | — | 0 | GPL-3.0 | `D` |
 | [**Mental Math**](https://codeberg.org/Mental-Math/MentalMath) | Practice mental arithmetic solo or compete with friends. | — | — | — | `Mob` |
 | [**Meritous**](https://gitlab.com/meritous/sdl_android) | Dungeon crawl game | — | — | — | `Mob` |
 | [**Mines**](https://gitlab.gnome.org/GNOME/gnome-mines) | Clear hidden mines from a minefield | — | — | — | `D` |

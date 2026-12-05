@@ -499,7 +499,7 @@
 | [**Read It Later**](https://gitlab.gnome.org/World/read-it-later) | Save and read web articles | — | — | — | `D` |
 | [**Remmina**](https://gitlab.com/Remmina/Remmina) ★ | RDP, VNC, SSH and SPICE client (Linux). | Royal TS, Remote Desktop Manager | — | — | `D` |
 | [**Remote Viewer**](https://gitlab.com/virt-viewer/virt-viewer) | Remotely access virtual machines | — | — | — | `D` |
-| [**Saldo**](https://gitlab.com/tabos/saldo) | Check your bank accounts | — | — | — | `D` |
+| [**Saldo**](https://gitlab.com/tabos/saldo) | Provjeri svoje bankovne račune | — | — | — | `D` |
 | [**SavaPage Print Service**](https://gitlab.com/savapage-android/savapage-android-print) | A Print Service for SavaPage Open Print Portal | — | — | — | `Mob` |
 | [**TorServices (alpha)**](https://gitlab.com/guardianproject/tormobile/torservices) | The simplest, fastest, smallest Tor proxy app (early test release) | — | — | — | `Mob` |
 | [**Turn On**](https://codeberg.org/swsnr/turnon) | Turn on devices in your network | — | — | — | `D` |

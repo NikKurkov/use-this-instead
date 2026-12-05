@@ -281,7 +281,7 @@
 | [**distill-cli**](https://github.com/awslabs/distill-cli) | Use AWS Transcribe and Bedrock to create summaries of your audio recordings | — | 230 | Apache-2.0 | `CLI` |
 | [**depot**](https://github.com/depot/cli) | Build your Docker images in the cloud | — | 217 | MIT | `CLI` |
 | [**terraform-module-versions**](https://github.com/keilerkonzept/terraform-module-versions) | CLI that checks Terraform code for module updates | — | 217 | MIT | `CLI` |
-| [**docker-language-server**](https://github.com/docker/docker-language-server) | Language server for Dockerfiles, Compose files, and Bake files | — | 201 | Apache-2.0 | `CLI` |
+| [**docker-language-server**](https://github.com/docker/docker-language-server) | Language server for Dockerfiles, Compose files, and Bake files | — | 200 | Apache-2.0 | `CLI` |
 | [**powerman-dockerize**](https://github.com/powerman/dockerize) | Utility to simplify running applications in docker containers | — | 194 | MIT | `CLI` |
 | [**uptoc**](https://github.com/bonaysoft/uptoc) | Convenient static file deployment tool that supports multiple platforms | — | 193 | MIT | `CLI` |
 | [**qbec**](https://github.com/splunk/qbec) | Configure Kubernetes objects on multiple clusters using jsonnet | — | 191 | Apache-2.0 | `CLI` |

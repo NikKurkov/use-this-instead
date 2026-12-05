@@ -2,10 +2,15 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=cli)
 
-1,951 entries, sorted by GitHub stars. Page: [1](cli.md) · **2**
+1,958 entries, sorted by GitHub stars. Page: [1](cli.md) · **2**
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
+| [**mist-cli**](https://github.com/ninxsoft/mist-cli) | Mac command-line tool that automatically downloads macOS Firmwares / Installers | — | 831 | MIT | `CLI` |
+| [**has**](https://github.com/kdabir/has) | Checks presence of various command-line tools and their versions on the path | — | 828 | MIT | `CLI` |
+| [**cargo-instruments**](https://github.com/cmyr/cargo-instruments) | Easily generate Instruments traces for your rust crate | — | 826 | MIT | `CLI` |
+| [**tuc**](https://github.com/riquito/tuc) | Text manipulation and cutting tool | — | 823 | GPL-3.0 | `CLI` |
+| [**rustcat**](https://github.com/robiot/rustcat) | Modern Port listener and Reverse shell | — | 822 | GPL-3.0 | `CLI` |
 | [**sequin**](https://github.com/charmbracelet/sequin) | Human-readable ANSI sequences | — | 815 | MIT | `CLI` |
 | [**faas-cli**](https://github.com/openfaas/faas-cli) | CLI for templating and/or deploying FaaS functions | — | 814 | MIT | `CLI` |
 | [**linux-pam**](https://github.com/linux-pam/linux-pam) | Pluggable Authentication Modules for Linux | — | 814 | Other | `CLI` |
@@ -218,6 +223,7 @@
 | [**hgrep**](https://github.com/rhysd/hgrep) | Grep with human-friendly search results | — | 523 | MIT | `CLI` |
 | [**kuto**](https://github.com/samthor/kuto) | Reverse JS bundler | — | 522 | Apache-2.0 | `CLI` |
 | [**config-file-validator**](https://github.com/Boeing/config-file-validator) | CLI tool to validate different configuration file types | — | 519 | Apache-2.0 | `CLI` |
+| [**maas-client**](https://github.com/canonical/maas) | Command-line client for Canonical MAAS | — | 518 | Other | `CLI` |
 | [**numactl**](https://github.com/numactl/numactl) | NUMA support for Linux | — | 511 | GPL-2.0 | `CLI` |
 | [**cargo-careful**](https://github.com/RalfJung/cargo-careful) | Execute Rust code carefully, with extra checking along the way | — | 507 | Apache-2.0 | `CLI` |
 | [**gffread**](https://github.com/gpertea/gffread) | GFF/GTF format conversions, region filtering, FASTA sequence extraction | — | 506 | MIT | `CLI` |
@@ -410,6 +416,7 @@
 | [**jinx**](https://github.com/JamesBoer/Jinx) | Embeddable scripting language for real-time applications | — | 331 | MIT | `CLI` |
 | [**cucumber-cpp**](https://github.com/cucumber/cucumber-cpp) | Support for writing Cucumber step definitions in C++ | — | 330 | MIT | `CLI` |
 | [**px**](https://github.com/walles/px) | Ps and top for human beings (px / ptop) | — | 327 | MIT | `CLI` |
+| [**trimmomatic**](https://github.com/usadellab/Trimmomatic) | Flexible read trimming tool for Illumina NGS data | — | 326 | Other | `CLI` |
 | [**crowdin**](https://github.com/crowdin/crowdin-cli) | Command-line tool that allows to manage your resources with crowdin.com | — | 325 | MIT | `CLI` |
 | [**mbelib**](https://github.com/szechyjs/mbelib) | P25 Phase 1 and ProVoice vocoder | — | 325 | Other | `CLI` |
 | [**gtrash**](https://github.com/umlx5h/gtrash) | Featureful Trash CLI manager: alternative to rm and trash-cli | — | 324 | MIT | `CLI` |

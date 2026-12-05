@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=reading)
 
-240 entries, sorted by GitHub stars.
+242 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -42,6 +42,7 @@
 | [**fanficfare**](https://github.com/JimmXinu/FanFicFare) | Download fanfiction and original stories as e-books | — | 1.1k | Other | `CLI` |
 | [**Kapowarr**](https://github.com/Casvt/Kapowarr) | Build and manage a comic book library. Download, rename, move and convert issues of the volume to your liking. | — | 1.1k | GPL-3.0 | `SH` |
 | [**kiwix-serve**](https://github.com/kiwix/kiwix-tools) | HTTP daemon for serving wikis from ZIM files. | — | 1k | GPL-3.0 | `SH` |
+| [**Artefact**](https://github.com/Chethan616/Artefact) | PDFs, notes, lists and voice notes on one beautiful, private desk | — | 933 | Apache-2.0 | `Mob` |
 | [**kepubify**](https://github.com/pgaskin/kepubify) | Convert ebooks from epub to kepub | — | 906 | MIT | `CLI` |
 | [**PassAndroid**](https://github.com/ligi/PassAndroid) | View Passbook files | — | 887 | GPL-3.0 | `Mob` |
 | [**Audioserve**](https://github.com/izderadicka/audioserve) | Simple personal server to serve audio files from directories (audiobooks, music, podcasts...). Focused on simplicity and supports sync of play position between clients. | — | 867 | — | `SH` |
@@ -49,7 +50,7 @@
 | [**WikiReader**](https://github.com/nsh07/WikiReader) | Read Wikipedia pages distraction-free | — | 820 | GPL-3.0 | `Mob` |
 | [**Lissen: Audiobookshelf client**](https://github.com/GrakovNe/lissen-android) | Clean Audiobookshelf Player | — | 756 | MIT | `Mob` |
 | [**PDF Toolkit**](https://github.com/Karna14314/Pdf_Tools) | All-in-one PDF and image toolkit for Android | — | 734 | Apache-2.0 | `Mob` |
-| [**Ciyue**](https://github.com/mumu-lhl/Ciyue) | A dictionary supporting MDX and StarDict | — | 678 | MIT | `Mob` |
+| [**Ciyue**](https://github.com/mumu-lhl/Ciyue) | A dictionary supporting MDX, StarDict and ZIM | — | 678 | MIT | `Mob` |
 | [**BookLogr**](https://github.com/Mozzo1000/booklogr) | Manage your personal book library with ease. | — | 641 | Apache-2.0 | `SH` |
 | [**AniHyou - AniList client**](https://github.com/axiel7/AniHyou-android) | Another unofficial Android AniList client | — | 640 | GPL-3.0 | `Mob` |
 | [**Aard 2**](https://github.com/itkach/aard2-android) | Offline dictionary | — | 577 | GPL-3.0 | `Mob` |
@@ -74,6 +75,7 @@
 | [**Orion Viewer - Pdf & Djvu**](https://github.com/max-kammerer/orion-viewer) | Fast PDF, DjVu, XPS, TIFF and comic book (CBZ, CBR, CB7, CBT) viewer | — | 313 | Other | `Mob` |
 | [**Usagi**](https://github.com/UsagiApp/Usagi) | Open-source manga reader for Android | — | 310 | GPL-3.0 | `Mob` |
 | [**worm-scraper**](https://github.com/domenic/worm-scraper) | Scrape Worm, Ward, and Glow-worm web serials into EPUB ebooks | — | 278 | Other | `CLI` |
+| [**DropSauce**](https://github.com/HuzaifaKhalid1311/DropSauce) | Comic and novel reader with Mihon extension and LNReader plugin support | — | 272 | GPL-3.0 | `Mob` |
 | [**Fossify Documents Beta**](https://github.com/FossifyOrg/Documents) | Read PDF, DOCX, text, Markdown, CSV and HTML files privately and offline. | — | 259 | GPL-3.0 | `Mob` |
 | [**Kitsune**](https://github.com/Drumber/Kitsune) | Discover and track anime and manga on Kitsu, with feeds, groups and reactions. | — | 247 | Apache-2.0 | `Mob` |
 | [**Quran Companion**](https://github.com/0xzer0x/quran-companion) | Read and listen to the Quran | — | 240 | Other | `D` |

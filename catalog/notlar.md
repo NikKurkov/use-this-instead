@@ -144,7 +144,7 @@
 | [**PinDroid**](https://github.com/maxpower47/PinDroid) | Bookmark manager | — | 299 | GPL-3.0 | `Mob` |
 | [**Material Notes**](https://github.com/maelchiotti/LocalMaterialNotes) | Simple, local, material design notes | — | 296 | AGPL-3.0 | `Mob` |
 | [**Kriss Feed**](https://github.com/tontof/kriss_feed) | Simple and smart (or stupid) feed reader. | — | 293 | — | `SH` |
-| [**Trending AI: Tech News & Picks**](https://github.com/HarlonWang/TrendingAI) | Daily AI picks from GitHub Trending, Hacker News & Product Hunt. | — | 280 | MIT | `Mob` |
+| [**Trending AI: Tech News & Picks**](https://github.com/HarlonWang/TrendingAI) | Daily AI picks of trending open-source repos, tech news & new products. | — | 280 | MIT | `Mob` |
 | [**Tracim**](https://github.com/tracim/tracim) | Collaborative Platform for team collaboration: file,threads,notes,agenda,etc. | — | 274 | Other | `SH` |
 | [**bkmr**](https://github.com/sysid/bkmr) | Unified CLI Tool for Bookmark, Snippet, and Knowledge Management | — | 270 | BSD-3-Clause | `CLI` |
 | [**Trudido**](https://github.com/dominikmuellr/trudido) | Privacy-friendly, open-source to-do list app. No ads, no tracking. | — | 261 | GPL-3.0 | `Mob` |
@@ -216,7 +216,7 @@
 | [**Cosmicding**](https://github.com/vkhitrin/cosmicding) | Manage your bookmarks | — | 32 | GPL-3.0 | `D` |
 | [**My Notes - Take notes anywhere**](https://github.com/Abdallah-Abdelazim/mynotes-app) | Very simple note-taking | — | 31 | GPL-3.0 | `Mob` |
 | [**Elite Memo Pro**](https://github.com/deepanjanxyz/notepad) | Write, draw, and keep notes with labels, checklists, and home-screen widgets. | — | 30 | MIT | `Mob` |
-| [**Leafpad**](https://github.com/amarradi/leafpad) | Ein einfaches Notizbuch | — | 30 | GPL-3.0 | `Mob` |
+| [**Leafpad**](https://github.com/amarradi/leafpad) | A simple, private notebook with text formatting | — | 30 | GPL-3.0 | `Mob` |
 | [**LibreNotes**](https://github.com/Piliii/LibreNotes) | Private, self-hosted, end-to-end encrypted note-taking. | — | 30 | AGPL-3.0 | `Mob` |
 | [**Turtl**](https://github.com/turtl/fdroid) | A secure, encrypted Evernote alternative | — | 30 | — | `Mob` |
 | [**FeedTV**](https://github.com/juanro49/FeedTV) | TV, radio and RSS news. Supports custom M3U lists. | — | 29 | Apache-2.0 | `Mob` |

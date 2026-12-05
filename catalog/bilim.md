@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=bilim)
 
-494 entries, sorted by GitHub stars.
+495 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -283,7 +283,7 @@
 | [**Hamfisted**](https://github.com/specht/hamfisted) | Prepare for the German HAM radio license exam | — | 15 | GPL-3.0 | `Mob` |
 | [**Modular Calculator**](https://github.com/JordanL2/ModularCalculatorInterface) | A powerful, scriptable, modular calculator aimed at scientific, engineering or computing work. | — | 15 | Other | `D` |
 | [**Yokatta**](https://github.com/dev-r34per/app-thesis) | Flashcards based language learning app | — | 15 | GPL-3.0 | `Mob` |
-| [**Convertidor**](https://github.com/GS90/Convertidor) | Converting units of measurement | — | 14 | GPL-3.0 | `D` |
+| [**Convertidor**](https://github.com/GS90/Convertidor) | Unit converter | — | 14 | GPL-3.0 | `D` |
 | [**Distribution Calculator**](https://github.com/NunoSempere/distribution-calculator-android) | Easily operate with uncertainty | — | 14 | MIT | `Mob` |
 | [**Kepler-App**](https://github.com/AntonioAlbt/kepler_app) | App only in German! - App for the JKG Chemnitz with all important info | — | 14 | GPL-3.0 | `Mob` |
 | [**Color Code**](https://github.com/oyajun/color-code) | Color Code to Resistance Value | — | 13 | GPL-3.0 | `D` |
@@ -379,7 +379,8 @@
 | [**Presencia**](https://github.com/shivangsagar/Presencia) | Simple offline attendance tracker for students | — | 3 | MIT | `Mob` |
 | [**QT Lab**](https://github.com/v-mv/qt-lab-flutter) | Interactive quantum mechanics wave-function simulator. | — | 3 | MIT | `Mob` |
 | [**RevisaCiclo**](https://github.com/alunoadsnoite/RevisaCiclo) | Offline spaced repetition with study projects and statistics | — | 3 | GPL-3.0 | `Mob` |
-| [**SlashFacts**](https://github.com/PROTO-fish/slashfacts) | Multiplication tables 2–9: see, remember, slash the answer. | — | 3 | GPL-3.0 | `Mob` |
+| [**SlashFacts**](https://github.com/PROTO-fish/slashfacts) | Learn or brush up on your times tables by swiping through the answer | — | 3 | GPL-3.0 | `Mob` |
+| [**Solar Orrery**](https://github.com/data-poems/orrery) | Explore the solar system, planets, stars and constellations | — | 3 | MIT | `Mob` |
 | [**Valentin's PowerTools #018 - Volume Percent Calcul**](https://github.com/v4lpt/VPC) | Calculate alcohol mass, content and volume in drinks. | — | 3 | GPL-3.0 | `Mob` |
 | [**Water Hammer Simulation**](https://github.com/hafmed/Water-Hammer-Simulation) | This application uses different numerical methods to simulate the Water Hammer phenomenon. | — | 3 | GPL-3.0 | `D` |
 | [**YAPL — Yet Another Pilot Log**](https://github.com/dmoraine/yapl) | Private, offline flight logbook with EASA/BCAA paper-logbook PDF export. | — | 3 | GPL-3.0 | `Mob` |
@@ -445,7 +446,7 @@
 | [**Graphs**](https://gitlab.gnome.org/World/Graphs) | Plot and manipulate data | — | — | — | `D` |
 | [**HAMtrainer**](https://gitlab.com/Practical.Apps/ham.trainer) | Study for the American HAM radio license exams | — | — | — | `Mob` |
 | [**Hertz contact**](https://gitlab.com/tribology/hertz) | Hertz contact is for ball-on-flat static mechanical contact calculation. | — | — | — | `Mob` |
-| [**Holy Bible**](https://gitlab.com/teofanesp12/bible) | An app designed for reading and listening to the Holy Bible | — | — | — | `D` |
+| [**Holy Bible**](https://gitlab.com/teofanesp12/bible) | All-in-one Bible study suite | — | — | — | `D` |
 | [**Inscriptions**](https://codeberg.org/elly-code/inscriptions) | Translate text elegantly | — | — | — | `D` |
 | [**ISpindle Plotter**](https://github.com/GlassOnTin/iSpindlePlotter) | Collect and plot fermentation data from an iSpindel hydrometer. | — | 0 | MIT | `Mob` |
 | [**Kana**](https://gitlab.gnome.org/fkinoshita/Kana) | Learn Japanese characters | — | — | — | `D` |

@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=sistem)
 
-557 entries, sorted by GitHub stars.
+556 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -57,7 +57,6 @@
 | [**gdu**](https://github.com/dundee/gdu) ★ | Fast disk usage analyzer. | WinDirStat Pro, DaisyDisk | 6.2k | MIT | `CLI` |
 | [**JPEXS Free Flash Decompiler**](https://github.com/jindrapetrik/jpexs-decompiler) | Decompile and edit SWF files | — | 6.1k | GPL-3.0 | `D` |
 | [**LACT**](https://github.com/ilya-zlobintsev/LACT) | Control your graphics cards | — | 6k | MIT | `D` |
-| [**Clipboard**](https://github.com/Slackadays/Clipboard) | Cut, copy, and paste anything, anytime, anywhere | — | 6k | GPL-3.0 | `CLI` `D` |
 | [**MegaBasterd**](https://github.com/tonikelope/megabasterd) | Download, upload or stream files from MEGA | — | 5.9k | GPL-3.0 | `D` |
 | [**tinyxml2**](https://github.com/leethomason/tinyxml2) | Improved tinyxml (in memory efficiency and size) | — | 5.8k | Zlib | `CLI` |
 | [**开屏跳过**](https://github.com/zfdang/Android-Touch-Helper) | Skip opening-screen ads in apps | — | 5.3k | MIT | `Mob` |
@@ -283,7 +282,7 @@
 | [**graphviz2drawio**](https://github.com/hbmartin/graphviz2drawio) | Convert graphviz (dot) files into draw.io / lucid (mxGraph) format | — | 276 | GPL-3.0 | `CLI` |
 | [**zchunk**](https://github.com/zchunk/zchunk) | Compressed file format for efficient deltas | — | 276 | BSD-2-Clause | `CLI` |
 | [**pmix**](https://github.com/openpmix/openpmix) | Process Management Interface for HPC environments | — | 275 | Other | `CLI` |
-| [**SysD Manager**](https://github.com/plrigaux/sysd-manager) | A user-friendly application to manage systemd's units | — | 273 | GPL-3.0 | `D` |
+| [**SysD Manager**](https://github.com/plrigaux/sysd-manager) | Manage systemd units with ease | — | 273 | GPL-3.0 | `D` |
 | [**pkgdiff**](https://github.com/lvc/pkgdiff) | Tool for analyzing changes in software packages (e.g. RPM, DEB, TAR.GZ) | — | 258 | GPL-2.0 | `CLI` |
 | [**Extend**](https://github.com/jqssun/android-display-extend) | Extend is an all-purpose display manager for any physical or virtual display. | — | 249 | GPL-3.0 | `Mob` |
 | [**flock**](https://github.com/discoteq/flock) | Lock file during command | — | 249 | ISC | `CLI` |
@@ -483,7 +482,6 @@
 | [**Make Some Noise**](https://github.com/psa-jforestier/makesomenoise) | Push a button, or move your phone, to make some noise | — | 7 | GPL-3.0 | `Mob` |
 | [**Rebooter**](https://github.com/GIRATOR/Rebooter) | Reboot device on schedule or variety of conditions | — | 7 | GPL-3.0 | `Mob` |
 | [**TouchDetector**](https://github.com/sujithkanna/TouchDetector) | Show touches on screen | — | 7 | Apache-2.0 | `Mob` |
-| [**Battery Info**](https://github.com/her01n/battery-info) | Shows informations about the system battery. | — | 6 | GPL-3.0 | `D` |
 | [**QuickAccess**](https://github.com/g-fb/quickaccess) | A global menu giving you quick access to folders and custom commands. | — | 6 | LGPL-3.0 | `D` |
 | [**Recent Filter**](https://github.com/Unrud/recent-filter) | Exclude files and folders from recently used files | — | 6 | GPL-3.0 | `D` |
 | [**Simple File Manager**](https://github.com/jaival-11/Simple-File-Manager) | No bloat simple file manager | — | 6 | GPL-3.0 | `Mob` |
@@ -501,6 +499,7 @@
 | [**Tapjacking Bypass**](https://github.com/ephemera42/TapjackingBypass) | Allow obscured touches for specific apps | — | 2 | GPL-3.0 | `Mob` |
 | [**Decrypt It**](https://github.com/DeimosHall/decrypt-it) | Decrypt DLC files | — | 1 | GPL-3.0 | `D` |
 | [**rpmspectool**](https://github.com/nphilipp/rpmspectool) | Utility for handling RPM spec files | — | 1 | GPL-3.0 | `CLI` |
+| [**Screen Tuner 1X**](https://github.com/jw0785/screen_tuner_1_extreme) | Adaptive color temperature adjustment. Root required. | — | 1 | GPL-3.0 | `Mob` |
 | [**A Whip**](https://codeberg.org/uniqx/AWhip) | Turn your phone into a whip. | — | — | — | `Mob` |
 | [**Adriconf**](https://gitlab.freedesktop.org/mesa/adriconf) | Advanced DRI configurator | — | — | — | `D` |
 | [**Apps_Packages Info - Updated ApplicationsInfos (²**](https://bitbucket.org/oF2pks/fdroid-applications-info/src) | Updated ApplicationsInfos with colors, mini-tags & Exodus (+ basic fixes) | — | — | — | `Mob` |

@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=internet)
 
-160 entries, sorted by GitHub stars.
+161 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -69,7 +69,7 @@
 | [**Deliveries: Track your parcels**](https://github.com/itsvic-dev/deliveries) | Track all your parcels with ease. | — | 261 | GPL-3.0 | `Mob` |
 | [**DO Swimmer**](https://github.com/yassirh/digitalocean-swimmer) | DigitalOcean droplet manager | — | 230 | MIT | `Mob` |
 | [**WebSpace**](https://github.com/theoden8/webspace_app) | Bring your favorite web apps to your phone | — | 227 | MIT | `Mob` |
-| [**Hazel**](https://github.com/SibtainOcn/Hazel) | Download video and audio from over 1500 sites, powered by yt-dlp. | — | 225 | GPL-3.0 | `Mob` |
+| [**Hazel**](https://github.com/SibtainOcn/Hazel) | Save stories, highlights, multi posts, video, audio and images from 1500+ sites. | — | 225 | GPL-3.0 | `Mob` |
 | [**Oku**](https://github.com/OkuBrowser/oku) | Browse & express yourself | — | 214 | — | `D` |
 | [**NextTraceroute**](https://github.com/nxtrace/NextTraceroute) | NextTraceroute is a root-free traceroute application using the NextTrace API. | — | 200 | Other | `Mob` |
 | [**upki**](https://github.com/rustls/upki) | Implements platform-independent browser-grade certificate infrastructure | — | 196 | Apache-2.0 | `CLI` |
@@ -136,6 +136,7 @@
 | [**Tumblr Downloader**](https://github.com/AkariMarisa/Tumblr-Downloader) | Download images, videos and whole blogs from Tumblr | — | 5 | MIT | `Mob` |
 | [**Croustillapp**](https://github.com/Toum404/Croustillapp) | Access the menus of nearly 1,000 listed French university restaurants. | — | 4 | Apache-2.0 | `Mob` |
 | [**Search to browser**](https://github.com/Rudloff/search-to-browser) | Forward GLOBAL_SEARCH intents to your default browser | — | 4 | GPL-3.0 | `Mob` |
+| [**Vistava**](https://github.com/bauermaximilian/Vistava) | A no-nonsense media browser | — | 4 | GPL-3.0 | `D` |
 | [**Akvo RSR Up**](https://github.com/akvo/akvo-rsr-up) | Manage and update Akvo RSR Projects | — | 3 | AGPL-3.0 | `Mob` |
 | [**Atop**](https://github.com/HassanHeydariNasab/atop-react-native) | Choose today's text | — | 3 | — | `Mob` |
 | [**IETF 121**](https://github.com/ietfsched/ietfsched) | IETF schedule application for meetings | — | 3 | Apache-2.0 | `Mob` |

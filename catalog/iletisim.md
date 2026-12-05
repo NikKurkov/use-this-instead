@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=iletisim)
 
-288 entries, sorted by GitHub stars.
+291 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -110,6 +110,7 @@
 | [**InspIRCd**](https://github.com/inspircd/inspircd) | Modular IRC server written in C++ for Linux, BSD, Windows, and macOS. | — | 1.4k | — | `CLI` `SH` |
 | [**iamb**](https://github.com/ulyssa/iamb) | Matrix client for Vim addicts | — | 1.3k | Apache-2.0 | `CLI` |
 | [**GPTMobile**](https://github.com/Taewan-P/gpt_mobile) | Your all in one chat assistant - Chat with multiple LLMs at once! | — | 1.3k | GPL-3.0 | `Mob` |
+| [**OneBox: AI Agent & Toolbox**](https://github.com/wangzhishou/OneBox) | Free AI toolbox: open 100+ file types, edit photos & PDFs, chat, notes | — | 1.2k | Apache-2.0 | `Mob` |
 | [**Hyphanet**](https://github.com/hyphanet/fred) | Anonymously share files, browse and publish freesites (web sites accessible only through Hyphanet) and chat on forums. | — | 1.2k | GPL-2.0 | `SH` |
 | [**slackcat**](https://github.com/bcicen/slackcat) | Command-line utility for posting snippets to Slack | — | 1.2k | MIT | `CLI` |
 | [**sngrep**](https://github.com/irontec/sngrep) | Command-line tool for displaying SIP calls message flows | — | 1.2k | GPL-3.0 | `CLI` |
@@ -236,12 +237,14 @@
 | [**BombusMod**](https://github.com/BombusMod/BombusMod) | Messaging client | — | 35 | GPL-2.0 | `Mob` |
 | [**NFCMessageBoard**](https://github.com/mofosyne/NFCMessageBoard) | Share messages via NFC tags | — | 35 | GPL-3.0 | `Mob` |
 | [**Whatsap Status**](https://github.com/vinithreddybanda/WhatsapStatusSaver) | View, save, and share WhatsApp statuses easily | — | 30 | Apache-2.0 | `Mob` |
+| [**Maid Native**](https://github.com/HatsyRei/maid-native) | Lightweight chat client for llama.cpp and other OpenAI-compatible servers | — | 29 | MIT | `Mob` |
 | [**SOS Flashlight: Advanced Morse Code Tool**](https://github.com/WeilJimmer/SOSFlashlightApp) | Turn your phone into a Morse code device, to transmit emergency messages. | — | 29 | GPL-3.0 | `Mob` |
 | [**Open Hitomi**](https://github.com/Decentricity/hitomi-android) | Floating hedgehog assistant with local chat and browser tools | — | 28 | AGPL-3.0 | `Mob` |
 | [**MeshSat**](https://github.com/meshsat/meshsat-android) | Mesh, satellite and SMS messaging through one phone and a MeshSat node | — | 26 | GPL-3.0 | `Mob` |
 | [**LocalMathy**](https://github.com/micr0-dev/localmathy) | Solve math problems fully offline with an on-device AI reasoning model | — | 24 | AGPL-3.0 | `Mob` |
 | [**VScan**](https://github.com/RastislavKish/VScan) | A visual perception layer for the blind | — | 22 | GPL-3.0 | `Mob` |
 | [**SocketChat**](https://github.com/NimaKhajehpour/SocketChat) | A simple app to chat with anyone you want on the same network. | — | 21 | MIT | `Mob` |
+| [**Yo - Just Yo**](https://github.com/YoAgain/yo) | The simplest app in the world. | — | 20 | MIT | `Mob` |
 | [**Anchor**](https://github.com/anchor-software-org/anchor) | Connect Android and Linux for messages, files, notifications, camera, and more. | — | 19 | GPL-3.0 | `Mob` |
 | [**PocketClaw**](https://github.com/Lord1Egypt/PocketClaw) | A private AI agent that runs on your Android phone, with real on-device tools | — | 19 | MIT | `Mob` |
 | [**Voyage**](https://github.com/VoyageClient/Voyage) | Matrix client for Android, based on Element Classic | — | 18 | AGPL-3.0 | `Mob` |

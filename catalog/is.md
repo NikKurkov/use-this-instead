@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=is)
 
-334 entries, sorted by GitHub stars.
+335 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -111,7 +111,7 @@
 | [**Blockstream App (Green)**](https://github.com/blockstream/green_android) | Bitcoin - secure and easy | — | 275 | GPL-3.0 | `Mob` |
 | [**CoinTrend: Private Crypto Tracker**](https://github.com/CoinTrend/CoinTrend) | Lightweight, fast and private cryptocurrencies monitor | — | 275 | GPL-3.0 | `Mob` |
 | [**Blockstream**](https://github.com/blockstream/green_qt) | A simple and secure Bitcoin and Liquid Network wallet | — | 267 | GPL-3.0 | `D` |
-| [**Wallet**](https://github.com/sidhant947/wallet) | Offline card vault with AES-256-GCM encryption. Zero internet, total privacy. | — | 218 | AGPL-3.0 | `Mob` |
+| [**Wallet: Offline Card Manager**](https://github.com/sidhant947/Wallet) | Offline card vault for credit, debit, passes, and identity cards | — | 218 | AGPL-3.0 | `Mob` |
 | [**grin-wallet**](https://github.com/mimblewimble/grin-wallet) | Official wallet for the cryptocurrency Grin | — | 197 | Apache-2.0 | `CLI` |
 | [**Fridgey**](https://github.com/NielsLee/FoodRecords) | A Fridgey to help recording your food! | — | 186 | Apache-2.0 | `Mob` |
 | [**mercury-cli**](https://github.com/MercuryTechnologies/mercury-cli) | CLI interface for Mercury banking | — | 184 | Apache-2.0 | `CLI` |
@@ -170,7 +170,7 @@
 | [**Leftovers**](https://github.com/saisaharsh3/Leftovers) | Private expense tracker: log in two taps and see what is safe to spend today. | — | 51 | MIT | `Mob` |
 | [**Tricky Tripper**](https://github.com/koelleChristian/trickytripper) | Manage travel expenses | — | 45 | Apache-2.0 | `Mob` |
 | [**Closet-Archive**](https://github.com/bahaaTuffaha/Project-ClosetArchive) | Organize clothes, log events, track laundry, and recall last week's outfit. | — | 44 | MIT | `Mob` |
-| [**P.CASH Crypto Wallet**](https://github.com/piratecash/pcash-wallet) | Bitcoin, Ethereum, Monero, Zcash, BEAM, Tangem & Trezor hardware wallet support | — | 43 | MIT | `Mob` |
+| [**P.CASH Crypto Wallet**](https://github.com/piratecash/pcash-wallet) | Bitcoin, Ethereum, Monero, Zcash, BEAM, Tangem, Trezor & Ledger support | — | 43 | MIT | `Mob` |
 | [**Hive-Pal**](https://github.com/martinhrvn/hive-pal) | Mobile-first beekeeping management app for tracking hives, inspections, queen records, and equipment with streamlined data entry optimized for field use. | — | 41 | — | `SH` |
 | [**PretixSCAN**](https://github.com/pretix/pretixscan-android) | Next-generation ticket scanning app for pretix | — | 41 | Apache-2.0 | `Mob` |
 | [**Rechnungs-Assistent**](https://github.com/Jean28518/invoice-creator-german) | German invoice generator | — | 41 | GPL-3.0 | `D` |
@@ -285,6 +285,7 @@
 | [**Bitcoin Ticker (+Widget)**](https://github.com/Chiptrip19845/Bitcoin-price-widget) | Ad-free Bitcoin home-screen widget: EUR/USD price, 24h change and charts | — | 1 | MIT | `Mob` |
 | [**Coffee Log**](https://github.com/adrian-2414745/coffee-log) | Log your coffee recipes so you can dial in and repeat the perfect cup | — | 1 | GPL-3.0 | `Mob` |
 | [**Conceal Mobile**](https://github.com/ConcealNetwork/conceal-wallet-cordova) | Secure mobile client for the Conceal Network web wallet. | — | 1 | BSD-3-Clause | `Mob` |
+| [**EmberSpark**](https://github.com/TrepnickKev/EmberSpark) | Bitcoin Lightning client for your own self-hosted LNbits server. Open source. | — | 1 | AGPL-3.0 | `Mob` |
 | [**Encarté**](https://github.com/vferries/encarte) | Offline loyalty card wallet made for French shops. Scan, store, show. | — | 1 | GPL-3.0 | `Mob` |
 | [**Gruzzolo**](https://github.com/cinocinorob/Gruzzolo) | Gamified savings: a regular goal, medals and spending read from statements | — | 1 | GPL-3.0 | `Mob` |
 | [**Poker Tracker**](https://github.com/saikcaskey/pokertracker) | Personal poker tracking app | — | 1 | MIT | `Mob` |

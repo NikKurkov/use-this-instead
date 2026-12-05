@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=cli)
 
-1,951 entries, sorted by GitHub stars. Page: **1** · [2](cli-2.md)
+1,958 entries, sorted by GitHub stars. Page: **1** · [2](cli-2.md)
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -208,6 +208,7 @@
 | [**asc**](https://github.com/rorkai/App-Store-Connect-CLI) | Fast, lightweight CLI for App Store Connect | — | 8.6k | MIT | `CLI` |
 | [**nexttrace**](https://github.com/nxtrace/NTrace-core) | Open source visual route tracking CLI tool | — | 8.4k | GPL-3.0 | `CLI` |
 | [**ntopng**](https://github.com/ntop/ntopng) | Next generation version of the original ntop | — | 8.4k | GPL-3.0 | `CLI` |
+| [**antigen**](https://github.com/zsh-users/antigen) | Plugin manager for zsh, inspired by oh-my-zsh and vundle | — | 8.4k | MIT | `CLI` |
 | [**sysdig**](https://github.com/draios/sysdig) | System-level exploration and troubleshooting tool | — | 8.3k | Other | `CLI` |
 | [**grex**](https://github.com/pemistahl/grex) | Command-line tool for generating regular expressions | — | 8.3k | Apache-2.0 | `CLI` |
 | [**wabt**](https://github.com/WebAssembly/wabt) | Web Assembly Binary Toolkit | — | 8.2k | Apache-2.0 | `CLI` |
@@ -284,6 +285,7 @@
 | [**baidupcs-go**](https://github.com/qjfoidnh/BaiduPCS-Go) | Terminal utility for Baidu Network Disk | — | 6.1k | Apache-2.0 | `CLI` |
 | [**maturin**](https://github.com/PyO3/maturin) | Build and publish Rust crates as Python packages | — | 6k | Apache-2.0 | `CLI` |
 | [**permify**](https://github.com/Permify/permify) | Open-source authorization service & policy engine based on Google Zanzibar | — | 6k | AGPL-3.0 | `CLI` |
+| [**clipboard**](https://github.com/Slackadays/Clipboard) | Cut, copy, and paste anything, anywhere, all from the terminal | — | 6k | GPL-3.0 | `CLI` |
 | [**grpcui**](https://github.com/fullstorydev/grpcui) | Interactive web UI for gRPC, along the lines of postman | — | 5.9k | MIT | `CLI` |
 | [**garble**](https://github.com/burrowers/garble) | Obfuscate Go builds | — | 5.9k | BSD-3-Clause | `CLI` |
 | [**adr-tools**](https://github.com/npryce/adr-tools) | CLI tool for working with Architecture Decision Records | — | 5.8k | Other | `CLI` |
@@ -356,6 +358,7 @@
 | [**zvec-grep**](https://github.com/zvec-ai/zvec-grep) | Agent-friendly hybrid workspace search across code and non-code content | — | 4.4k | Apache-2.0 | `CLI` |
 | [**step**](https://github.com/smallstep/cli) | Crypto and x509 Swiss-Army-Knife | — | 4.4k | Apache-2.0 | `CLI` |
 | [**cmu-pocketsphinx**](https://github.com/cmusphinx/pocketsphinx) | Lightweight speech recognition engine for mobile devices | — | 4.4k | Other | `CLI` |
+| [**coconut**](https://github.com/evhub/coconut) | Simple, elegant, Pythonic functional programming | — | 4.4k | Apache-2.0 | `CLI` |
 | [**gator**](https://github.com/open-policy-agent/gatekeeper) | CLI Utility for Open Policy Agent Gatekeeper | — | 4.3k | Apache-2.0 | `CLI` |
 | [**nextdns**](https://github.com/nextdns/nextdns) | CLI for NextDNS's DNS-over-HTTPS (DoH) | — | 4.3k | MIT | `CLI` |
 | [**taze**](https://github.com/made-in-common/taze) | Modern cli tool that keeps your deps fresh | — | 4.3k | MIT | `CLI` |
@@ -810,6 +813,7 @@
 | [**tracetest**](https://github.com/kubeshop/tracetest) | Build integration and end-to-end tests | — | 1.3k | Other | `CLI` |
 | [**arp-scan**](https://github.com/royhills/arp-scan) | ARP scanning and fingerprinting tool | — | 1.3k | GPL-3.0 | `CLI` |
 | [**rvvm**](https://github.com/LekKit/RVVM) | RISC-V Virtual Machine | — | 1.3k | GPL-3.0 | `CLI` |
+| [**ponysay**](https://github.com/erkin/ponysay) | Cowsay but with ponies | — | 1.3k | GPL-3.0 | `CLI` |
 | [**scnlib**](https://github.com/eliaskosunen/scnlib) | Scanf for modern C++ | — | 1.3k | Apache-2.0 | `CLI` |
 | [**re2c**](https://github.com/skvadrik/re2c) | Generate C-based recognizers from regular expressions | — | 1.3k | Other | `CLI` |
 | [**juliaup**](https://github.com/JuliaLang/juliaup) | Julia installer and version multiplexer | — | 1.3k | MIT | `CLI` |
@@ -971,6 +975,7 @@
 | [**hashlink**](https://github.com/HaxeFoundation/hashlink) | Virtual machine for Haxe | — | 912 | MIT | `CLI` |
 | [**smug**](https://github.com/ivaaaan/smug) | Automate your tmux workflow | — | 911 | MIT | `CLI` |
 | [**bench**](https://github.com/Gabriella439/bench) | Command-line benchmark tool | — | 910 | BSD-3-Clause | `CLI` |
+| [**trinity**](https://github.com/trinityrnaseq/trinityrnaseq) | RNA-Seq de novo transcriptome assembler | — | 905 | BSD-3-Clause | `CLI` |
 | [**tz**](https://github.com/oz/tz) | CLI time zone visualizer | — | 904 | GPL-3.0 | `CLI` |
 | [**snowball**](https://github.com/snowballstem/snowball) | Stemming algorithms | — | 900 | BSD-3-Clause | `CLI` |
 | [**chaos-client**](https://github.com/projectdiscovery/chaos-client) | Client to communicate with Chaos DB API | — | 898 | MIT | `CLI` |
@@ -1001,10 +1006,5 @@
 | [**kcov**](https://github.com/SimonKagstrom/kcov) | Code coverage tester for compiled programs, Python, and shell scripts | — | 842 | GPL-2.0 | `CLI` |
 | [**nats**](https://github.com/nats-io/natscli) | Utility for NATS Server and JetStream administration | — | 838 | Apache-2.0 | `CLI` |
 | [**dumbpipe**](https://github.com/n0-computer/dumbpipe) | Unix pipes between devices | — | 837 | Other | `CLI` |
-| [**mist-cli**](https://github.com/ninxsoft/mist-cli) | Mac command-line tool that automatically downloads macOS Firmwares / Installers | — | 831 | MIT | `CLI` |
-| [**has**](https://github.com/kdabir/has) | Checks presence of various command-line tools and their versions on the path | — | 828 | MIT | `CLI` |
-| [**cargo-instruments**](https://github.com/cmyr/cargo-instruments) | Easily generate Instruments traces for your rust crate | — | 826 | MIT | `CLI` |
-| [**tuc**](https://github.com/riquito/tuc) | Text manipulation and cutting tool | — | 823 | GPL-3.0 | `CLI` |
-| [**rustcat**](https://github.com/robiot/rustcat) | Modern Port listener and Reverse shell | — | 822 | GPL-3.0 | `CLI` |
 
 ★ hand-picked entry. Sources: curated list, awesome-selfhosted, Flathub, F-Droid, Homebrew ([NOTICE](../NOTICE.md)).

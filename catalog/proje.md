@@ -142,7 +142,7 @@
 | [**SmokingYou**](https://github.com/bodyaant/SmokingYou) | Minimalist, data-oriented smoking tracker with analytics, widgets, and themes. | — | 40 | GPL-3.0 | `Mob` |
 | [**Chobble Tickets**](https://github.com/chobbledotcom/tickets) | Event ticketing with QR check-in and encrypted attendee records. The complete product is AGPL-3.0 with no open core and no branding requirement, and it runs as an edge script without an always-on server. | Eventbrite | 38 | AGPL-3.0 | `SH` |
 | [**Pioneer**](https://github.com/ki-bun/Pioneer) | Open source universal progress tracker | — | 37 | GPL-3.0 | `Mob` |
-| [**Frequent Habits**](https://github.com/FrequeNCy144/Frequent-Habits) | A modern, privacy-focused & feature-packed open-source habit tracker for Android | — | 36 | — | `Mob` |
+| [**Frequent Habits**](https://github.com/FrequeNCy144/Frequent-Habits) | A beautiful, private & feature-packed open-source habit tracker for Android. | — | 36 | — | `Mob` |
 | [**Backlog Tracker**](https://github.com/deb0x7/BacklogTracker) | Track study, work, games, habits, and anything that piles up. | — | 30 | Apache-2.0 | `Mob` |
 | [**SkillApp**](https://github.com/Jaimies/SkillApp) | Simple, fully offline time-tracking app | — | 30 | GPL-3.0 | `Mob` |
 | [**Self Attendance Tracker**](https://github.com/rahul-gill/Self-Attendance-Tracker) | Attendance Tracker for students with focus on UI and usability | — | 27 | GPL-3.0 | `Mob` |
