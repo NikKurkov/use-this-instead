@@ -6964,7 +6964,7 @@
 },
 {
 "use": "kubectl-ai",
-"repo": "GoogleCloudPlatform/kubectl-ai",
+"repo": "gke-labs/kubectl-ai",
 "desc": "AI powered Kubernetes Assistant",
 "tags": [
 "cli"
@@ -88437,7 +88437,7 @@
 },
 {
 "use": "Denaro",
-"repo": "Biri0/denaro",
+"repo": "rfmariano/denaro",
 "desc": "Private, offline personal finance with accounts, categories and insights.",
 "tags": [
 "mobile"
@@ -103196,7 +103196,7 @@
 },
 {
 "use": "LightCraft",
-"repo": "artcraft-android/lightcraft-android",
+"repo": "bearcraft-studios/lightcraft-android",
 "desc": "Edit photos and develop raw files on your phone: light, colour, masks, presets",
 "tags": [
 "mobile"
@@ -127560,7 +127560,7 @@
 },
 {
 "use": "PdfCraft",
-"repo": "artcraft-android/pdfcraft-android",
+"repo": "bearcraft-studios/pdfcraft-android",
 "desc": "Read, comment, fill, sign and edit PDFs on your phone, all on the device",
 "tags": [
 "mobile"
@@ -127707,7 +127707,7 @@
 },
 {
 "use": "Quire",
-"repo": "vitofico/quire",
+"repo": "vitofico/quinio",
 "desc": "Self-hosted EPUB reader for calibre-web. No telemetry, no cloud, your data.",
 "tags": [
 "mobile"

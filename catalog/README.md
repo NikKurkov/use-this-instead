@@ -10,24 +10,24 @@
 | [Video editing & effects](video.md) | 192 |
 | [Audio & music](ses.md) | 437 |
 | [Screen capture & streaming](kayit.md) | 30 |
-| [Office suites & PDF](ofis.md) | 333 |
-| [Notes & knowledge management](notlar.md) | 337 |
+| [Office suites & PDF](ofis.md) | 332 |
+| [Notes & knowledge management](notlar.md) | 338 |
 | [Project management & tasks](proje.md) | 229 |
-| [Team chat & messaging](iletisim.md) | 289 |
+| [Team chat & messaging](iletisim.md) | 288 |
 | [Video conferencing & webinars](konferans.md) | 35 |
 | [Email, calendar & newsletters](eposta.md) | 228 |
 | [Cloud storage & file sharing](bulut.md) | 244 |
 | [Media servers, players & photos](medya.md) | 229 |
-| [Books, comics & reading](reading.md) | 241 |
-| [Passwords & identity](parola.md) | 133 |
-| [VPN, networking & remote access](ag.md) | 504 |
+| [Books, comics & reading](reading.md) | 240 |
+| [Passwords & identity](parola.md) | 131 |
+| [VPN, networking & remote access](ag.md) | 503 |
 | [Security & privacy](guvenlik.md) | 338 |
 | [Backup & recovery](yedek.md) | 54 |
 | [System tools & virtualization](sistem.md) | 557 |
 | [Code editors & developer tools](editor.md) | 480 |
 | [Programming languages & build tools](lang.md) | 381 |
 | [Git hosting & CI/CD](git-ci.md) | 227 |
-| [Backend, databases & search](backend.md) | 235 |
+| [Backend, databases & search](backend.md) | 234 |
 | [Cloud, containers & DevOps](devops.md) | 317 |
 | [Monitoring, logging & analytics](izleme.md) | 183 |
 | [No-code, forms & automation](nocode.md) | 77 |
@@ -46,5 +46,5 @@
 | [Maps, travel & weather](maps.md) | 288 |
 | [Health & fitness](health.md) | 263 |
 | [Mobile system & customization](phone.md) | 505 |
-| [Utilities](utility.md) | 308 |
-| [Terminal & shell utilities](cli.md) | 1,955 |
+| [Utilities](utility.md) | 307 |
+| [Terminal & shell utilities](cli.md) | 1,951 |

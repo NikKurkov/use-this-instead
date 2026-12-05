@@ -7,24 +7,24 @@
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
 | [**deno**](https://github.com/denoland/deno) | Secure runtime for JavaScript and TypeScript | — | 109.1k | MIT | `CLI` |
-| [**bun**](https://github.com/oven-sh/bun) | Incredibly fast JavaScript runtime, bundler, test runner, and package manager | — | 97.1k | Other | `CLI` |
-| [**swift**](https://github.com/swiftlang/swift) | High-performance system programming language | — | 70.6k | Apache-2.0 | `CLI` |
-| [**kotlin**](https://github.com/JetBrains/kotlin) | Statically typed programming language for the JVM | — | 53.7k | — | `CLI` |
-| [**ruff**](https://github.com/astral-sh/ruff) | Extremely fast Python linter, written in Rust | — | 51.6k | MIT | `CLI` |
+| [**bun**](https://github.com/oven-sh/bun) | Incredibly fast JavaScript runtime, bundler, test runner, and package manager | — | 97.2k | Other | `CLI` |
+| [**swift**](https://github.com/swiftlang/swift) | High-performance system programming language | — | 70.7k | Apache-2.0 | `CLI` |
+| [**kotlin**](https://github.com/JetBrains/kotlin) | Statically typed programming language for the JVM | — | 53.8k | — | `CLI` |
+| [**ruff**](https://github.com/astral-sh/ruff) | Extremely fast Python linter, written in Rust | — | 51.8k | MIT | `CLI` |
 | [**yarn**](https://github.com/yarnpkg/yarn) | JavaScript package manager | — | 41.5k | Other | `CLI` |
 | [**shellcheck**](https://github.com/koalaman/shellcheck) | Static analysis and lint tool, for (ba)sh scripts | — | 40.4k | GPL-3.0 | `CLI` |
 | [**vlang**](https://github.com/vlang/v) | V programming language | — | 38.2k | MIT | `CLI` |
 | [**pnpm**](https://github.com/pnpm/pnpm) | Fast, disk space efficient package manager | — | 37.2k | MIT | `CLI` |
-| [**mise**](https://github.com/jdx/mise) | Polyglot runtime manager (asdf rust clone) | — | 36.7k | MIT | `CLI` |
+| [**mise**](https://github.com/jdx/mise) | Polyglot runtime manager (asdf rust clone) | — | 36.8k | MIT | `CLI` |
 | [**swc**](https://github.com/swc-project/swc) | Super-fast Rust-based JavaScript/TypeScript compiler | — | 34.2k | Apache-2.0 | `CLI` |
 | [**zeroclaw**](https://github.com/zeroclaw-labs/zeroclaw) | Rust-first autonomous agent runtime | — | 33.7k | Apache-2.0 | `CLI` |
 | [**emscripten**](https://github.com/emscripten-core/emscripten) | LLVM bytecode to JavaScript compiler | — | 27.8k | Other | `CLI` |
-| [**fnm**](https://github.com/Schniz/fnm) | Fast and simple Node.js version manager | — | 27.5k | GPL-3.0 | `CLI` |
+| [**fnm**](https://github.com/Schniz/fnm) | Fast and simple Node.js version manager | — | 27.6k | GPL-3.0 | `CLI` |
 | [**bazel**](https://github.com/bazelbuild/bazel) | Google's own build tool | — | 26.2k | Apache-2.0 | `CLI` |
 | [**solidity**](https://github.com/argotorg/solidity) | Contract-oriented programming language | — | 25.8k | GPL-3.0 | `CLI` |
 | [**asdf**](https://github.com/asdf-vm/asdf) | Extendable version manager with support for Ruby, Node.js, Erlang & more | — | 25.6k | MIT | `CLI` |
 | [**delve**](https://github.com/go-delve/delve) | Debugger for the Go programming language | — | 25k | MIT | `CLI` |
-| [**oxlint**](https://github.com/oxc-project/oxc) | High-performance linter for JavaScript and TypeScript written in Rust | — | 23.7k | MIT | `CLI` |
+| [**oxlint**](https://github.com/oxc-project/oxc) | High-performance linter for JavaScript and TypeScript written in Rust | — | 23.8k | MIT | `CLI` |
 | [**rustpython**](https://github.com/RustPython/RustPython) | Python Interpreter written in Rust | — | 22.5k | MIT | `CLI` |
 | [**flow**](https://github.com/meta/flow) | Static type checker for JavaScript | — | 22.3k | MIT | `CLI` |
 | [**graalvm**](https://github.com/oracle/graal) | JDK distribution with Graal compiler and Native Image | — | 21.8k | Other | `CLI` |
@@ -42,7 +42,7 @@
 | [**ninja**](https://github.com/ninja-build/ninja) | Small build system for use with gyp or CMake | — | 13.4k | Apache-2.0 | `CLI` |
 | [**rubocop**](https://github.com/rubocop/rubocop) | Ruby static code analyzer and formatter, based on the community Ruby style guide | — | 12.9k | MIT | `CLI` |
 | [**hadolint**](https://github.com/hadolint/hadolint) | Smarter Dockerfile linter to validate best practices | — | 12.6k | GPL-3.0 | `CLI` |
-| [**odin**](https://github.com/odin-lang/Odin) | Programming language with focus on simplicity, performance and modern systems | — | 12.4k | Zlib | `CLI` |
+| [**odin**](https://github.com/odin-lang/Odin) | Programming language with focus on simplicity, performance and modern systems | — | 12.5k | Zlib | `CLI` |
 | [**erlang**](https://github.com/erlang/otp) | Programming language for highly scalable real-time systems | — | 12.4k | Apache-2.0 | `CLI` |
 | [**pkl**](https://github.com/apple/pkl) | CLI for the Pkl programming language | — | 11.6k | Apache-2.0 | `CLI` |
 | [**wasmedge**](https://github.com/WasmEdge/WasmEdge) | Lightweight, high-performance, and extensible WebAssembly runtime | — | 10.9k | Apache-2.0 | `CLI` |
@@ -57,7 +57,7 @@
 | [**wasm3**](https://github.com/wasm3/wasm3) | High performance WebAssembly interpreter | — | 8.1k | MIT | `CLI` |
 | [**sccache**](https://github.com/mozilla/sccache) | Used as a compiler wrapper and avoids compilation when possible | — | 8k | Apache-2.0 | `CLI` |
 | [**goimports**](https://github.com/golang/tools) | Go formatter that additionally inserts import statements | — | 8k | BSD-3-Clause | `CLI` |
-| [**elm**](https://github.com/elm/compiler) | Functional programming language for building browser-based GUIs | — | 7.9k | BSD-3-Clause | `CLI` |
+| [**elm**](https://github.com/elm/compiler) | Functional programming language for building browser-based GUIs | — | 8k | BSD-3-Clause | `CLI` |
 | [**sui**](https://github.com/MystenLabs/sui) | Next-generation smart contract platform powered by the Move programming language | — | 7.8k | Apache-2.0 | `CLI` |
 | [**wasm-pack**](https://github.com/wasm-bindgen/wasm-pack) | Your favorite rust - wasm workflow tool! | — | 7.3k | Apache-2.0 | `CLI` |
 | [**pyrefly**](https://github.com/pyrefly-org/pyrefly) | Fast type checker and IDE for Python | — | 7.3k | MIT | `CLI` |
@@ -67,7 +67,7 @@
 | [**ktlint**](https://github.com/ktlint/ktlint) | Anti-bikeshedding Kotlin linter with built-in formatter | — | 6.8k | MIT | `CLI` |
 | [**meson**](https://github.com/mesonbuild/meson) | Fast and user friendly build system | — | 6.7k | Apache-2.0 | `CLI` |
 | [**wazero**](https://github.com/wazero/wazero) | Zero dependency WebAssembly runtime | — | 6.5k | Apache-2.0 | `CLI` |
-| [**vale**](https://github.com/vale-cli/vale) | Syntax-aware linter for prose | — | 6.4k | MIT | `CLI` |
+| [**vale**](https://github.com/vale-cli/vale) | Syntax-aware linter for prose | — | 6.5k | MIT | `CLI` |
 | [**scala**](https://github.com/scala/scala3) | JVM-based programming language | — | 6.3k | Apache-2.0 | `CLI` |
 | [**redex**](https://github.com/meta/redex) | Bytecode optimizer for Android apps | — | 6.3k | MIT | `CLI` |
 | [**wasm-micro-runtime**](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | WebAssembly Micro Runtime (WAMR) | — | 6.2k | Apache-2.0 | `CLI` |
@@ -93,17 +93,17 @@
 | [**proselint**](https://github.com/amperser/proselint) | Linter for prose | — | 4.6k | BSD-3-Clause | `CLI` |
 | [**gravity**](https://github.com/marcobambini/gravity) | Embeddable programming language | — | 4.6k | MIT | `CLI` |
 | [**janet**](https://github.com/janet-lang/janet) | Dynamic language and bytecode vm | — | 4.5k | MIT | `CLI` |
-| [**fernflower**](https://github.com/JetBrains/fernflower) | Advanced decompiler for Java bytecode | — | 4.5k | Apache-2.0 | `CLI` |
 | [**nub**](https://github.com/nubjs/nub) | Fast TypeScript runtime and package manager that augments Node | — | 4.5k | MIT | `CLI` |
+| [**fernflower**](https://github.com/JetBrains/fernflower) | Advanced decompiler for Java bytecode | — | 4.5k | Apache-2.0 | `CLI` |
 | [**trunk**](https://github.com/trunk-rs/trunk) | Build, bundle & ship your Rust WASM application to the web | — | 4.4k | Apache-2.0 | `CLI` |
 | [**lua-language-server**](https://github.com/LuaLS/lua-language-server) | Language Server for the Lua language | — | 4.4k | MIT | `CLI` |
 | [**cling**](https://github.com/root-project/cling) | C++ interpreter | — | 4.2k | Other | `CLI` |
 | [**cake**](https://github.com/cake-build/cake) | Cross platform build automation system with a C# DSL | — | 4.2k | MIT | `CLI` |
 | [**koka**](https://github.com/koka-lang/koka) | Compiler for the Koka language | — | 4.1k | Other | `CLI` |
 | [**ccls**](https://github.com/MaskRay/ccls) | C/C++/ObjC language server | — | 4.1k | Apache-2.0 | `CLI` |
+| [**goose-lang**](https://github.com/aardappel/goose) | Systems programming language with flat, pointer-free data structures | — | 4k | Apache-2.0 | `CLI` |
 | [**vfox**](https://github.com/version-fox/vfox) | Version manager with support for Java, Node.js, Flutter, .NET & more | — | 4k | Apache-2.0 | `CLI` |
 | [**spotbugs**](https://github.com/spotbugs/spotbugs) | Tool for Java static analysis (FindBugs's successor) | — | 4k | LGPL-2.1 | `CLI` |
-| [**goose-lang**](https://github.com/aardappel/goose) | Systems programming language with flat, pointer-free data structures | — | 4k | Apache-2.0 | `CLI` |
 | [**corepack**](https://github.com/nodejs/corepack) | Package acting as bridge between Node projects and their package managers | — | 3.9k | MIT | `CLI` |
 | [**frege**](https://github.com/Frege/frege) | Non-strict, functional programming language in the spirit of Haskell | — | 3.7k | Other | `CLI` |
 | [**premake**](https://github.com/premake/premake-core) | Write once, build anywhere Lua-based build system | — | 3.7k | BSD-3-Clause | `CLI` |
@@ -131,8 +131,8 @@
 | [**rslint**](https://github.com/rslint/rslint) | Extremely fast JavaScript and TypeScript linter | — | 2.7k | MIT | `CLI` |
 | [**cc65**](https://github.com/cc65/cc65) | 6502 C compiler | — | 2.7k | Zlib | `CLI` |
 | [**apkid**](https://github.com/rednaga/APKiD) | Android application identifier for compilers, packers, and obfuscators | — | 2.6k | Other | `CLI` |
-| [**python-lsp-server**](https://github.com/python-lsp/python-lsp-server) | Python Language Server for the Language Server Protocol | — | 2.6k | MIT | `CLI` |
 | [**typescript-language-server**](https://github.com/typescript-language-server/typescript-language-server) | Language Server Protocol implementation for TypeScript wrapping tsserver | — | 2.6k | Other | `CLI` |
+| [**python-lsp-server**](https://github.com/python-lsp/python-lsp-server) | Python Language Server for the Language Server Protocol | — | 2.6k | MIT | `CLI` |
 | [**sn0int**](https://github.com/kpcyrd/sn0int) | Semi-automatic OSINT framework and package manager | — | 2.6k | GPL-3.0 | `CLI` |
 | [**mint**](https://github.com/yonaskolb/Mint) | Dependency manager that installs and runs Swift command-line tool packages | — | 2.5k | MIT | `CLI` |
 | [**brush**](https://github.com/reubeno/brush) | Bourne RUsty SHell (command interpreter) | — | 2.5k | MIT | `CLI` |
@@ -147,21 +147,21 @@
 | [**Nix-on-Droid**](https://github.com/nix-community/nix-on-droid) | Nix package manager for Android | — | 2.2k | MIT | `Mob` |
 | [**bob**](https://github.com/MordechaiHadad/bob) | Version manager for neovim | — | 2.2k | MIT | `CLI` |
 | [**dotenv-linter**](https://github.com/dotenv-linter/dotenv-linter) | Lightning-fast linter for .env files written in Rust | — | 2.1k | MIT | `CLI` |
-| [**go-critic**](https://github.com/go-critic/go-critic) | Opinionated Go source code linter | — | 2.1k | MIT | `CLI` |
 | [**aube**](https://github.com/aubepkg/aube) | Fast Node.js package manager | — | 2.1k | MIT | `CLI` |
+| [**go-critic**](https://github.com/go-critic/go-critic) | Opinionated Go source code linter | — | 2.1k | MIT | `CLI` |
 | [**goawk**](https://github.com/benhoyt/goawk) | POSIX-compliant AWK interpreter written in Go | — | 2.1k | MIT | `CLI` |
 | [**expert**](https://github.com/expert-lsp/expert) | Official Elixir Language Server Protocol implementation | — | 2.1k | Apache-2.0 | `CLI` |
 | [**chapel**](https://github.com/chapel-lang/chapel) | Programming language for productive parallel computing at scale | — | 2.1k | Other | `CLI` |
 | [**kotlin-language-server**](https://github.com/fwcd/kotlin-language-server) | Intelligent Kotlin support for any editor/IDE using the Language Server Protocol | — | 2k | MIT | `CLI` |
 | [**ruby-lsp**](https://github.com/Shopify/ruby-lsp) | Opinionated language server for Ruby | — | 2k | MIT | `CLI` |
 | [**solargraph**](https://github.com/castwide/solargraph) | Ruby language server | — | 2k | MIT | `CLI` |
-| [**dune**](https://github.com/ocaml/dune) | Composable build system for OCaml | — | 1.9k | MIT | `CLI` |
 | [**safe-chain**](https://github.com/AikidoSec/safe-chain) | Malware protection for npm, yarn, pnpm, pip, uv and other package managers | — | 1.9k | Other | `CLI` |
+| [**dune**](https://github.com/ocaml/dune) | Composable build system for OCaml | — | 1.9k | MIT | `CLI` |
 | [**gammaray**](https://github.com/KDAB/GammaRay) | Examine and manipulate Qt application internals at runtime | — | 1.9k | Other | `CLI` |
 | [**aqua**](https://github.com/aquaproj/aqua) | Declarative CLI Version manager | — | 1.9k | — | `CLI` |
 | [**icecream**](https://github.com/icecc/icecream) | Distributed compiler with a central scheduler to share build load | — | 1.8k | GPL-2.0 | `CLI` |
-| [**rebar3**](https://github.com/erlang/rebar3) | Erlang build tool | — | 1.8k | Apache-2.0 | `CLI` |
 | [**rv**](https://github.com/spinel-coop/rv) | Ruby version manager | — | 1.8k | Apache-2.0 | `CLI` |
+| [**rebar3**](https://github.com/erlang/rebar3) | Erlang build tool | — | 1.8k | Apache-2.0 | `CLI` |
 | [**wasm-tools**](https://github.com/bytecodealliance/wasm-tools) | Low level tooling for WebAssembly in Rust | — | 1.8k | Apache-2.0 | `CLI` |
 | [**elixir-ls**](https://github.com/elixir-lsp/elixir-ls) | Language Server and Debugger for Elixir | — | 1.8k | Apache-2.0 | `CLI` |
 | [**joker**](https://github.com/candid82/joker) | Small Clojure interpreter, linter and formatter | — | 1.8k | EPL-1.0 | `CLI` |
@@ -170,142 +170,142 @@
 | [**gdtoolkit**](https://github.com/Scony/godot-gdscript-toolkit) | Independent set of GDScript tools - parser, linter, formatter, and more | — | 1.6k | MIT | `CLI` |
 | [**efm-langserver**](https://github.com/mattn/efm-langserver) | General purpose Language Server | — | 1.6k | MIT | `CLI` |
 | [**yaml-language-server**](https://github.com/redhat-developer/yaml-language-server) | Language Server for Yaml Files | — | 1.5k | MIT | `CLI` |
-| [**cabin**](https://github.com/cabinpkg/cabin) | Package manager and build system for C/C++ | — | 1.5k | Apache-2.0 | `CLI` |
 | [**noir**](https://github.com/owasp-noir/noir) | Attack surface detector that identifies endpoints by static analysis | — | 1.5k | MIT | `CLI` |
+| [**cabin**](https://github.com/cabinpkg/cabin) | Package manager and build system for C/C++ | — | 1.5k | Apache-2.0 | `CLI` |
 | [**proto**](https://github.com/moonrepo/proto) | Pluggable multi-language version manager | — | 1.5k | MIT | `CLI` |
 | [**fastbuild**](https://github.com/fastbuild/fastbuild) | High performance build system for Windows, OSX and Linux | — | 1.4k | — | `CLI` |
 | [**tailor**](https://github.com/sleekbyte/tailor) | Cross-platform static analyzer and linter for Swift | — | 1.4k | MIT | `CLI` |
 | [**opam**](https://github.com/ocaml/opam) | OCaml package manager | — | 1.4k | Other | `CLI` |
 | [**ldc**](https://github.com/ldc-developers/ldc) | Portable D programming language compiler | — | 1.4k | Other | `CLI` |
+| [**phpantom-lsp**](https://github.com/PHPantom-dev/phpantom_lsp) | Fast PHP language server written in Rust | — | 1.4k | MIT | `CLI` |
 | [**ktfmt**](https://github.com/Kotlin/ktfmt) | Kotlin code formatter | — | 1.4k | Apache-2.0 | `CLI` |
-| [**phpantom-lsp**](https://github.com/PHPantom-dev/phpantom_lsp) | Fast PHP language server written in Rust | — | 1.3k | MIT | `CLI` |
 | [**elm-format**](https://github.com/avh4/elm-format) | Elm source code formatter, inspired by gofmt | — | 1.3k | BSD-3-Clause | `CLI` |
 | [**clojure-lsp**](https://github.com/clojure-lsp/clojure-lsp) | Language Server (LSP) for Clojure | — | 1.3k | MIT | `CLI` |
-| [**tup**](https://github.com/gittup/tup) | File-based build system | — | 1.3k | GPL-2.0 | `CLI` |
 | [**zuban**](https://github.com/zubanls/zuban) | Python language server and type checker, written in Rust | — | 1.3k | Other | `CLI` |
+| [**tup**](https://github.com/gittup/tup) | File-based build system | — | 1.3k | GPL-2.0 | `CLI` |
 | [**odinfmt**](https://github.com/DanielGavin/ols) | Formatter for The Odin Programming Language | — | 1.2k | MIT | `CLI` |
 | [**tombi**](https://github.com/tombi-toml/tombi) | TOML formatter, linter and language server | — | 1.2k | MIT | `CLI` |
-| [**desed**](https://github.com/SoptikHa2/desed) | Debugger for Sed | — | 1.2k | GPL-3.0 | `CLI` |
 | [**checkmake**](https://github.com/checkmake/checkmake) | Linter/analyzer for Makefiles | — | 1.2k | MIT | `CLI` |
+| [**desed**](https://github.com/SoptikHa2/desed) | Debugger for Sed | — | 1.2k | GPL-3.0 | `CLI` |
 | [**sherif**](https://github.com/QuiiBz/sherif) | Opinionated, zero-config linter for JavaScript monorepos | — | 1.2k | MIT | `CLI` |
 | [**souffle**](https://github.com/souffle-lang/souffle) | Logic Defined Static Analysis | — | 1.2k | UPL-1.0 | `CLI` |
 | [**redress**](https://github.com/goretk/redress) | Tool for analyzing stripped Go binaries compiled with the Go compiler | — | 1.2k | AGPL-3.0 | `CLI` |
 | [**svlang**](https://github.com/MikePopoloski/slang) | SystemVerilog compiler and language services | — | 1.2k | MIT | `CLI` |
 | [**check**](https://github.com/libcheck/check) | C unit testing framework | — | 1.2k | LGPL-2.1 | `CLI` |
 | [**vacuum**](https://github.com/daveshanley/vacuum) | World's fastest OpenAPI & Swagger linter | — | 1.2k | MIT | `CLI` |
-| [**bsc**](https://github.com/B-Lang-org/bsc) | Bluespec Compiler (BSC) | — | 1.2k | Other | `CLI` |
 | [**droast**](https://github.com/immanuwell/dockerfile-roast) | Opinionated Dockerfile linter | — | 1.2k | MIT | `CLI` |
+| [**bsc**](https://github.com/B-Lang-org/bsc) | Bluespec Compiler (BSC) | — | 1.2k | Other | `CLI` |
 | [**scriptisto**](https://github.com/igor-petruk/scriptisto) | Language-agnostic "shebang interpreter" to write scripts in compiled languages | — | 1.1k | Apache-2.0 | `CLI` |
 | [**fpm**](https://github.com/fortran-lang/fpm) | Package manager and build system for Fortran | — | 1.1k | MIT | `CLI` |
 | [**samurai**](https://github.com/michaelforney/samurai) | Ninja-compatible build tool written in C | — | 1.1k | Other | `CLI` |
 | [**nodebrew**](https://github.com/hokaccha/nodebrew) | Node.js version manager | — | 1.1k | MIT | `CLI` |
 | [**wasi-libc**](https://github.com/WebAssembly/wasi-libc) | Libc implementation for WebAssembly | — | 1k | Other | `CLI` |
 | [**xcode-build-server**](https://github.com/SolaWing/xcode-build-server) | Build server protocol implementation for integrating Xcode with sourcekit-lsp | — | 1k | MIT | `CLI` |
-| [**pacapt**](https://github.com/icy/pacapt) | Package manager in the style of Arch's pacman | — | 1k | Other | `CLI` |
 | [**lune**](https://github.com/lune-org/lune) | Standalone Luau script runtime | — | 1k | MPL-2.0 | `CLI` |
+| [**pacapt**](https://github.com/icy/pacapt) | Package manager in the style of Arch's pacman | — | 1k | Other | `CLI` |
 | [**cargo-show-asm**](https://github.com/pacak/cargo-show-asm) | Show assembly, LLVM-IR, MIR, and WASM generated for Rust code | — | 1k | Apache-2.0 | `CLI` |
-| [**woxi**](https://github.com/ad-si/Woxi) | Interpreter for a subset of the Wolfram Language | — | 997 | AGPL-3.0 | `CLI` |
-| [**statix**](https://github.com/oppiliappan/statix) | Lints and suggestions for the nix programming language | — | 971 | MIT | `CLI` |
-| [**zigmod**](https://github.com/nektro/zigmod) | Package manager for the Zig programming language | — | 953 | MIT | `CLI` |
-| [**codebook-lsp**](https://github.com/blopker/codebook) | Code-aware spell checker language server | — | 942 | MIT | `CLI` |
+| [**woxi**](https://github.com/ad-si/Woxi) | Interpreter for a subset of the Wolfram Language | — | 1k | AGPL-3.0 | `CLI` |
+| [**statix**](https://github.com/oppiliappan/statix) | Lints and suggestions for the nix programming language | — | 972 | MIT | `CLI` |
+| [**zigmod**](https://github.com/nektro/zigmod) | Package manager for the Zig programming language | — | 954 | MIT | `CLI` |
+| [**codebook-lsp**](https://github.com/blopker/codebook) | Code-aware spell checker language server | — | 944 | MIT | `CLI` |
 | [**iblinter**](https://github.com/IBDecodable/IBLinter) | Linter tool for Interface Builder | — | 938 | MIT | `CLI` |
-| [**run-kit**](https://github.com/Esubaalew/run) | Universal multi-language runner and smart REPL | — | 938 | Apache-2.0 | `CLI` |
+| [**run-kit**](https://github.com/Esubaalew/run) | Universal multi-language runner and smart REPL | — | 936 | Apache-2.0 | `CLI` |
+| [**typstyle**](https://github.com/typstyle-rs/typstyle) | Beautiful and reliable typst code formatter | — | 919 | Apache-2.0 | `CLI` |
 | [**eva**](https://github.com/oppiliappan/eva) | Calculator REPL, similar to bc(1) | — | 918 | MIT | `CLI` |
-| [**typstyle**](https://github.com/typstyle-rs/typstyle) | Beautiful and reliable typst code formatter | — | 917 | Apache-2.0 | `CLI` |
 | [**gauche**](https://github.com/shirok/Gauche) | R7RS Scheme implementation, developed to be a handy script interpreter | — | 912 | Other | `CLI` |
-| [**nvc**](https://github.com/nickg/nvc) | VHDL compiler and simulator | — | 909 | GPL-3.0 | `CLI` |
+| [**nvc**](https://github.com/nickg/nvc) | VHDL compiler and simulator | — | 912 | GPL-3.0 | `CLI` |
+| [**soar**](https://github.com/pkgforge/soar) | Fast, modern package manager for Static Binaries, Portable Formats and more | — | 904 | MIT | `CLI` |
 | [**tex-fmt**](https://github.com/WGUNDERWOOD/tex-fmt) | Extremely fast LaTeX formatter written in Rust | — | 903 | MIT | `CLI` |
-| [**soar**](https://github.com/pkgforge/soar) | Fast, modern package manager for Static Binaries, Portable Formats and more | — | 899 | MIT | `CLI` |
-| [**arturo**](https://github.com/arturo-lang/arturo) | Simple, modern and portable programming language for efficient scripting | — | 894 | MIT | `CLI` |
+| [**arturo**](https://github.com/arturo-lang/arturo) | Simple, modern and portable programming language for efficient scripting | — | 895 | MIT | `CLI` |
 | [**topiary**](https://github.com/topiary/topiary) | Uniform formatter for simple languages, as part of the Tree-sitter ecosystem | — | 882 | MIT | `CLI` |
-| [**llgo**](https://github.com/xgo-dev/llgo) | Go compiler based on LLVM integrate with the C ecosystem and Python | — | 866 | Apache-2.0 | `CLI` |
-| [**xidel**](https://github.com/benibela/xidel) | XPath/XQuery 3.0, JSONiq interpreter to extract data from HTML/XML/JSON | — | 853 | GPL-3.0 | `CLI` |
+| [**llgo**](https://github.com/xgo-dev/llgo) | Go compiler based on LLVM integrate with the C ecosystem and Python | — | 867 | Apache-2.0 | `CLI` |
+| [**selene**](https://github.com/Kampfkarren/selene) | Blazing-fast modern Lua linter | — | 856 | MPL-2.0 | `CLI` |
+| [**xidel**](https://github.com/benibela/xidel) | XPath/XQuery 3.0, JSONiq interpreter to extract data from HTML/XML/JSON | — | 854 | GPL-3.0 | `CLI` |
+| [**urweb**](https://github.com/urweb/urweb) | Ur/Web programming language | — | 853 | Other | `CLI` |
 | [**ringojs**](https://github.com/ringo/ringojs) | CommonJS-based JavaScript runtime | — | 852 | Apache-2.0 | `CLI` |
-| [**urweb**](https://github.com/urweb/urweb) | Ur/Web programming language | — | 852 | Other | `CLI` |
-| [**selene**](https://github.com/Kampfkarren/selene) | Blazing-fast modern Lua linter | — | 851 | MPL-2.0 | `CLI` |
 | [**bic**](https://github.com/hexagonal-sun/bic) | C interpreter and API explorer | — | 849 | GPL-2.0 | `CLI` |
 | [**spago**](https://github.com/purescript/spago) | PureScript package manager and build tool | — | 830 | BSD-3-Clause | `CLI` |
-| [**lolcode**](https://github.com/justinmeza/lci) | Esoteric programming language | — | 821 | GPL-3.0 | `CLI` |
+| [**lolcode**](https://github.com/justinmeza/lci) | Esoteric programming language | — | 823 | GPL-3.0 | `CLI` |
 | [**solc-select**](https://github.com/crytic/solc-select) | Manage multiple Solidity compiler versions | — | 816 | AGPL-3.0 | `CLI` |
+| [**api-linter**](https://github.com/googleapis/api-linter) | Linter for APIs defined in protocol buffers | — | 778 | Apache-2.0 | `CLI` |
 | [**cmrc**](https://github.com/vector-of-bool/cmrc) | CMake Resource Compiler | — | 778 | MIT | `CLI` |
-| [**api-linter**](https://github.com/googleapis/api-linter) | Linter for APIs defined in protocol buffers | — | 777 | Apache-2.0 | `CLI` |
 | [**colfer**](https://github.com/pascaldekloe/colfer) | Schema compiler for binary data exchange | — | 759 | CC0-1.0 | `CLI` |
 | [**oakc**](https://github.com/adam-mcdaniel/oakc) | Portable programming language with a compact intermediate representation | — | 752 | Apache-2.0 | `CLI` |
-| [**dub**](https://github.com/dlang/dub) | Build tool for D projects | — | 744 | MIT | `CLI` |
-| [**wgsl-analyzer**](https://github.com/wgsl-analyzer/wgsl-analyzer) | Language server implementation for WGSL and WESL | — | 733 | Other | `CLI` |
-| [**elan-init**](https://github.com/leanprover/elan) | Lean Theorem Prover installer and version manager | — | 720 | Apache-2.0 | `CLI` |
+| [**dub**](https://github.com/dlang/dub) | Build tool for D projects | — | 745 | MIT | `CLI` |
+| [**wgsl-analyzer**](https://github.com/wgsl-analyzer/wgsl-analyzer) | Language server implementation for WGSL and WESL | — | 736 | Other | `CLI` |
+| [**elan-init**](https://github.com/leanprover/elan) | Lean Theorem Prover installer and version manager | — | 734 | Apache-2.0 | `CLI` |
 | [**ryelang**](https://github.com/refaktor/rye) | Rye is a homoiconic programming language focused on fluid expressions | — | 712 | BSD-3-Clause | `CLI` |
 | [**flank**](https://github.com/Flank/flank) | Massively parallel Android and iOS test runner for Firebase Test Lab | — | 701 | Apache-2.0 | `CLI` |
-| [**protolint**](https://github.com/yoheimuta/protolint) | Pluggable linter and fixer to enforce Protocol Buffer style and conventions | — | 697 | MIT | `CLI` |
+| [**protolint**](https://github.com/yoheimuta/protolint) | Pluggable linter and fixer to enforce Protocol Buffer style and conventions | — | 698 | MIT | `CLI` |
 | [**debugbreak**](https://github.com/scottt/debugbreak) | Break into the debugger programmatically | — | 687 | BSD-2-Clause | `CLI` |
-| [**kaitai-struct-compiler**](https://github.com/kaitai-io/kaitai_struct_compiler) | Compiler for generating binary data parsers | — | 671 | GPL-3.0 | `CLI` |
-| [**pkgconf**](https://github.com/pkgconf/pkgconf) | Package compiler and linker metadata toolkit | — | 671 | Other | `CLI` |
+| [**pkgconf**](https://github.com/pkgconf/pkgconf) | Package compiler and linker metadata toolkit | — | 675 | Other | `CLI` |
+| [**kaitai-struct-compiler**](https://github.com/kaitai-io/kaitai_struct_compiler) | Compiler for generating binary data parsers | — | 672 | GPL-3.0 | `CLI` |
 | [**asm-lsp**](https://github.com/bergercookie/asm-lsp) | Language server for NASM/GAS/GO Assembly | — | 667 | BSD-2-Clause | `CLI` |
-| [**ghostscript**](https://github.com/ArtifexSoftware/ghostpdl-downloads) | Interpreter for PostScript and PDF | — | 662 | — | `CLI` |
-| [**gpk**](https://github.com/neur0map/glazepkg) | TUI and CLI that unifies every package manager on the system | — | 658 | GPL-3.0 | `CLI` |
+| [**ghostscript**](https://github.com/ArtifexSoftware/ghostpdl-downloads) | Interpreter for PostScript and PDF | — | 664 | — | `CLI` |
+| [**gpk**](https://github.com/neur0map/glazepkg) | TUI and CLI that unifies every package manager on the system | — | 660 | GPL-3.0 | `CLI` |
 | [**frum**](https://github.com/TaKO8Ki/frum) | Fast and modern Ruby version manager written in Rust | — | 654 | MIT | `CLI` |
-| [**vrc-get**](https://github.com/vrc-get/vrc-get) | Open Source alternative of Command-line client of VRChat Package Manager | — | 648 | Other | `CLI` |
+| [**vrc-get**](https://github.com/vrc-get/vrc-get) | Open Source alternative of Command-line client of VRChat Package Manager | — | 651 | Other | `CLI` |
 | [**scala-cli**](https://github.com/VirtusLab/scala-cli) | Scala language runner and build tool | — | 646 | Apache-2.0 | `CLI` |
+| [**go-arch-lint**](https://github.com/fe3dback/go-arch-lint) | Architecture linter for Go projects | — | 631 | MIT | `CLI` |
 | [**python-launcher**](https://github.com/brettcannon/python-launcher) | Launch your Python interpreter the lazy/smart way | — | 631 | MIT | `CLI` |
-| [**go-arch-lint**](https://github.com/fe3dback/go-arch-lint) | Architecture linter for Go projects | — | 630 | MIT | `CLI` |
 | [**brainfuck**](https://github.com/fabianishere/brainfuck) | Interpreter for the brainfuck language | — | 628 | Apache-2.0 | `CLI` |
 | [**typos-lsp**](https://github.com/tekumara/typos-lsp) | Language Server for typos-cli | — | 597 | MIT | `CLI` |
+| [**cargo-component**](https://github.com/bytecodealliance/cargo-component) | Create WebAssembly components based on the component model proposal | — | 594 | Apache-2.0 | `CLI` |
 | [**neko**](https://github.com/HaxeFoundation/neko) | High-level, dynamically typed programming language | — | 594 | Other | `CLI` |
-| [**cargo-component**](https://github.com/bytecodealliance/cargo-component) | Create WebAssembly components based on the component model proposal | — | 593 | Apache-2.0 | `CLI` |
 | [**svls**](https://github.com/dalance/svls) | SystemVerilog language server | — | 589 | MIT | `CLI` |
 | [**jsonnet-bundler**](https://github.com/jsonnet-bundler/jsonnet-bundler) | Package manager for Jsonnet | — | 582 | Apache-2.0 | `CLI` |
-| [**oscar64**](https://github.com/drmortalwombat/oscar64) | C/C++ cross-compiler, assembler, and runtime for Commodore 64 and 6502 | — | 561 | GPL-3.0 | `CLI` |
-| [**jolie**](https://github.com/jolie/jolie) | Service-oriented programming language | — | 556 | LGPL-2.1 | `CLI` |
+| [**oscar64**](https://github.com/drmortalwombat/oscar64) | C/C++ cross-compiler, assembler, and runtime for Commodore 64 and 6502 | — | 563 | GPL-3.0 | `CLI` |
+| [**jolie**](https://github.com/jolie/jolie) | Service-oriented programming language | — | 557 | LGPL-2.1 | `CLI` |
 | [**cadence**](https://github.com/onflow/cadence) | Resource-oriented smart contract programming language | — | 544 | Apache-2.0 | `CLI` |
-| [**emmylua_ls**](https://github.com/EmmyLuaLs/emmylua-analyzer-rust) | Lua Language Server | — | 537 | MIT | `CLI` |
-| [**crystalline**](https://github.com/elbywan/crystalline) | Language Server Protocol implementation for Crystal | — | 533 | MIT | `CLI` |
-| [**wally**](https://github.com/UpliftGames/wally) | Modern package manager for Roblox projects inspired by Cargo | — | 525 | MPL-2.0 | `CLI` |
+| [**emmylua_ls**](https://github.com/EmmyLuaLs/emmylua-analyzer-rust) | Lua Language Server | — | 539 | MIT | `CLI` |
+| [**crystalline**](https://github.com/elbywan/crystalline) | Language Server Protocol implementation for Crystal | — | 532 | MIT | `CLI` |
+| [**wally**](https://github.com/UpliftGames/wally) | Modern package manager for Roblox projects inspired by Cargo | — | 524 | MPL-2.0 | `CLI` |
 | [**scalariform**](https://github.com/scala-ide/scalariform) | Scala source code formatter | — | 521 | MIT | `CLI` |
 | [**latino**](https://github.com/lenguaje-latino/latino) | Open source programming language for Latinos and Hispanic speakers | — | 509 | Other | `CLI` |
-| [**crystal-icr**](https://github.com/crystal-community/icr) | Interactive console for Crystal programming language | — | 508 | MIT | `CLI` |
+| [**crystal-icr**](https://github.com/crystal-community/icr) | Interactive console for Crystal programming language | — | 507 | MIT | `CLI` |
 | [**logtalk**](https://github.com/LogtalkDotOrg/logtalk3) | Declarative object-oriented logic programming language | — | 499 | Apache-2.0 | `CLI` |
-| [**komac**](https://github.com/russellbanks/Komac) | Community Manifest Creator for Windows Package Manager (WinGet) | — | 493 | GPL-3.0 | `CLI` |
-| [**dockerfile-language-server**](https://github.com/rcjsuen/dockerfile-language-server) | Language server for Dockerfiles powered by Node, TypeScript, and VSCode | — | 483 | MIT | `CLI` |
-| [**surelog**](https://github.com/chipsalliance/Surelog) | SystemVerilog Pre-processor, parser, elaborator, UHDM compiler | — | 483 | Apache-2.0 | `CLI` |
-| [**systemd-lsp**](https://github.com/JFryy/systemd-lsp) | Language server for systemd unit files | — | 480 | MIT | `CLI` |
-| [**blint**](https://github.com/owasp-dep-scan/blint) | Security linter and SBOM generator for binaries | — | 473 | MIT | `CLI` |
-| [**luacheck**](https://github.com/lunarmodules/luacheck) | Tool for linting and static analysis of Lua code | — | 469 | MIT | `CLI` |
-| [**erlfmt**](https://github.com/WhatsApp/erlfmt) | Automated code formatter for Erlang | — | 468 | Apache-2.0 | `CLI` |
+| [**komac**](https://github.com/russellbanks/Komac) | Community Manifest Creator for Windows Package Manager (WinGet) | — | 494 | GPL-3.0 | `CLI` |
+| [**dockerfile-language-server**](https://github.com/rcjsuen/dockerfile-language-server) | Language server for Dockerfiles powered by Node, TypeScript, and VSCode | — | 486 | MIT | `CLI` |
+| [**surelog**](https://github.com/chipsalliance/Surelog) | SystemVerilog Pre-processor, parser, elaborator, UHDM compiler | — | 484 | Apache-2.0 | `CLI` |
+| [**systemd-lsp**](https://github.com/JFryy/systemd-lsp) | Language server for systemd unit files | — | 482 | MIT | `CLI` |
+| [**blint**](https://github.com/owasp-dep-scan/blint) | Security linter and SBOM generator for binaries | — | 474 | MIT | `CLI` |
+| [**erlfmt**](https://github.com/WhatsApp/erlfmt) | Automated code formatter for Erlang | — | 470 | Apache-2.0 | `CLI` |
+| [**luacheck**](https://github.com/lunarmodules/luacheck) | Tool for linting and static analysis of Lua code | — | 470 | MIT | `CLI` |
 | [**lunarml**](https://github.com/minoki/LunarML) | Standard ML compiler that produces Lua/JavaScript | — | 462 | MIT | `CLI` |
-| [**acl2**](https://github.com/acl2/acl2) | Logic and programming language in which you can model computer systems | — | 460 | Other | `CLI` |
+| [**acl2**](https://github.com/acl2/acl2) | Logic and programming language in which you can model computer systems | — | 459 | Other | `CLI` |
 | [**never**](https://github.com/never-lang/never) | Statically typed, embedded functional programming language | — | 459 | MIT | `CLI` |
+| [**neocmakelsp**](https://github.com/neocmakelsp/neocmakelsp) | Another cmake lsp | — | 453 | MIT | `CLI` |
 | [**air**](https://github.com/posit-dev/air) | Fast and opinionated formatter for R code | — | 451 | MIT | `CLI` |
-| [**neocmakelsp**](https://github.com/neocmakelsp/neocmakelsp) | Another cmake lsp | — | 451 | MIT | `CLI` |
-| [**zlint**](https://github.com/zmap/zlint) | X.509 Certificate Linter focused on Web PKI standards and requirements | — | 447 | Apache-2.0 | `CLI` |
+| [**zlint**](https://github.com/zmap/zlint) | X.509 Certificate Linter focused on Web PKI standards and requirements | — | 448 | Apache-2.0 | `CLI` |
 | [**pulp**](https://github.com/purescript-contrib/pulp) | Build tool for PureScript projects | — | 444 | LGPL-3.0 | `CLI` |
-| [**erlang-language-platform**](https://github.com/WhatsApp/erlang-language-platform) | LSP server and CLI for the Erlang programming language | — | 439 | Apache-2.0 | `CLI` |
+| [**erlang-language-platform**](https://github.com/WhatsApp/erlang-language-platform) | LSP server and CLI for the Erlang programming language | — | 442 | Apache-2.0 | `CLI` |
 | [**fprettify**](https://github.com/fortran-lang/fprettify) | Auto-formatter for modern fortran source code | — | 438 | Other | `CLI` |
 | [**ott**](https://github.com/ott-lang/ott) | Tool for writing definitions of programming languages and calculi | — | 430 | Other | `CLI` |
 | [**dexter-lsp**](https://github.com/remoteoss/dexter) | Elixir LSP optimized for large codebases | — | 429 | MIT | `CLI` |
-| [**mado**](https://github.com/akiomik/mado) | Fast Markdown linter written in Rust | — | 425 | Apache-2.0 | `CLI` |
+| [**mado**](https://github.com/akiomik/mado) | Fast Markdown linter written in Rust | — | 426 | Apache-2.0 | `CLI` |
 | [**regal**](https://github.com/open-policy-agent/regal) | Linter and language server for Rego | — | 417 | Apache-2.0 | `CLI` |
 | [**jqfmt**](https://github.com/noperator/jqfmt) | Opinionated formatter for jq | — | 414 | MIT | `CLI` |
-| [**cmake-language-server**](https://github.com/regen100/cmake-language-server) | Language Server for CMake | — | 410 | MIT | `CLI` |
+| [**cmake-language-server**](https://github.com/regen100/cmake-language-server) | Language Server for CMake | — | 409 | MIT | `CLI` |
 | [**keep-sorted**](https://github.com/google/keep-sorted) | Language-agnostic formatter that sorts selected lines | — | 407 | Apache-2.0 | `CLI` |
 | [**cxgo**](https://github.com/gotranspile/cxgo) | Transpiling C to Go | — | 400 | MIT | `CLI` |
 | [**svlint**](https://github.com/dalance/svlint) | SystemVerilog linter | — | 396 | MIT | `CLI` |
 | [**trealla-prolog**](https://github.com/trealla-prolog/trealla-prolog) | Compact and efficient ISO Prolog interpreter written in plain old C | — | 393 | Other | `CLI` |
-| [**depsguard**](https://github.com/arnica/depsguard) | Harden package manager configs against supply chain attacks | — | 386 | MIT | `CLI` |
-| [**rv-r**](https://github.com/A2-ai/rv) | Declarative R package manager | — | 384 | MIT | `CLI` |
+| [**depsguard**](https://github.com/arnica/depsguard) | Harden package manager configs against supply chain attacks | — | 387 | MIT | `CLI` |
+| [**rv-r**](https://github.com/A2-ai/rv) | Declarative R package manager | — | 386 | MIT | `CLI` |
 | [**swift-outdated**](https://github.com/kiliankoe/swift-outdated) | Check for outdated Swift package manager dependencies | — | 381 | MIT | `CLI` |
 | [**oclgrind**](https://github.com/jrprice/Oclgrind) | OpenCL device simulator and debugger | — | 377 | Other | `CLI` |
-| [**gersemi**](https://github.com/BlankSpruce/gersemi) | Formatter to make your CMake code the real treasure | — | 372 | MPL-2.0 | `CLI` |
-| [**addons-linter**](https://github.com/mozilla/addons-linter) | Firefox Add-ons linter, written in JavaScript | — | 369 | MPL-2.0 | `CLI` |
+| [**gersemi**](https://github.com/BlankSpruce/gersemi) | Formatter to make your CMake code the real treasure | — | 374 | MPL-2.0 | `CLI` |
+| [**addons-linter**](https://github.com/mozilla/addons-linter) | Firefox Add-ons linter, written in JavaScript | — | 370 | MPL-2.0 | `CLI` |
 | [**dcd**](https://github.com/dlang-community/DCD) | Auto-complete program for the D programming language | — | 368 | GPL-3.0 | `CLI` |
-| [**just-lsp**](https://github.com/terror/just-lsp) | Language server for just | — | 363 | CC0-1.0 | `CLI` |
+| [**just-lsp**](https://github.com/terror/just-lsp) | Language server for just | — | 364 | CC0-1.0 | `CLI` |
 | [**repl**](https://github.com/defunkt/repl) | Wrap non-interactive programs with a REPL | — | 362 | MIT | `CLI` |
 | [**umockdev**](https://github.com/martinpitt/umockdev) | Mock hardware devices for creating unit tests and bug reporting | — | 360 | LGPL-2.1 | `CLI` |
 | [**clarinet**](https://github.com/stx-labs/clarinet) | Command-line tool and runtime for the Clarity smart contract language | — | 350 | GPL-3.0 | `CLI` |
-| [**jabba**](https://github.com/Jabba-Team/jabba) | Cross-platform Java Version Manager | — | 342 | Apache-2.0 | `CLI` |
-| [**golangci-lint-langserver**](https://github.com/nametake/golangci-lint-langserver) | Language server for `golangci-lint` | — | 340 | MIT | `CLI` |
+| [**golangci-lint-langserver**](https://github.com/nametake/golangci-lint-langserver) | Language server for `golangci-lint` | — | 343 | MIT | `CLI` |
+| [**jabba**](https://github.com/Jabba-Team/jabba) | Cross-platform Java Version Manager | — | 343 | Apache-2.0 | `CLI` |
 | [**vedic**](https://github.com/vedic-lang/vedic) | Simple Sanskrit programming language | — | 327 | MIT | `CLI` |
 | [**zshdb**](https://github.com/Trepan-Debuggers/zshdb) | Debugger for zsh | — | 327 | GPL-3.0 | `CLI` |
-| [**asmfmt**](https://github.com/klauspost/asmfmt) | Go Assembler Formatter | — | 320 | MIT | `CLI` |
+| [**asmfmt**](https://github.com/klauspost/asmfmt) | Go Assembler Formatter | — | 319 | MIT | `CLI` |
 | [**mlkit**](https://github.com/melsman/mlkit) | Compiler for the Standard ML programming language | — | 311 | — | `CLI` |
 | [**fortran-language-server**](https://github.com/hansec/fortran-language-server) | Language Server for Fortran | — | 309 | MIT | `CLI` |
 | [**octobuild**](https://github.com/octobuild/octobuild) | Compiler cache for Unreal Engine | — | 284 | MIT | `CLI` |
@@ -313,38 +313,38 @@
 | [**rakudo-star**](https://github.com/rakudo/star) | Rakudo compiler and commonly used packages | — | 277 | Artistic-2.0 | `CLI` |
 | [**opencoarrays**](https://github.com/sourceryinstitute/OpenCoarrays) | Open-source coarray Fortran ABI, API, and compiler wrapper | — | 273 | BSD-3-Clause | `CLI` |
 | [**perlnavigator**](https://github.com/bscan/PerlNavigator) | Perl language server | — | 272 | MIT | `CLI` |
+| [**ltex-ls-plus**](https://github.com/ltex-plus/ltex-ls-plus) | LTeX+ Language Server: maintained fork of LTeX Language Server | — | 265 | MPL-2.0 | `CLI` |
 | [**ctl**](https://github.com/aces-aswf/CTL) | Programming language for digital color management | — | 264 | Apache-2.0 | `CLI` |
-| [**ltex-ls-plus**](https://github.com/ltex-plus/ltex-ls-plus) | LTeX+ Language Server: maintained fork of LTeX Language Server | — | 263 | MPL-2.0 | `CLI` |
 | [**millet**](https://github.com/azdavis/millet) | Language server for Standard ML (SML) | — | 260 | Apache-2.0 | `CLI` |
-| [**beancount-language-server**](https://github.com/polarmutex/beancount-language-server) | Language server for beancount files | — | 258 | MIT | `CLI` |
+| [**beancount-language-server**](https://github.com/polarmutex/beancount-language-server) | Language server for beancount files | — | 259 | MIT | `CLI` |
 | [**instead**](https://github.com/instead-hub/instead) | Interpreter of simple text adventures | — | 258 | Other | `CLI` |
 | [**SmallBASIC**](https://github.com/smallbasic/SmallBASIC) | BASIC programming language IDE | — | 254 | GPL-3.0 | `D` |
 | [**panache**](https://github.com/jolars/panache) | Language server, formatter, and linter for Markdown, Quarto, and R Markdown | — | 252 | MIT | `CLI` |
 | [**boost-build**](https://github.com/boostorg/build) | C++ build system | — | 251 | BSL-1.0 | `CLI` |
 | [**oak**](https://github.com/thesephist/oak) | Expressive, simple, dynamic programming language | — | 250 | MIT | `CLI` |
-| [**xcenv**](https://github.com/xcenv/xcenv) | Xcode version manager | — | 250 | MIT | `CLI` |
+| [**xcenv**](https://github.com/xcenv/xcenv) | Xcode version manager | — | 249 | MIT | `CLI` |
 | [**volt**](https://github.com/vim-volt/volt) | Meta-level vim package manager | — | 242 | Other | `CLI` |
-| [**tofuenv**](https://github.com/tofuutils/tofuenv) | OpenTofu version manager inspired by tfenv | — | 240 | MIT | `CLI` |
+| [**tofuenv**](https://github.com/tofuutils/tofuenv) | OpenTofu version manager inspired by tfenv | — | 239 | MIT | `CLI` |
 | [**psc-package**](https://github.com/purescript/psc-package) | Package manager for PureScript based on package sets | — | 228 | Other | `CLI` |
-| [**fortitude**](https://github.com/PlasmaFAIR/fortitude) | Fortran linter | — | 224 | MIT | `CLI` |
+| [**fortitude**](https://github.com/PlasmaFAIR/fortitude) | Fortran linter | — | 226 | MIT | `CLI` |
 | [**dfmt**](https://github.com/dlang-community/dfmt) | Formatter for D source code | — | 223 | BSL-1.0 | `CLI` |
 | [**scarb**](https://github.com/software-mansion/scarb) | Cairo package manager | — | 223 | MIT | `CLI` |
+| [**mspdebug**](https://github.com/dlbeer/mspdebug) | Debugger for use with MSP430 MCUs | — | 218 | GPL-2.0 | `CLI` |
 | [**cpi**](https://github.com/treefrogframework/cpi) | Tiny c++ interpreter | — | 217 | MIT | `CLI` |
-| [**mspdebug**](https://github.com/dlbeer/mspdebug) | Debugger for use with MSP430 MCUs | — | 217 | GPL-2.0 | `CLI` |
-| [**dtools**](https://github.com/dlang/tools) | D programming language tools | — | 211 | BSL-1.0 | `CLI` |
+| [**dtools**](https://github.com/dlang/tools) | D programming language tools | — | 212 | BSL-1.0 | `CLI` |
 | [**corral**](https://github.com/ponylang/corral) | Dependency manager for the Pony language | — | 207 | BSD-2-Clause | `CLI` |
 | [**prog8**](https://github.com/irmen/prog8) | Compiled programming language targeting the 8-bit 6502 CPU family | — | 204 | Other | `CLI` |
 | [**purescript-language-server**](https://github.com/nwolverson/purescript-language-server) | Language Server Protocol server for PureScript | — | 202 | MIT | `CLI` |
 | [**qthreads**](https://github.com/sandialabs/qthreads) | Lightweight locality-aware user-level threading runtime | — | 201 | Other | `CLI` |
 | [**crytic-compile**](https://github.com/crytic/crytic-compile) | Abstraction layer for smart contract build systems | — | 198 | AGPL-3.0 | `CLI` |
 | [**snakefmt**](https://github.com/snakemake/snakefmt) | Snakemake code formatter | — | 198 | MIT | `CLI` |
-| [**blogc**](https://github.com/blogc/blogc) | Blog compiler with template engine and markup language | — | 193 | BSD-3-Clause | `CLI` |
 | [**tofu-ls**](https://github.com/opentofu/tofu-ls) | OpenTofu Language Server | — | 193 | MPL-2.0 | `CLI` |
+| [**blogc**](https://github.com/blogc/blogc) | Blog compiler with template engine and markup language | — | 192 | BSD-3-Clause | `CLI` |
 | [**ldpl**](https://github.com/Lartu/ldpl) | COBOL-like programming language that compiles to C++ | — | 183 | Apache-2.0 | `CLI` |
 | [**rst-lint**](https://github.com/twolfson/restructuredtext-lint) | ReStructuredText linter | — | 183 | Unlicense | `CLI` |
-| [**esbonio**](https://github.com/swyddfa/esbonio) | Language server for working with Sphinx projects | — | 181 | — | `CLI` |
+| [**esbonio**](https://github.com/swyddfa/esbonio) | Language server for working with Sphinx projects | — | 182 | — | `CLI` |
+| [**jarl**](https://github.com/etiennebacher/jarl) | Just another R linter | — | 174 | MIT | `CLI` |
 | [**cxxtest**](https://github.com/CxxTest/cxxtest) | C++ unit testing framework similar to JUnit, CppUnit and xUnit | — | 173 | LGPL-3.0 | `CLI` |
-| [**jarl**](https://github.com/etiennebacher/jarl) | Just another R linter | — | 172 | MIT | `CLI` |
 | [**Micro REPL**](https://github.com/micro-repl/micro-repl) | MicroPython IDE: live REPL, file explorer and code editor for your USB board | — | 166 | MIT | `Mob` |
 | [**wren-cli**](https://github.com/wren-lang/wren-cli) | Simple REPL and CLI tool for running Wren scripts | — | 165 | MIT | `CLI` |
 | [**stanc3**](https://github.com/stan-dev/stanc3) | Stan transpiler | — | 163 | BSD-3-Clause | `CLI` |
@@ -355,21 +355,21 @@
 | [**ts_query_ls**](https://github.com/ribru17/ts_query_ls) | LSP implementation for Tree-sitter's query files | — | 153 | MIT | `CLI` |
 | [**ctags-lsp**](https://github.com/netmute/ctags-lsp) | LSP implementation using universal-ctags as backend | — | 150 | MIT | `CLI` |
 | [**ctcache**](https://github.com/matus-chochlik/ctcache) | Cache for clang-tidy static analysis results | — | 149 | BSL-1.0 | `CLI` |
+| [**tytanic**](https://github.com/typst-community/tytanic) | Test runner for Typst projects | — | 148 | Apache-2.0 | `CLI` |
 | [**atf**](https://github.com/freebsd/atf) | Automated testing framework | — | 147 | Other | `CLI` |
-| [**tytanic**](https://github.com/typst-community/tytanic) | Test runner for Typst projects | — | 147 | Apache-2.0 | `CLI` |
 | [**fobis**](https://github.com/szaghi/FoBiS) | KISS build tool for automatically building modern Fortran projects | — | 143 | — | `CLI` |
 | [**datadog-static-analyzer**](https://github.com/DataDog/datadog-static-analyzer) | Static analysis tool for code quality and security | — | 140 | Apache-2.0 | `CLI` |
 | [**jq-lsp**](https://github.com/wader/jq-lsp) | Jq language server | — | 135 | MIT | `CLI` |
+| [**planus**](https://github.com/planus-org/planus) | Alternative compiler for flatbuffers, | — | 134 | Apache-2.0 | `CLI` |
 | [**ocamlbuild**](https://github.com/ocaml/ocamlbuild) | Generic build tool for OCaml | — | 133 | Other | `CLI` |
-| [**planus**](https://github.com/planus-org/planus) | Alternative compiler for flatbuffers, | — | 133 | Apache-2.0 | `CLI` |
 | [**modsurfer**](https://github.com/dylibso/modsurfer) | Validate, audit and investigate WebAssembly binaries | — | 132 | Apache-2.0 | `CLI` |
-| [**ryl**](https://github.com/owenlamont/ryl) | Fast YAML linter and formatter written in Rust | — | 131 | MIT | `CLI` |
-| [**pacmc**](https://github.com/jakobkmar/pacmc) | Minecraft package manager and launcher | — | 124 | AGPL-3.0 | `CLI` |
+| [**ryl**](https://github.com/owenlamont/ryl) | Fast YAML linter and formatter written in Rust | — | 132 | MIT | `CLI` |
+| [**pacmc**](https://github.com/jakobkmar/pacmc) | Minecraft package manager and launcher | — | 125 | AGPL-3.0 | `CLI` |
 | [**ic-wasm**](https://github.com/dfinity/ic-wasm) | CLI tool for performing Wasm transformations specific to ICP canisters | — | 121 | Apache-2.0 | `CLI` |
 | [**smlfmt**](https://github.com/shwestrick/smlfmt) | Custom parser and code formatter for Standard ML | — | 96 | MIT | `CLI` |
 | [**pkl-lsp**](https://github.com/apple/pkl-lsp) | Language server for Pkl | — | 93 | Apache-2.0 | `CLI` |
 | [**clojure**](https://github.com/clojure/brew-install) | Dynamic, general-purpose programming language | — | 91 | EPL-1.0 | `CLI` |
-| [**golines**](https://github.com/golangci/golines) | Golang formatter that fixes long lines | — | 81 | MIT | `CLI` |
+| [**golines**](https://github.com/golangci/golines) | Golang formatter that fixes long lines | — | 82 | MIT | `CLI` |
 | [**lci**](https://github.com/chatziko/lci) | Interpreter for the lambda calculus | — | 72 | GPL-2.0 | `CLI` |
 | [**omake**](https://github.com/ocaml-omake/omake) | Build system designed for scalability, portability, and concision | — | 69 | GPL-2.0 | `CLI` |
 | [**tgenv**](https://github.com/tgenv/tgenv) | Terragrunt version manager inspired by tfenv | — | 67 | MIT | `CLI` |

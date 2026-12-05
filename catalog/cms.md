@@ -7,21 +7,21 @@
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
 | [**Hugo**](https://github.com/gohugoio/hugo) ★ | The world's fastest static site generator. | Squarespace (portfolio) | 90.6k | Apache-2.0 | `CLI` |
-| [**Strapi**](https://github.com/strapi/strapi) ★ | Headless CMS with REST and GraphQL. | Contentful, Sanity | 73.6k | Other | `SH` `W` |
+| [**Strapi**](https://github.com/strapi/strapi) ★ | Headless CMS with REST and GraphQL. | Contentful, Sanity | 73.7k | Other | `SH` `W` |
 | [**Docusaurus**](https://github.com/meta/docusaurus) ★ | Static site generator for documentation. | GitBook, ReadMe | 66.8k | MIT | `W` `CLI` |
-| [**Astro**](https://github.com/withastro/astro) ★ | Fast, content-focused websites. | Webflow | 64.3k | Other | `CLI` |
+| [**Astro**](https://github.com/withastro/astro) ★ | Fast, content-focused websites. | Webflow | 64.5k | Other | `CLI` |
 | [**Payload**](https://github.com/payloadcms/payload) ★ | TypeScript CMS that lives inside Next.js. | Contentful | 46.1k | MIT | `SH` `W` |
-| [**Outline**](https://github.com/outline/outline) ★ | Fast knowledge base for teams. | Confluence, Notion | 41.4k | Other | `SH` `W` |
-| [**Medusa**](https://github.com/medusajs/medusa) ★ | Modular, headless commerce platform. | Shopify | 37.5k | Other | `SH` |
+| [**Outline**](https://github.com/outline/outline) ★ | Fast knowledge base for teams. | Confluence, Notion | 41.5k | Other | `SH` `W` |
+| [**Medusa**](https://github.com/medusajs/medusa) ★ | Modular, headless commerce platform. | Shopify | 37.6k | Other | `SH` |
 | [**Wiki.js**](https://github.com/requarks/wiki) ★ | Modern, powerful wiki with git sync. | Confluence | 29.4k | AGPL-3.0 | `SH` `W` |
-| [**Bagisto**](https://github.com/bagisto/bagisto) | Leading Laravel e-commerce framework with multi-inventory sources, taxation, localization, dropshipping and more exciting features. | — | 28.4k | MIT | `SH` |
+| [**Bagisto**](https://github.com/bagisto/bagisto) | Leading Laravel e-commerce framework with multi-inventory sources, taxation, localization, dropshipping and more exciting features. | — | 28.5k | MIT | `SH` |
 | [**Material for MkDocs**](https://github.com/squidfunk/mkdocs-material) ★ | Polished docs sites from Markdown. | GitBook | 27.7k | MIT | `W` `CLI` |
 | [**Saleor**](https://github.com/saleor/saleor) ★ | GraphQL-first enterprise commerce. | Shopify Plus | 23.6k | BSD-3-Clause | `SH` |
 | [**WordPress**](https://github.com/WordPress/WordPress) ★ | The CMS running over 40% of the web. | Wix, Squarespace | 21.6k | Other | `SH` `W` |
 | [**BookStack**](https://github.com/BookStackApp/BookStack) ★ | Wiki organized as books, chapters and pages. | Confluence | 19.2k | MIT | `SH` `W` |
 | [**zola**](https://github.com/getzola/zola) | Fast static site generator in a single binary with everything built-in | — | 17.6k | EUPL-1.2 | `CLI` |
 | [**Spree Commerce**](https://github.com/spree/spree) | Complete, modular & API-driven e-commerce solution for Ruby on Rails. | — | 15.9k | BSD-3-Clause | `SH` |
-| [**giscus**](https://github.com/giscus/giscus) ★ | Comments powered by GitHub Discussions. | Disqus | 12.2k | MIT | `W` |
+| [**giscus**](https://github.com/giscus/giscus) ★ | Comments powered by GitHub Discussions. | Disqus | 12.3k | MIT | `W` |
 | [**Magento Open Source**](https://github.com/magento/magento2) | Leading provider of open omnichannel innovation. | — | 12.2k | OSL-3.0 | `SH` |
 | [**WooCommerce**](https://github.com/woocommerce/woocommerce) ★ | E-commerce for WordPress. | Shopify | 10.6k | GPL-2.0 | `SH` `W` |
 | [**EverShop**](https://github.com/evershopcommerce/evershop) | E-commerce platform with essential commerce features. Modular architecture and fully customizable. | — | 10.6k | GPL-3.0 | `SH` |
@@ -63,15 +63,15 @@
 | [**Known**](https://github.com/idno/idno) | Collaborative social publishing platform. | — | 1.1k | Other | `SH` |
 | [**Backdrop CMS**](https://github.com/backdrop/backdrop) | Comprehensive CMS for small to medium sized businesses and non-profits. | — | 1.1k | GPL-2.0 | `SH` |
 | [**Thelia**](https://github.com/thelia/thelia) | Flexible e-commerce solution. | — | 885 | GPL-3.0 | `SH` |
-| [**Textpattern**](https://github.com/textpattern/textpattern) | Flexible, elegant and easy-to-use CMS. | — | 883 | GPL-2.0 | `SH` |
-| [**Concrete 5 CMS**](https://github.com/concretecms/concretecms) | Open source content management system. | — | 854 | MIT | `SH` |
+| [**Textpattern**](https://github.com/textpattern/textpattern) | Flexible, elegant and easy-to-use CMS. | — | 884 | GPL-2.0 | `SH` |
+| [**Concrete 5 CMS**](https://github.com/concretecms/concretecms) | Open source content management system. | — | 855 | MIT | `SH` |
 | [**Haven**](https://github.com/havenweb/haven) | Private blogging system with markdown editing and built in RSS reader. | — | 822 | MIT | `SH` |
-| [**Discount Bandit**](https://github.com/Cybrarist/Discount-Bandit) | Track pricing, stock status of products across multiple stores such as Amazon, Ebay, Walmart, etc. | — | 766 | — | `SH` |
-| [**WonderCMS**](https://github.com/WonderCMS/wondercms) | Smallest flat file CMS since 2008. | — | 748 | MIT | `SH` |
-| [**s-cart**](https://github.com/gp247-official/s-cart) | E-commerce website for individuals and businesses, built on top of Laravel Framework. | — | 736 | MIT | `SH` |
-| [**Wiki-Go**](https://github.com/leomoon-studios/wiki-go) | Modern, feature-rich, databaseless flat-file wiki platform. | — | 632 | GPL-3.0 | `SH` |
+| [**Discount Bandit**](https://github.com/Cybrarist/Discount-Bandit) | Track pricing, stock status of products across multiple stores such as Amazon, Ebay, Walmart, etc. | — | 768 | — | `SH` |
+| [**WonderCMS**](https://github.com/WonderCMS/wondercms) | Smallest flat file CMS since 2008. | — | 749 | MIT | `SH` |
+| [**s-cart**](https://github.com/gp247-official/s-cart) | E-commerce website for individuals and businesses, built on top of Laravel Framework. | — | 737 | MIT | `SH` |
+| [**Wiki-Go**](https://github.com/leomoon-studios/wiki-go) | Modern, feature-rich, databaseless flat-file wiki platform. | — | 634 | GPL-3.0 | `SH` |
 | [**Bolt CMS**](https://github.com/bolt/core) | Content Management Tool, which strives to be as simple and straightforward as possible. | — | 592 | MIT | `SH` |
-| [**WikiDocs**](https://github.com/Zavy86/WikiDocs) | Databaseless markdown flat-file wiki engine. | — | 534 | MIT | `SH` |
+| [**WikiDocs**](https://github.com/Zavy86/WikiDocs) | Databaseless markdown flat-file wiki engine. | — | 535 | MIT | `SH` |
 | [**Chyrp Lite**](https://github.com/xenocrat/chyrp-lite) | Extra-awesome, extra-lightweight blog engine. | — | 500 | BSD-3-Clause | `SH` |
 | [**Contao**](https://github.com/contao/contao) | Powerful CMS that allows you to create professional websites and scalable web applications. | — | 453 | LGPL-3.0 | `SH` |
 | [**gostatic**](https://github.com/sansolovyov/gostatic) | Fast static site generator | — | 441 | ISC | `CLI` |
@@ -81,13 +81,13 @@
 | [**blades**](https://github.com/grego/blades) | Blazing fast dead simple static site generator | — | 349 | GPL-3.0 | `CLI` |
 | [**bloglite**](https://github.com/rikhuijzer/bloglite) | Micro-blog tool offering built-in syntax highlighting, mobile publishing and more. | Twitter, Bluesky | 343 | MIT | `SH` |
 | [**Zenphoto**](https://github.com/zenphoto/zenphoto) | Gallery and CMS project. | — | 319 | Other | `SH` |
-| [**CoreShop**](https://github.com/coreshop/CoreShop) | E-commerce plugin for Pimcore. | — | 292 | Other | `SH` |
+| [**CoreShop**](https://github.com/coreshop/CoreShop) | E-commerce plugin for Pimcore. | — | 291 | Other | `SH` |
 | [**PluXml**](https://github.com/pluxml/PluXml) | XML-based blog/CMS platform. | — | 234 | GPL-3.0 | `SH` |
 | [**Serendipity**](https://github.com/s9y/serendipity) | Highly extensible and customizable PHP blog engine using Smarty templating (s9y). | — | 229 | BSD-3-Clause | `SH` |
 | [**AmuseWiki**](https://github.com/melmothx/amusewiki) | Amusewiki is based on the Emacs Muse markup, remaining mostly compatible with the original implementation. It can work as a read-only site, as a moderated wiki, or as a fully open wiki or even as a private site. | — | 221 | Other | `SH` |
 | [**FlatPress**](https://github.com/flatpressblog/flatpress) | Lightweight, easy-to-set-up flat-file blogging engine. | — | 219 | GPL-2.0 | `SH` |
 | [**Antville**](https://github.com/antville/antville) | Feature-rich blog hosting software which can host tens of thousands of blogs. | — | 90 | Other | `SH` |
-| [**W**](https://github.com/vincent-peugnet/wcms) | Lightweight, mutli-user, flat-file-database Wiki engine. Create pages quickly and edit them in your Web browser using Mardown/HTML/CSS/JS. The main difference with other wiki is that you are encouraged to customize… | — | 58 | AGPL-3.0 | `SH` |
+| [**W**](https://github.com/vincent-peugnet/wcms) | Lightweight, mutli-user, flat-file-database Wiki engine. Create pages quickly and edit them in your Web browser using Mardown/HTML/CSS/JS. The main difference with other wiki is that you are encouraged to customize… | — | 59 | AGPL-3.0 | `SH` |
 | [**WackoWiki**](https://github.com/WackoWiki/wackowiki) | Light and easy to install multilingual Wiki-engine. | — | 55 | BSD-3-Clause | `SH` |
 | [**AG Store**](https://github.com/huckleberrypie/Argentum) | A simple and rather crappy mobile frontend for the American Girl online store. | — | 3 | — | `Mob` |
 | [**BookStack**](https://codeberg.org/bookstack/bookstack) | Organize and store information. Stores documentation in a book like fashion. | — | — | — | `SH` |

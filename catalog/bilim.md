@@ -6,29 +6,29 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Typst**](https://github.com/typst/typst) ★ | Modern, fast typesetting alternative to LaTeX. | LaTeX (fast typesetting) | 57.5k | Apache-2.0 | `CLI` |
+| [**Typst**](https://github.com/typst/typst) ★ | Modern, fast typesetting alternative to LaTeX. | LaTeX (fast typesetting) | 57.7k | Apache-2.0 | `CLI` |
 | [**Julia**](https://github.com/JuliaLang/julia) ★ | Fast language for scientific computing. | MATLAB | 49.3k | MIT | `CLI` |
-| [**FreeCAD**](https://github.com/FreeCAD/FreeCAD) ★ | Parametric 3D CAD with architecture, FEM and CAM workbenches. | AutoCAD, SolidWorks | 35.9k | LGPL-2.1 | `D` |
-| [**Readest**](https://github.com/readest/readest) | Modern, feature-rich ebook reader | — | 26.8k | AGPL-3.0 | `D` |
-| [**marimo**](https://github.com/marimo-team/marimo) ★ | Reactive, git-friendly Python notebook. | Mathematica (notebooks) | 23.8k | Apache-2.0 | `W` |
+| [**FreeCAD**](https://github.com/FreeCAD/FreeCAD) ★ | Parametric 3D CAD with architecture, FEM and CAM workbenches. | AutoCAD, SolidWorks | 36.1k | LGPL-2.1 | `D` |
+| [**Readest**](https://github.com/readest/readest) | Modern, feature-rich ebook reader | — | 27k | AGPL-3.0 | `D` |
+| [**marimo**](https://github.com/marimo-team/marimo) ★ | Reactive, git-friendly Python notebook. | Mathematica (notebooks) | 23.9k | Apache-2.0 | `W` |
 | [**cloc**](https://github.com/AlDanial/cloc) | Statistics utility to count lines of code | — | 23.7k | GPL-2.0 | `CLI` |
 | [**Overleaf CE**](https://github.com/overleaf/overleaf) ★ | Collaborative LaTeX editor on your own server. | Overleaf Premium | 18.4k | AGPL-3.0 | `SH` `W` |
-| [**OrcaSlicer**](https://github.com/OrcaSlicer/OrcaSlicer) ★ | Slicer with advanced calibration tools. | Simplify3D | 16.7k | AGPL-3.0 | `D` |
+| [**OrcaSlicer**](https://github.com/OrcaSlicer/OrcaSlicer) ★ | Slicer with advanced calibration tools. | Simplify3D | 16.8k | AGPL-3.0 | `D` |
 | [**Organic Maps**](https://github.com/organicmaps/organicmaps) ★ | Offline maps and navigation without trackers. | Google Maps | 16.2k | Other | `Mob` |
 | [**JupyterLab**](https://github.com/jupyterlab/jupyterlab) ★ | Interactive notebooks with code, plots and text. | Mathematica (notebooks) | 15.4k | BSD-3-Clause | `W` `SH` |
 | [**QGIS**](https://github.com/qgis/QGIS) ★ | GIS: mapping, analysis and editing. | ArcGIS | 14.9k | GPL-2.0 | `D` |
 | [**AnkiDroid: Flashcards**](https://github.com/ankidroid/Anki-Android) | Memorize anything with AnkiDroid! | — | 12.4k | GPL-3.0 | `Mob` |
-| [**Rnote**](https://github.com/flxzt/rnote) | Sketch and take handwritten notes | — | 11.9k | GPL-3.0 | `D` |
+| [**Rnote**](https://github.com/flxzt/rnote) | Sketch and take handwritten notes | — | 12k | GPL-3.0 | `D` |
 | [**OpenSCAD**](https://github.com/openscad/openscad) ★ | Script-based solid modeling. | Fusion 360 (code-based CAD) | 10.8k | Other | `D` |
 | [**Stellarium**](https://github.com/Stellarium/stellarium) ★ | Realistic sky planetarium. | SkySafari, Starry Night | 10.2k | GPL-2.0 | `D` |
 | [**PrusaSlicer**](https://github.com/prusa3d/PrusaSlicer) ★ | 3D printer slicer. | Simplify3D, Ultimaker Cura Enterprise | 9.5k | AGPL-3.0 | `D` |
-| [**vowpal-wabbit**](https://github.com/VowpalWabbit/vowpal_wabbit) | Online learning algorithm | — | 8.7k | Other | `CLI` |
+| [**vowpal-wabbit**](https://github.com/VowpalWabbit/vowpal_wabbit) | Online learning algorithm | — | 8.8k | Other | `CLI` |
 | [**Open edX**](https://github.com/openedx/openedx-platform) ★ | Large-scale online course platform. | Udemy Business, Teachable | 8.3k | AGPL-3.0 | `SH` `W` |
 | [**Logisim-evolution**](https://github.com/logisim-evolution/logisim-evolution) | Digital logic designer and simulator | — | 8k | GPL-3.0 | `D` |
 | [**Moodle**](https://github.com/moodle/moodle) ★ | Learning management system. | Canvas, Blackboard | 7.7k | GPL-3.0 | `SH` `W` |
-| [**Serial Studio**](https://github.com/Serial-Studio/Serial-Studio) | Visualize embedded device data | — | 7.3k | Other | `D` |
+| [**Serial Studio**](https://github.com/Serial-Studio/Serial-Studio) | Visualize embedded device data | — | 7.4k | Other | `D` |
 | [**Canvas LMS**](https://github.com/instructure/canvas-lms) | Learning management system (LMS) that is revolutionizing the way we educate. | — | 6.9k | AGPL-3.0 | `SH` |
-| [**LibreCAD**](https://github.com/LibreCAD/LibreCAD) ★ | 2D technical drawing; DWG/DXF. | AutoCAD LT | 6.6k | Other | `D` |
+| [**LibreCAD**](https://github.com/LibreCAD/LibreCAD) ★ | 2D technical drawing; DWG/DXF. | AutoCAD LT | 6.7k | Other | `D` |
 | [**httpstat**](https://github.com/reorx/httpstat) | Curl statistics made simple | — | 6.2k | MIT | `CLI` |
 | [**OsmAnd**](https://github.com/osmandapp/OsmAnd) ★ | Offline OSM maps, routing and hiking. | Google Maps | 6.2k | Other | `Mob` |
 | [**UEFITool**](https://github.com/LongSoft/UEFITool) | UEFI firmware image viewer and editor | — | 5.8k | BSD-2-Clause | `D` |
@@ -44,8 +44,8 @@
 | [**Gramps**](https://github.com/gramps-project/gramps) | Manage genealogical information, perform genealogical research and analysis | — | 3.2k | GPL-2.0 | `D` |
 | [**GoldenDict-ng**](https://github.com/xiaoyifang/goldendict-ng) | Advanced dictionary lookup program | — | 3.2k | Other | `D` |
 | [**OpenBoard**](https://github.com/OpenBoard-org/openboard) | Interactive whiteboard for schools and universities | — | 3.1k | GPL-3.0 | `D` |
-| [**LibrePCB**](https://github.com/LibrePCB/LibrePCB) | Design Schematics and PCBs | — | 3.1k | GPL-3.0 | `D` |
 | [**cglm**](https://github.com/recp/cglm) | Optimized OpenGL/Graphics Math (glm) for C | — | 3.1k | MIT | `CLI` |
+| [**LibrePCB**](https://github.com/LibrePCB/LibrePCB) | Design Schematics and PCBs | — | 3.1k | GPL-3.0 | `D` |
 | [**s2geometry**](https://github.com/google/s2geometry) | Computational geometry and spatial indexing on the sphere | — | 2.8k | Apache-2.0 | `CLI` |
 | [**PyGlossary**](https://github.com/ilius/pyglossary) | A tool for converting dictionary files aka glossaries. | — | 2.7k | GPL-3.0 | `D` |
 | [**QDirStat**](https://github.com/shundhammer/qdirstat) | File System Directory Statistics | — | 2.7k | GPL-2.0 | `D` |
@@ -77,68 +77,68 @@
 | [**GTKWave**](https://github.com/gtkwave/gtkwave) | Electronic waveform viewer for viewing simulation results | — | 1.1k | GPL-2.0 | `D` |
 | [**Chamilo LMS**](https://github.com/chamilo/chamilo-lms) | Create a virtual campus for the provision of online or semi-online training. | — | 1k | GPL-3.0 | `SH` |
 | [**JASP**](https://github.com/jasp-stats/jasp-desktop) ★ | Menu-driven statistics, including Bayesian analyses. | SPSS | 1k | AGPL-3.0 | `D` |
+| [**MA Astronomy**](https://github.com/vayun-mathur/Modern-Apps) | An AR night sky viewer | — | 939 | GPL-3.0 | `Mob` |
 | [**st**](https://github.com/nferraz/st) | Statistics from the command-line | — | 936 | MIT | `CLI` |
-| [**WhoBIRD**](https://github.com/woheller69/whoBIRD) | Recognize birds by their sounds, anywhere in the world! | — | 933 | GPL-3.0 | `Mob` |
-| [**MA Astronomy**](https://github.com/vayun-mathur/Modern-Apps) | An AR night sky viewer | — | 930 | GPL-3.0 | `Mob` |
-| [**webtrees**](https://github.com/fisharebest/webtrees) | Leading online collaborative genealogy application on the web. | — | 842 | GPL-3.0 | `SH` |
-| [**jamovi**](https://github.com/jamovi/jamovi) ★ | Spreadsheet-style statistics built on R. | SPSS, Minitab | 810 | Other | `D` |
-| [**Unitto — calculator and unit converter**](https://github.com/sadellie/unitto) | Calculate and convert anything | — | 755 | GPL-3.0 | `Mob` |
+| [**WhoBIRD**](https://github.com/woheller69/whoBIRD) | Recognize birds by their sounds, anywhere in the world! | — | 936 | GPL-3.0 | `Mob` |
+| [**webtrees**](https://github.com/fisharebest/webtrees) | Leading online collaborative genealogy application on the web. | — | 843 | GPL-3.0 | `SH` |
+| [**jamovi**](https://github.com/jamovi/jamovi) ★ | Spreadsheet-style statistics built on R. | SPSS, Minitab | 812 | Other | `D` |
+| [**Unitto — calculator and unit converter**](https://github.com/sadellie/unitto) | Calculate and convert anything | — | 759 | GPL-3.0 | `Mob` |
 | [**ARX**](https://github.com/arx-deidentifier/arx) | ARX Data Anonymization Tool | — | 740 | Apache-2.0 | `D` |
 | [**math-comp**](https://github.com/math-comp/math-comp) | Mathematical Components for the Coq proof assistant | — | 713 | Other | `CLI` |
-| [**bcal**](https://github.com/jarun/bcal) | Storage conversion and expression calculator | — | 710 | GPL-3.0 | `CLI` |
-| [**GNU Octave**](https://github.com/gnu-octave/octave) ★ | Numerical computing largely compatible with MATLAB syntax. | MATLAB | 686 | GPL-3.0 | `D` |
+| [**bcal**](https://github.com/jarun/bcal) | Storage conversion and expression calculator | — | 712 | GPL-3.0 | `CLI` |
+| [**GNU Octave**](https://github.com/gnu-octave/octave) ★ | Numerical computing largely compatible with MATLAB syntax. | MATLAB | 688 | GPL-3.0 | `D` |
 | [**MicroMathematics Plus**](https://github.com/mkulesh/microMathematics) | Computer algebra system | — | 685 | GPL-3.0 | `Mob` |
-| [**Phyphox**](https://github.com/phyphox/phyphox-android) | Perform physics experiments with your phone. (by the RWTH Aachen University) | — | 673 | GPL-3.0 | `Mob` |
-| [**QElectroTech**](https://github.com/qelectrotech/qelectrotech-source-mirror) | Electrical diagram editor | — | 653 | GPL-2.0 | `D` |
-| [**Gibbon**](https://github.com/GibbonEdu/core) | Flexible school management platform designed to make life better for teachers, students, parents and leaders. | — | 645 | GPL-3.0 | `SH` |
-| [**nwchem**](https://github.com/nwchemgit/nwchem) | High-performance computational chemistry tools | — | 629 | Other | `CLI` |
-| [**Qalculate! (Qt UI)**](https://github.com/Qalculate/qalculate-qt) | Powerful and easy to use calculator | — | 613 | GPL-2.0 | `CLI` `D` |
+| [**Phyphox**](https://github.com/phyphox/phyphox-android) | Perform physics experiments with your phone. (by the RWTH Aachen University) | — | 676 | GPL-3.0 | `Mob` |
+| [**QElectroTech**](https://github.com/qelectrotech/qelectrotech-source-mirror) | Electrical diagram editor | — | 661 | GPL-2.0 | `D` |
+| [**Gibbon**](https://github.com/GibbonEdu/core) | Flexible school management platform designed to make life better for teachers, students, parents and leaders. | — | 646 | GPL-3.0 | `SH` |
+| [**nwchem**](https://github.com/nwchemgit/nwchem) | High-performance computational chemistry tools | — | 631 | Other | `CLI` |
+| [**Qalculate! (Qt UI)**](https://github.com/Qalculate/qalculate-qt) | Powerful and easy to use calculator | — | 616 | GPL-2.0 | `CLI` `D` |
 | [**pcalc**](https://github.com/alt-romes/programmer-calculator) | Calculator for those working with multiple bases, sizes, and close to the bits | — | 590 | GPL-3.0 | `CLI` |
-| [**Artemis**](https://github.com/AresValley/Artemis) | The reference for radio signal identification | — | 580 | GPL-3.0 | `D` |
+| [**Artemis**](https://github.com/AresValley/Artemis) | The reference for radio signal identification | — | 581 | GPL-3.0 | `D` |
 | [**Qalculate!**](https://github.com/jherkenhoff/qalculate-android) | Powerful and versatile multi-purpose calculator | — | 528 | GPL-2.0 | `Mob` |
 | [**PolyGlot**](https://github.com/DraqueT/PolyGlot) | Conlang construction toolkit | — | 520 | MIT | `D` |
-| [**ILIAS**](https://github.com/ILIAS-eLearning/ILIAS) | Learning management system that can cope with anything you throw at it. | — | 512 | GPL-3.0 | `SH` |
-| [**LabPlot**](https://github.com/KDE/labplot) ★ | Data visualization and analysis. | Origin, SigmaPlot | 495 | — | `D` |
-| [**Fossify Calculator Beta**](https://github.com/FossifyOrg/Calculator) | Simple and open-source calculator for quick and easy calculations | — | 472 | GPL-3.0 | `Mob` |
+| [**ILIAS**](https://github.com/ILIAS-eLearning/ILIAS) | Learning management system that can cope with anything you throw at it. | — | 513 | GPL-3.0 | `SH` |
+| [**LabPlot**](https://github.com/KDE/labplot) ★ | Data visualization and analysis. | Origin, SigmaPlot | 499 | — | `D` |
+| [**Fossify Calculator Beta**](https://github.com/FossifyOrg/Calculator) | Simple and open-source calculator for quick and easy calculations | — | 473 | GPL-3.0 | `Mob` |
 | [**astro**](https://github.com/astronomer/astro-cli) | To build and run Airflow DAGs locally and interact with the Astronomer API | — | 463 | Other | `CLI` |
-| [**calc**](https://github.com/lcn2/calc) | Arbitrary precision calculator | — | 457 | Other | `CLI` |
-| [**Rtl-sdr driver**](https://github.com/signalwareltd/rtl_tcp_andro-) | Port of rtl-sdr's rtl_tcp | — | 456 | GPL-2.0 | `Mob` |
+| [**calc**](https://github.com/lcn2/calc) | Arbitrary precision calculator | — | 458 | Other | `CLI` |
+| [**Rtl-sdr driver**](https://github.com/signalwareltd/rtl_tcp_andro-) | Port of rtl-sdr's rtl_tcp | — | 455 | GPL-2.0 | `Mob` |
 | [**OpenOLAT**](https://github.com/OpenOLAT/OpenOLAT) | Learning management system for teaching, education, assessment and communication. | — | 453 | Other | `SH` |
-| [**DanXi**](https://github.com/DanXi-Dev/DanXi) | Maybe the best all-rounded service app for Fudan University students. | — | 442 | GPL-3.0 | `Mob` |
+| [**DanXi**](https://github.com/DanXi-Dev/DanXi) | Maybe the best all-rounded service app for Fudan University students. | — | 443 | GPL-3.0 | `Mob` |
 | [**ForgetMeNot**](https://github.com/tema6120/ForgetMeNot) | A flashcard app that won't let you forget anything. | — | 442 | GPL-3.0 | `Mob` |
 | [**RELATE**](https://github.com/inducer/relate) | Courseware package that includes features such as: flexible rules, statistics, multi-course support, class calendar. | — | 440 | Other | `SH` |
 | [**BibleTime**](https://github.com/bibletime/bibletime) | Bible Study Program | — | 421 | GPL-2.0 | `D` |
-| [**Uno Calculator**](https://github.com/unoplatform/calculator) | Linux port of the Microsoft Windows calculator app | — | 416 | MIT | `D` |
+| [**Uno Calculator**](https://github.com/unoplatform/calculator) | Linux port of the Microsoft Windows calculator app | — | 417 | MIT | `D` |
 | [**GeneWeb**](https://github.com/geneweb/geneweb) | Genealogy software that can be used offline or as a Web service. | — | 411 | GPL-2.0 | `SH` |
 | [**YetCalc**](https://github.com/Yet-Zio/yetCalc) | Progressive calculator, converter and much more. | — | 409 | BSD-3-Clause | `Mob` |
 | [**Bubble**](https://github.com/woheller69/level) | Spirit level and ruler | — | 384 | — | `Mob` |
 | [**bedops**](https://github.com/bedops/bedops) | Set and statistical operations on genomic data of arbitrary scale | — | 375 | Other | `CLI` |
 | [**Genealogy**](https://github.com/MGeurts/genealogy) | Record family members and their relationships and build a family tree. | — | 375 | MIT | `SH` |
 | [**clac**](https://github.com/soveran/clac) | Command-line, stack-based calculator with postfix notation | — | 373 | BSD-2-Clause | `CLI` |
-| [**ToolBLEx**](https://github.com/emericg/toolBLEx) | Bluetooth device scanner and analyzer | — | 363 | GPL-3.0 | `D` |
-| [**XDYou**](https://github.com/BenderBlog/traintime_pda) | Free and Open Source data assistant for XDU students. | — | 356 | MPL-2.0 | `Mob` |
-| [**Rayforge**](https://github.com/barebaric/rayforge) | A desktop application for laser cutting and engraving | — | 353 | MIT | `D` |
-| [**Autofirma**](https://github.com/ctt-gob-es/clienteafirma) | Electronic signature application from the Spanish Government | — | 348 | — | `D` |
-| [**Calculator You: Math & Units**](https://github.com/forzzzzz/Calculator-You) | Calculator You is a beautiful calculator for solving simple tasks. | — | 333 | GPL-3.0 | `Mob` |
-| [**Aliza MS**](https://github.com/AlizaMedicalImaging/AlizaMS) | A DICOM viewer | — | 320 | GPL-3.0 | `D` |
-| [**CalcYou**](https://github.com/you-apps/CalcYou) | Privacy Focused Calculator app built with MD3 | — | 319 | GPL-3.0 | `Mob` |
-| [**Vanilla**](https://github.com/sosauce/Vanilla) | A cute and elegant calculator app for Android | — | 319 | GPL-3.0 | `Mob` |
+| [**ToolBLEx**](https://github.com/emericg/toolBLEx) | Bluetooth device scanner and analyzer | — | 366 | GPL-3.0 | `D` |
+| [**XDYou**](https://github.com/BenderBlog/traintime_pda) | Free and Open Source data assistant for XDU students. | — | 361 | MPL-2.0 | `Mob` |
+| [**Rayforge**](https://github.com/barebaric/rayforge) | A desktop application for laser cutting and engraving | — | 357 | MIT | `D` |
+| [**Autofirma**](https://github.com/ctt-gob-es/clienteafirma) | Electronic signature application from the Spanish Government | — | 350 | — | `D` |
+| [**Calculator You: Math & Units**](https://github.com/forzzzzz/Calculator-You) | Calculator You is a beautiful calculator for solving simple tasks. | — | 335 | GPL-3.0 | `Mob` |
+| [**Vanilla**](https://github.com/sosauce/Vanilla) | A cute and elegant calculator app for Android | — | 322 | GPL-3.0 | `Mob` |
+| [**Aliza MS**](https://github.com/AlizaMedicalImaging/AlizaMS) | A DICOM viewer | — | 321 | GPL-3.0 | `D` |
+| [**CalcYou**](https://github.com/you-apps/CalcYou) | Privacy Focused Calculator app built with MD3 | — | 321 | GPL-3.0 | `Mob` |
 | [**Keypunch**](https://github.com/bragefuglseth/keypunch) | Practice your typing skills | — | 290 | GPL-3.0 | `D` |
 | [**Genea.app**](https://github.com/genea-app/genea-app) | Genealogy tool designed with privacy in mind that anyone can use to author or edit their family tree. Data is stored in the GEDCOM format and all processing is done in the browser. | — | 288 | MIT | `SH` |
 | [**Altaqwaa**](https://github.com/rn0x/altaqwaa-desktop) | Quran, adhkar, and prayer times | — | 278 | GPL-3.0 | `D` |
 | [**Xiphos**](https://github.com/crosswire/xiphos) | Bible Study Guide | — | 273 | GPL-2.0 | `D` |
-| [**Hopsan**](https://github.com/Hopsan/hopsan) | A modelling and simulation tool for fluid power and mechatronic systems | — | 245 | Apache-2.0 | `D` |
-| [**INGInious**](https://github.com/INGInious/INGInious) | Intelligent grader that allows secured and automated testing of code made by students. | — | 243 | Other | `SH` |
+| [**Hopsan**](https://github.com/Hopsan/hopsan) | A modelling and simulation tool for fluid power and mechatronic systems | — | 247 | Apache-2.0 | `D` |
+| [**INGInious**](https://github.com/INGInious/INGInious) | Intelligent grader that allows secured and automated testing of code made by students. | — | 244 | Other | `SH` |
 | [**Unit Converter Ultimate**](https://github.com/physphil/UnitConverterUltimate) | Convert between units with ease | — | 239 | Apache-2.0 | `Mob` |
 | [**WatchFlower**](https://github.com/emericg/WatchFlower) | A plant monitoring application for Bluetooth Low Energy sensors and thermometers | — | 237 | GPL-3.0 | `D` |
-| [**Gramps Web**](https://github.com/gramps-project/gramps-web-api) | Web app for collaborative genealogy, based on and interoperable with Gramps, the genealogy desktop application. | — | 234 | AGPL-3.0 | `SH` |
+| [**Gramps Web**](https://github.com/gramps-project/gramps-web-api) | Web app for collaborative genealogy, based on and interoperable with Gramps, the genealogy desktop application. | — | 235 | AGPL-3.0 | `SH` |
 | [**NerdCalci**](https://github.com/vishaltelangre/NerdCalci) | Calculator for nerds with variables, syntax highlighting, and file sessions | — | 232 | GPL-3.0 | `Mob` |
 | [**Sugarizer**](https://github.com/llaske/Sugarizer) | Use Sugar learning platform | — | 231 | Apache-2.0 | `Mob` |
-| [**Cavasik**](https://github.com/TheWisker/Cavasik) | Audio visualizer based on CAVA | — | 226 | GPL-3.0 | `D` |
-| [**Celestia**](https://github.com/celestiamobile/AndroidCelestia) | 3D interactive planetarium | — | 224 | GPL-2.0 | `Mob` |
-| [**epics-base**](https://github.com/epics-base/epics-base) | Experimental Physics and Industrial Control System | — | 215 | Other | `CLI` |
+| [**Cavasik**](https://github.com/TheWisker/Cavasik) | Audio visualizer based on CAVA | — | 228 | GPL-3.0 | `D` |
+| [**Celestia**](https://github.com/celestiamobile/AndroidCelestia) | 3D interactive planetarium | — | 225 | GPL-2.0 | `Mob` |
+| [**epics-base**](https://github.com/epics-base/epics-base) | Experimental Physics and Industrial Control System | — | 216 | Other | `CLI` |
 | [**ArityCalc**](https://github.com/woheller69/Arity) | Scientific calculator for Android 5+ | — | 211 | Apache-2.0 | `Mob` |
-| [**GElectrical**](https://github.com/manuvarkey/GElectrical) | Electrical distribution network design and analysis | — | 204 | GPL-3.0 | `D` |
+| [**GElectrical**](https://github.com/manuvarkey/GElectrical) | Electrical distribution network design and analysis | — | 207 | GPL-3.0 | `D` |
 | [**Morse**](https://github.com/Crazy-Marvin/Morse) | Translate text to Morse code or vice versa in real time | — | 195 | Apache-2.0 | `Mob` |
 | [**Design**](https://github.com/dubstar-04/Design) | 2D CAD for GNOME | — | 190 | GPL-3.0 | `D` |
 | [**DAMASK grid**](https://github.com/damask-multiphysics/DAMASK) | Grid solver for DAMASK | — | 189 | Other | `D` |
@@ -147,15 +147,15 @@
 | [**Drinkable**](https://github.com/MOIMOB/drinkable) | Explore and create cocktails with ingredients from home. | — | 182 | MIT | `Mob` |
 | [**Coot**](https://github.com/pemsley/coot) | Macromolecular model builder | — | 174 | GPL-3.0 | `D` |
 | [**Open eClass**](https://github.com/gunet/openeclass) | Advanced e-learning solution that can enhance the teaching and learning process. | — | 172 | — | `SH` |
-| [**Wordbook**](https://github.com/mufeedali/Wordbook) | Look up definitions for words | — | 171 | GPL-3.0 | `D` |
+| [**Wordbook**](https://github.com/mufeedali/Wordbook) | Look up definitions for words | — | 170 | GPL-3.0 | `D` |
 | [**Marble**](https://github.com/KDE/marble) ★ | Virtual globe and atlas. | Google Earth Pro | 169 | Other | `D` |
 | [**soapyrtlsdr**](https://github.com/pothosware/SoapyRTLSDR) | SoapySDR RTL-SDR Support Module | — | 160 | MIT | `CLI` |
 | [**AnyMemo**](https://github.com/helloworld1/AnyMemo) | Learn with Flashcards | — | 159 | GPL-2.0 | `Mob` |
-| [**BlueJ**](https://github.com/k-pet-group/BlueJ-Greenfoot) | Java IDE for beginners | — | 153 | Other | `D` |
+| [**BlueJ**](https://github.com/k-pet-group/BlueJ-Greenfoot) | Java IDE for beginners | — | 154 | Other | `D` |
 | [**soapyremote**](https://github.com/pothosware/SoapyRemote) | Use any Soapy SDR remotely | — | 152 | BSL-1.0 | `CLI` |
 | [**JChemPaint**](https://github.com/JChemPaint/jchempaint) | Chemical 2D structure editor | — | 150 | — | `D` |
 | [**SciDAVis**](https://github.com/SciDAVis/scidavis) | Application for scientific data analysis and visualization | — | 149 | Other | `D` |
-| [**DEMOCRACY**](https://github.com/demokratie-live/democracy-client) | Dein virtuelles Bundestagsmandat | — | 146 | — | `Mob` |
+| [**DEMOCRACY**](https://github.com/demokratie-live/democracy-client) | Dein virtuelles Bundestagsmandat | — | 147 | — | `Mob` |
 | [**Blitzortung Lightning Monitor**](https://github.com/wuan/bo-android) | Get an overview of the current thunderstorm situation | — | 141 | Apache-2.0 | `Mob` |
 | [**OpenChrom**](https://github.com/OpenChrom/openchrom) | Chromatography Data System | — | 139 | EPL-2.0 | `D` |
 | [**Graph 89**](https://github.com/eanema/graph89) | A TI Graphing Calculator Emulator | — | 136 | GPL-3.0 | `Mob` |
@@ -163,39 +163,39 @@
 | [**SolXpect**](https://github.com/woheller69/solxpect) | SolXpect forecasts the output of your solar power plant | — | 127 | GPL-3.0 | `Mob` |
 | [**Hieroglyphic**](https://github.com/FineFindus/Hieroglyphic) | Find LaTeX and Typst symbols | — | 124 | GPL-3.0 | `D` |
 | [**Jrpn15**](https://github.com/zathras/jrpn) | HP 15C RPN Scientific Calculator | — | 123 | Other | `D` |
-| [**Smouldering Durtles**](https://github.com/jerryhcooke/smouldering_durtles) | A client for WaniKani, with advanced features built in and offline reviews! | — | 120 | Other | `Mob` |
+| [**Smouldering Durtles**](https://github.com/jerryhcooke/smouldering_durtles) | A client for WaniKani, with advanced features built in and offline reviews! | — | 121 | Other | `Mob` |
 | [**1List - Simple Lists for TODO, Shopping, Movies...**](https://github.com/lolo-io/OneList) | Simple app to manage several lists from only one screen | — | 119 | MIT | `Mob` |
 | [**Riichi Mahjong Calculator**](https://github.com/ssttkkl/mahjong-utils-app) | Riichi Mahjong Calculator, featuring hand efficiency calculation, and more. | — | 119 | MIT | `Mob` |
+| [**EasyKiConverter**](https://github.com/EasyKiconverter/EasyKiConverter) | Convert LCSC and EasyEDA components to KiCad, Altium, and Xpedition libraries | — | 118 | GPL-3.0 | `D` |
 | [**Crazyflie Client**](https://github.com/bitcraze/crazyflie-android-client) | Control your Crazyflie quadcopter from your mobile device | — | 116 | GPL-2.0 | `Mob` |
-| [**EasyKiConverter**](https://github.com/EasyKiconverter/EasyKiConverter) | Convert LCSC and EasyEDA components to KiCad, Altium, and Xpedition libraries | — | 115 | GPL-3.0 | `D` |
+| [**Bugaoshan**](https://github.com/The-Brotherhood-of-SCU/Bugaoshan) | A campus assistant app for Sichuan University students | — | 114 | AGPL-3.0 | `Mob` |
 | [**Lightwave Explorer**](https://github.com/NickKarpowicz/LightwaveExplorer) | Easily simulate nonlinear optics | — | 114 | MIT | `D` |
 | [**Nihonoari: Hiragana & Katakana**](https://github.com/aeri/Nihonoari-App) | A little and minimalist Japanese Kana training | — | 114 | GPL-3.0 | `Mob` |
-| [**Bugaoshan**](https://github.com/The-Brotherhood-of-SCU/Bugaoshan) | A campus assistant app for Sichuan University students | — | 113 | AGPL-3.0 | `Mob` |
 | [**Fretboard**](https://github.com/bragefuglseth/fretboard) | Look up guitar chords | — | 111 | GPL-3.0 | `D` |
-| [**Graded - Grade tracker**](https://github.com/NightDreamGames/Graded) | Track and manage your school grades with ease | — | 106 | GPL-3.0 | `Mob` |
+| [**Graded - Grade tracker**](https://github.com/NightDreamGames/Graded) | Track and manage your school grades with ease | — | 107 | GPL-3.0 | `Mob` |
 | [**Schulrechner**](https://github.com/CardiJey/schulrechner) | The calculator you know from school | — | 101 | GPL-3.0 | `Mob` |
-| [**SuanPan**](https://github.com/TLCFEM/suanPan) | 🧮 An Open Source, Parallel and Heterogeneous Finite Element Analysis Framework | — | 97 | GPL-3.0 | `D` |
+| [**SuanPan**](https://github.com/TLCFEM/suanPan) | 🧮 An Open Source, Parallel and Heterogeneous Finite Element Analysis Framework | — | 98 | GPL-3.0 | `D` |
 | [**Mslicer**](https://github.com/connorslade/mslicer) | High-performance, open-source resin slicer | — | 96 | GPL-3.0 | `D` |
 | [**lifelines**](https://github.com/lifelines/lifelines) | Text-based genealogy software | — | 93 | MIT | `CLI` |
-| [**SMASH — Smart Mobile App for Surveyor's Happiness**](https://github.com/geopaparazzi/smash) | Digital field mapping app for geodiaries, fast surveys and GIS data collection. | — | 93 | GPL-3.0 | `Mob` |
 | [**Learn 6502**](https://github.com/JumpLink/Learn6502) | Program vintage consoles | — | 92 | GPL-3.0 | `D` |
+| [**SMASH — Smart Mobile App for Surveyor's Happiness**](https://github.com/geopaparazzi/smash) | Digital field mapping app for geodiaries, fast surveys and GIS data collection. | — | 92 | GPL-3.0 | `Mob` |
 | [**Rosary**](https://github.com/RoseBlume/Rosary) | Study Christianity | — | 89 | MIT | `D` |
 | [**subnetcalc**](https://github.com/dreibh/subnetcalc) | IPv4/IPv6 subnet calculator | — | 88 | GPL-3.0 | `CLI` |
 | [**DL: language lessons**](https://github.com/hmlendea/dl-desktop) | Unofficial desktop client for the language-learning app Duolingo | — | 84 | GPL-3.0 | `D` |
+| [**SasView**](https://github.com/SasView/sasview) | SasView is a Small Angle Scattering Analysis Software Package | — | 83 | BSD-3-Clause | `D` |
 | [**Coulomb**](https://github.com/hamza-Algohary/Coulomb) | Electronic circuit simulator | — | 82 | GPL-3.0 | `D` |
-| [**SasView**](https://github.com/SasView/sasview) | SasView is a Small Angle Scattering Analysis Software Package | — | 82 | BSD-3-Clause | `D` |
-| [**Tux Typing**](https://github.com/tux4kids/tuxtype) | Educational typing tutor game starring Tux | — | 76 | GPL-2.0 | `D` |
+| [**Tux Typing**](https://github.com/tux4kids/tuxtype) | Educational typing tutor game starring Tux | — | 77 | GPL-2.0 | `D` |
 | [**CTU Menza**](https://github.com/Lastaapps/menza) | Dish menus from CTU cafeterias, offers a modern UI and functionality. | — | 73 | GPL-3.0 | `Mob` |
 | [**Equate**](https://github.com/EvanRespaut/Equate) | Convert units | — | 73 | GPL-3.0 | `Mob` |
 | [**Planisphere**](https://github.com/tengel/AndroidPlanisphere) | A simple star chart that shows stars, constellations and planets. | — | 71 | GPL-3.0 | `Mob` |
-| [**Hand TeX**](https://github.com/VoxelCubes/Hand-TeX) | Draw the symbol, get the LaTeX | — | 69 | GPL-3.0 | `D` |
+| [**Hand TeX**](https://github.com/VoxelCubes/Hand-TeX) | Draw the symbol, get the LaTeX | — | 70 | GPL-3.0 | `D` |
 | [**Mather**](https://github.com/icasdri/Mather) | A powerful expression-based calculator, unit converter, and computation engine | — | 67 | GPL-3.0 | `Mob` |
 | [**AlexCalc**](https://github.com/alexbarry/AlexCalc) | Scientific calculator with LaTeX equation display, buttons and plaintext input | — | 64 | Other | `Mob` |
 | [**Syntalos**](https://github.com/syntalos/syntalos) | Synchronized data acquisition from diverse sources and flexible experiment control | — | 64 | GPL-3.0 | `D` |
-| [**Calculator**](https://github.com/cosmic-ext-orbit/cosmic-ext-calculator) | Beyond the equation | — | 62 | GPL-3.0 | `D` |
 | [**Dahdidahdit — The Morse Trainer**](https://github.com/matthiasjordan/dahdidahdit) | An Actual Morse Code Trainer — Not Just A Morse Code Generator | — | 62 | GPL-3.0 | `Mob` |
+| [**Calculator**](https://github.com/cosmic-ext-orbit/cosmic-ext-calculator) | Beyond the equation | — | 61 | GPL-3.0 | `D` |
+| [**ChemCanvas**](https://github.com/ksharindam/chemcanvas) | Chemical structure drawing tool | — | 61 | GPL-3.0 | `D` |
 | [**Neumorphic Calculator**](https://github.com/mllrr96/Neumorphic-Calculator) | A sleek, customizable calculator with a soft, modern, neumorphic-inspired design | — | 60 | MIT | `Mob` |
-| [**ChemCanvas**](https://github.com/ksharindam/chemcanvas) | Chemical structure drawing tool | — | 59 | GPL-3.0 | `D` |
 | [**QSpeakers**](https://github.com/be1/qspeakers) | Loudspeaker design software | — | 59 | GPL-3.0 | `D` |
 | [**Pairinteraction**](https://github.com/pairinteraction/pairinteraction) | A Rydberg Interaction Calculator | — | 58 | Other | `D` |
 | [**Computational Demonology**](https://github.com/quaap/ComputationalDemonology) | Battle Lovecraftian horrors with this set of algorithms | — | 57 | GPL-3.0 | `Mob` |
@@ -217,13 +217,13 @@
 | [**Digital Calculator**](https://github.com/adeeteya/DigitalCalculator) | A neumorphic themed digital calculator which has keyboard and dark mode support | — | 44 | MIT | `Mob` |
 | [**Khushu**](https://github.com/sniper1720/khushu) | An all-in-one Muslim app for Linux | — | 44 | GPL-3.0 | `D` |
 | [**Calculator**](https://github.com/belelaritra/Neumorphic_Calculator) | A Soft UI Calculator | — | 43 | BSD-3-Clause | `Mob` |
+| [**Musa CAD**](https://github.com/MusaCAD/MusaCAD) | Fast, precise 2D drafting | — | 42 | LGPL-3.0 | `D` |
 | [**Wuxia Learn - Learn Chinese**](https://github.com/wuxialearn/wuxialearn) | App to learn Chinese | — | 42 | MIT | `Mob` |
 | [**Language Dex**](https://github.com/arthurcose/language-dex) | Create custom dictionaries and retain words with puzzles. | — | 40 | GPL-3.0 | `Mob` |
-| [**Musa CAD**](https://github.com/MusaCAD/MusaCAD) | Fast, precise 2D drafting | — | 39 | LGPL-3.0 | `D` |
-| [**Nonius**](https://github.com/john-athan/nonius) | Ten measuring instruments. No ads, no trackers, no network. | — | 39 | GPL-3.0 | `Mob` |
+| [**Nonius**](https://github.com/john-athan/nonius) | Ten measuring instruments. No ads, no trackers, no network. | — | 40 | GPL-3.0 | `Mob` |
+| [**ChemSearch**](https://github.com/FurtherSecrets24680/chemsearch-android) | Search compounds, structures, reference and use practical chemistry tools. | — | 38 | MIT | `Mob` |
 | [**Kalba**](https://github.com/BrewingWeasel/Kalba) | Seamlessly integrate media consumption, getting definitions, and adding flashcards for language learning | — | 38 | GPL-3.0 | `D` |
 | [**Pardus Pen**](https://github.com/pardus/pardus-pen) | Pen for pardus | — | 38 | GPL-3.0 | `D` |
-| [**ChemSearch**](https://github.com/FurtherSecrets24680/chemsearch-android) | Search compounds, structures, reference and use practical chemistry tools. | — | 37 | MIT | `Mob` |
 | [**StudyDesk**](https://github.com/Limecore-Studio/StudyDesk) | Know what to study next — a decision-free study tracker | — | 37 | MIT | `Mob` |
 | [**Esys-escript**](https://github.com/LutzGross/esys-escript.github.io) | Python module for solving partial differential equations using the finite element method. | — | 36 | Other | `D` |
 | [**Hydra**](https://github.com/ZeusWPI/hydra-android) | Hydra gives you access to Ghent University wherever you are. | — | 36 | MIT | `Mob` |
@@ -245,24 +245,24 @@
 | [**Extended emulator of МК 61/54**](https://github.com/xvadim/pmk-android) | Emulator of "Electronika МК 61/54" RPN programmable calculators. | — | 27 | GPL-3.0 | `Mob` |
 | [**The Kana Quiz**](https://github.com/theblackwidower/KanaQuiz) | Learning Japanese? Test and train your knowledge in Hiragana or Katakana | — | 27 | Apache-2.0 | `Mob` |
 | [**Bada Bib!**](https://github.com/RogerCrocker/BadaBib) | View and edit BibTeX entries | — | 26 | — | `D` |
+| [**Albasheer**](https://github.com/yucefsourani/albasheer-electronic-quran-browser) | Electronic Quran Browser | — | 25 | GPL-3.0 | `D` |
+| [**Mundi**](https://github.com/nacho/mundi) | Learn geography | — | 25 | GPL-3.0 | `D` |
 | [**SoulCalc**](https://github.com/tigrino/soulcalc) | Notepad-style calculator with variables, line references, multi-line support | — | 25 | MIT | `Mob` |
 | [**TopoSuite**](https://github.com/hgdev-ch/toposuite-android) | Tool for land surveyors | — | 25 | GPL-2.0 | `Mob` |
-| [**Albasheer**](https://github.com/yucefsourani/albasheer-electronic-quran-browser) | Electronic Quran Browser | — | 24 | GPL-3.0 | `D` |
 | [**Baby Name**](https://github.com/mdecorde/BabyName) | Search for baby names in a collection +10000 names organized by genre and origin | — | 24 | GPL-3.0 | `Mob` |
-| [**Mundi**](https://github.com/nacho/mundi) | Learn geography | — | 24 | GPL-3.0 | `D` |
 | [**Awesome calculator**](https://github.com/deaen/AwesomeCalculator) | AWESOME calculator program | — | 23 | LGPL-2.1 | `D` |
 | [**Bibref**](https://github.com/kovzol/bibref) | Discover references in the Bible | — | 23 | — | `D` |
 | [**DahliaOS Calculator**](https://github.com/dahliaOS/calculator) | Perform basic calculations | — | 23 | Apache-2.0 | `Mob` |
 | [**ExprEval**](https://github.com/gianluca-nitti/android-expr-eval) | Math expression calculator with variables and functions support | — | 23 | MIT | `Mob` |
+| [**FloFla Cards**](https://github.com/flofladev/floflacards) | FloFla Cards – Passive learning with your phone! 🎓📱 | — | 23 | GPL-3.0 | `Mob` |
 | [**Circuit Training (PFA)**](https://github.com/SecUSo/privacy-friendly-circuit-training-exercises) | (SECUSO) Circuit Trainer supports the user during circuit training sessions. | — | 22 | GPL-3.0 | `Mob` |
-| [**FloFla Cards**](https://github.com/flofladev/floflacards) | FloFla Cards – Passive learning with your phone! 🎓📱 | — | 22 | GPL-3.0 | `Mob` |
 | [**PoMiDAQ**](https://github.com/bothlab/pomidaq) | View and record videos from UCLA Miniscopes | — | 22 | LGPL-3.0 | `D` |
 | [**RPN**](https://github.com/lpar/RPN) | Reverse Polish Notation Calculator | — | 22 | — | `Mob` |
 | [**TigerDuck**](https://github.com/tigerduck-app/tigerduck-app-android) | NTUST campus assistant for courses, assignments, and more | — | 22 | AGPL-3.0 | `Mob` |
 | [**Al-Quran - Simple**](https://github.com/meypod/al-quran) | A simple open-source Quran reader | — | 21 | AGPL-3.0 | `D` `Mob` |
 | [**Geological Time Scale**](https://github.com/tengel/GeologicalTimescale) | Display the geological time scale of the Earth's history. | — | 20 | GPL-3.0 | `Mob` |
+| [**Jackpoll**](https://github.com/jackpoll-org/jackpoll) | Open-source surveys & quizzes: build, share and analyze. Self-hostable. | — | 20 | MIT | `Mob` |
 | [**JSlab**](https://github.com/fps/JSlab) | A simple android app for evaluating JavaScript code in a browser context. | — | 20 | GPL-3.0 | `Mob` |
-| [**Jackpoll**](https://github.com/jackpoll-org/jackpoll) | Open-source surveys & quizzes: build, share and analyze. Self-hostable. | — | 19 | MIT | `Mob` |
 | [**Project Asteria**](https://github.com/O4bit/Project-Asteria) | A FOSS Android app for space exploration using official NASA APIs | — | 19 | MIT | `Mob` |
 | [**Starke Verben**](https://github.com/Sw24Softwares/StarkeVerben) | Learn the German strong verbs | — | 19 | GPL-3.0 | `Mob` |
 | [**Addiction tracker**](https://github.com/charlesschaefer/addiction-tracker) | Addiction Tracker - An app for tracking substance addiction and habits | — | 17 | MIT | `D` |
@@ -271,6 +271,7 @@
 | [**Nanji clock widget**](https://github.com/artyommironov/nanji) | Clock widget for language learners | — | 17 | MIT | `Mob` |
 | [**Quadermas**](https://github.com/Stypox/quadermas) | View school marks, topics, timetable | — | 17 | GPL-3.0 | `Mob` |
 | [**AtmosphereLogger**](https://github.com/lllllT/AtmosphereLogger) | Logs atmospheric pressure | — | 16 | — | `Mob` |
+| [**Funktrainer**](https://github.com/meyerd/funktrainer) | This app will ask you the official questions of the German ham radio (amateur ra | — | 16 | Apache-2.0 | `Mob` |
 | [**Gerberoid**](https://github.com/zeldin/Gerberoid) | Viewer for Gerber files | — | 16 | GPL-3.0 | `Mob` |
 | [**Jamu**](https://github.com/nonbili/Jamu) | An app to help learn Japanese | — | 16 | — | `Mob` |
 | [**JKU App**](https://github.com/marunjar/anewjkuapp) | Provides information for the students of JKU Linz | — | 16 | GPL-3.0 | `Mob` |
@@ -279,7 +280,6 @@
 | [**Teclas**](https://github.com/nacho/teclas) | Learn touch typing | — | 16 | GPL-3.0 | `D` |
 | [**UnitsTool**](https://github.com/ThiBsc/UnitsTool) | An application to convert units | — | 16 | GPL-3.0 | `Mob` |
 | [**Docspell Share**](https://github.com/docspell/android-client) | Share documents with your Docspell server | — | 15 | GPL-3.0 | `Mob` |
-| [**Funktrainer**](https://github.com/meyerd/funktrainer) | This app will ask you the official questions of the German ham radio (amateur ra | — | 15 | Apache-2.0 | `Mob` |
 | [**Hamfisted**](https://github.com/specht/hamfisted) | Prepare for the German HAM radio license exam | — | 15 | GPL-3.0 | `Mob` |
 | [**Modular Calculator**](https://github.com/JordanL2/ModularCalculatorInterface) | A powerful, scriptable, modular calculator aimed at scientific, engineering or computing work. | — | 15 | Other | `D` |
 | [**Yokatta**](https://github.com/dev-r34per/app-thesis) | Flashcards based language learning app | — | 15 | GPL-3.0 | `Mob` |
@@ -288,18 +288,18 @@
 | [**Kepler-App**](https://github.com/AntonioAlbt/kepler_app) | App only in German! - App for the JKG Chemnitz with all important info | — | 14 | GPL-3.0 | `Mob` |
 | [**Color Code**](https://github.com/oyajun/color-code) | Color Code to Resistance Value | — | 13 | GPL-3.0 | `D` |
 | [**GeoGebra Discovery**](https://github.com/kovzol/geogebra) | An experimental version of GeoGebra | — | 13 | Other | `D` |
+| [**Gradebook**](https://github.com/leolost2605/Gradebook) | Keep track of your grades | — | 13 | GPL-3.0 | `D` |
 | [**Heliodos**](https://github.com/domob1812/heliodos) | AR overlay of the sun's and moon's path on your camera | — | 13 | GPL-3.0 | `Mob` |
 | [**How2Vote**](https://github.com/National-Digital/how2vote.au) | See how parties' real parliamentary voting records compare with your views. | — | 13 | AGPL-3.0 | `Mob` |
 | [**IceBox**](https://github.com/pleromix/IceBox) | PDF Maker | — | 13 | GPL-3.0 | `D` |
+| [**Morse**](https://github.com/teacond/Morse) | Learn Morse Code | — | 13 | GPL-3.0 | `D` |
 | [**ReallyBasicVocab**](https://github.com/jonathanherrmannengel/vocabapp) | Simple flashcard app | — | 13 | GPL-3.0 | `Mob` |
-| [**Gradebook**](https://github.com/leolost2605/Gradebook) | Keep track of your grades | — | 12 | GPL-3.0 | `D` |
 | [**Helium**](https://github.com/inertlabs/platform) | Color-coded student planner for classes, homework, grades, and notes with smart notifications and multi-device sync. | — | 12 | Apache-2.0 | `SH` |
-| [**Morse**](https://github.com/teacond/Morse) | Learn Morse Code | — | 12 | GPL-3.0 | `D` |
+| [**Periodic Table**](https://github.com/sidhant947/PeriodicTable) | A clean, interactive periodic table with essential chemical properties. | — | 12 | GPL-3.0 | `Mob` |
 | [**Prediktor**](https://github.com/hamdav/predikt) | Prediktor is a simple app for your everyday prediction needs. | — | 12 | MIT | `Mob` |
 | [**Qonvert**](https://github.com/Anypodetos/qonvert) | Converting rational numbers between different bases and representations | — | 12 | GPL-3.0 | `Mob` |
 | [**Solar**](https://github.com/codelv/solar) | Solar is an app to monitor off grid solar setups over bluetooth. | — | 12 | GPL-3.0 | `Mob` |
 | [**Corese GUI**](https://github.com/corese-stack/corese-gui) | Handling the semantic web | — | 11 | Other | `D` |
-| [**Periodic Table**](https://github.com/sidhant947/PeriodicTable) | A clean, interactive periodic table with essential chemical properties. | — | 11 | GPL-3.0 | `Mob` |
 | [**TimeTable**](https://github.com/LuK1337/TimeTable2) | Timetable viewer for VULCAN | — | 11 | GPL-3.0 | `Mob` |
 | [**3D Geometry Animation**](https://github.com/NVlad1/3D-Geometry-Animation) | Build and animate 3D mathematical surfaces offline | — | 10 | Other | `Mob` |
 | [**Blue Line Solar Info**](https://github.com/nhirokinet/bluelinesolarinfo) | Sun & moon information | — | 10 | Apache-2.0 | `Mob` |
@@ -316,23 +316,24 @@
 | [**Fractals by Girino FOSS**](https://github.com/girino/android-mandelbrot-set) | Explore Mandelbrot and related fractals offline | — | 8 | Other | `Mob` |
 | [**JPortal**](https://github.com/codelif/jportal-android) | Unofficial app for the JIIT webportal: attendance, marks, grades and exams | — | 8 | GPL-3.0 | `Mob` |
 | [**LBalance**](https://github.com/lufebe16/lbalance) | LBalance is a clinometer or balance app offering different Layouts. | — | 8 | GPL-3.0 | `Mob` |
+| [**Logic Labs**](https://github.com/AdnanFoisal/LogicLabs) | A pocket digital-logic lab — breadboard, 74xx TTL chips, offline coursework. | — | 8 | GPL-3.0 | `Mob` |
 | [**QCanvas**](https://github.com/QCanvas/QCanvasApp) | View courses from Canvas LMS | — | 8 | — | `D` |
+| [**Simple Calculator**](https://github.com/hobby-projects-lab/simple-calculator) | A simple all-in-one calculator and unit converter for Android | — | 8 | GPL-3.0 | `Mob` |
 | [**SkyPulse**](https://github.com/MrJohn6774/SkyPulse) | Decode and monitor 1090 MHz ADS-B aircraft with an RTL-SDR | — | 8 | GPL-3.0 | `Mob` |
-| [**Logic Labs**](https://github.com/AdnanFoisal/LogicLabs) | A pocket digital-logic lab — breadboard, 74xx TTL chips, offline coursework. | — | 7 | GPL-3.0 | `Mob` |
+| [**Fieldsmith**](https://github.com/GlassOnTin/fieldsmith) | Parametric CAD, 3D FEA & RF VNA solver with Haven MCP & remote compute | — | 7 | AGPL-3.0 | `Mob` |
 | [**Mnemosyne**](https://github.com/Zarathustra-droid/Mnemosyne) | A memorization app designed for lists as opposed to traditional flashcards | — | 7 | GPL-3.0 | `Mob` |
 | [**PrepApp (F-Droid)**](https://github.com/V1n1v131r4/prepapp) | Preparedness toolkit, survival guide, emergency info, weather and more. | — | 7 | MIT | `Mob` |
 | [**Quizbite**](https://github.com/mohfy/quizbite) | Create and play quizzes | — | 7 | GPL-3.0 | `D` |
 | [**SeniorPath**](https://github.com/ukpratik/seniorengineerpath) | From mid-level to senior: system design, real outages, AI at work. Offline. | — | 7 | Other | `Mob` |
-| [**Simple Calculator**](https://github.com/hobby-projects-lab/simple-calculator) | A simple all-in-one calculator and unit converter for Android | — | 7 | GPL-3.0 | `Mob` |
+| [**SnowRaven**](https://github.com/dtgibson/snowraven) | Birding tools and data explorer for your eBird and Macaulay Library exports | — | 7 | AGPL-3.0 | `Mob` |
 | [**TourCount**](https://github.com/wistein/TourCount) | A butterfly monitoring app for species-specific registering of butterflies in Eu | — | 7 | — | `Mob` |
 | [**Yutovo**](https://github.com/denprog/yutovo-desktop) | Visual calculator inside a text editor | — | 7 | GPL-3.0 | `D` |
 | [**熊愛學臺語**](https://github.com/hschueh/oh_tai_gi) | A Taiwanese (tâi-gí) learning app inspired by moedict & quizlet | — | 7 | MIT | `Mob` |
 | [**Bolls**](https://github.com/Bolls-Bible/bolls-electron) | A web app for reading the Bible with full emphasis on the God`s Word only. Sola scriptura | — | 6 | MIT | `D` |
 | [**CEToolbox**](https://github.com/cetoolbox/cetoolbox) | Medical tool | — | 6 | Apache-2.0 | `Mob` |
-| [**Fieldsmith**](https://github.com/GlassOnTin/fieldsmith) | Parametric CAD, 3D FEA & RF VNA solver with Haven MCP & remote compute | — | 6 | AGPL-3.0 | `Mob` |
+| [**Digitales Register**](https://github.com/Tobias-Bucci/digitales_register) | Schulregister für Südtirol | — | 6 | GPL-3.0 | `D` |
 | [**Flybook**](https://github.com/Luchowl/flybook) | Private offline flight logbook for aviation enthusiasts | — | 6 | MIT | `Mob` |
 | [**SimulIDE**](https://github.com/Arcachofo/SimuliDE_110) | Circuit simulator | — | 6 | AGPL-3.0 | `D` |
-| [**SnowRaven**](https://github.com/dtgibson/snowraven) | Birding tools and data explorer for your eBird and Macaulay Library exports | — | 6 | AGPL-3.0 | `Mob` |
 | [**SSPlot**](https://github.com/babaissarkar/ssplot) | Simple plotting utility and numerical simulator | — | 6 | LGPL-2.1 | `D` |
 | [**Std Atmosphere**](https://github.com/mathbellev/StdAtmosphere) | Engineering tool | — | 6 | — | `Mob` |
 | [**Study Tracker**](https://github.com/FunMax-Edward/study-tracker) | A simple and clean study progress tracker built with Jetpack Compose. | — | 6 | Apache-2.0 | `Mob` |
@@ -342,7 +343,6 @@
 | [**AstroClock**](https://github.com/GorArania/AstroClockApp) | Astronomically correct 24-hour clock: the Sun is the hand, the star sky turns | — | 5 | GPL-3.0 | `Mob` |
 | [**AstroGods**](https://github.com/arcangelo7/astrogods-app) | In-depth Astrology readings | — | 5 | AGPL-3.0 | `D` |
 | [**Better Stundenplan**](https://github.com/LarvenStein/better-stundenplan) | A (hopefully) not-so-bad client for virtueller-stundenplan.org | — | 5 | MIT | `Mob` |
-| [**Digitales Register**](https://github.com/Tobias-Bucci/digitales_register) | Schulregister für Südtirol | — | 5 | GPL-3.0 | `D` |
 | [**Encoding Explorer**](https://github.com/josephmawa/EncodingExplorer) | Transform characters into binary | — | 5 | GPL-3.0 | `D` |
 | [**EUC State Of Health Analyzer**](https://github.com/Tritbool/euc_soh_kotlin) | Analyze electric unicycle battery health from ride logs | — | 5 | AGPL-3.0 | `Mob` |
 | [**Funkcio**](https://github.com/wbernard/funkcio) | Draw functions from points | — | 5 | GPL-3.0 | `D` |

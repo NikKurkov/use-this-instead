@@ -6,8 +6,8 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**TREK**](https://github.com/liketrek/TREK) | Collaborative trip planner with interactive maps, day-by-day itineraries, budgets, packing lists, reservations, journey journaling, and PWA support. | — | 16k | AGPL-3.0 | `SH` |
-| [**Thoughts**](https://github.com/wanglin2/mind-map) | Simple and powerful mind map | — | 13.1k | MIT | `D` |
+| [**TREK**](https://github.com/liketrek/TREK) | Collaborative trip planner with interactive maps, day-by-day itineraries, budgets, packing lists, reservations, journey journaling, and PWA support. | — | 16.1k | AGPL-3.0 | `SH` |
+| [**Thoughts**](https://github.com/wanglin2/mind-map) | Simple and powerful mind map | — | 13.2k | MIT | `D` |
 | [**Dawarich**](https://github.com/Freika/dawarich) | Visualize your location history, track your movements, and analyze your travel patterns with complete privacy and control. | Google Timeline a.k.a. Google Location History | 11.1k | AGPL-3.0 | `SH` |
 | [**wego**](https://github.com/schachmat/wego) | Weather app for the terminal | — | 8.6k | ISC | `CLI` |
 | [**Open Source Routing Machine (OSRM)**](https://github.com/Project-OSRM/osrm-backend) | High performance routing engine designed to run on OpenStreetMap data and offering an HTTP API, C++ library interface, and Nodejs wrapper. | — | 8.3k | BSD-2-Clause | `CLI` `SH` |
@@ -40,43 +40,43 @@
 | [**Transportr - Public Transit**](https://github.com/grote/Transportr) | Free Public Transport Assistant without Ads or Tracking | — | 1.2k | GPL-3.0 | `Mob` |
 | [**asnmap**](https://github.com/projectdiscovery/asnmap) | Quickly map organization network ranges using ASN information | — | 1.2k | MIT | `CLI` |
 | [**UnifiedNlp (GAPPS)**](https://github.com/microg/UnifiedNlp) | Location provider middleware (UnifiedNlp) | — | 1.1k | — | `Mob` |
-| [**WiGLE WiFi Wardriving FOSS**](https://github.com/wiglenet/wigle-wifi-wardriving) | Map Wi-Fi access points | — | 997 | BSD-3-Clause | `Mob` |
+| [**WiGLE WiFi Wardriving FOSS**](https://github.com/wiglenet/wigle-wifi-wardriving) | Map Wi-Fi access points | — | 999 | BSD-3-Clause | `Mob` |
 | [**Hauk**](https://github.com/bilde2910/Hauk) | Self-hosted real-time location sharing | — | 954 | Apache-2.0 | `Mob` |
 | [**Forecastie**](https://github.com/martykan/forecastie) | A simple, copylefted libre software weather app for Android. | — | 903 | Other | `Mob` |
 | [**goto**](https://github.com/iridakos/goto) | Bash tool for navigation to aliased directories with auto-completion | — | 901 | MIT | `CLI` |
-| [**BRouter**](https://github.com/abrensch/brouter) | Get elevation-aware cycling directions | — | 760 | MIT | `Mob` |
+| [**BRouter**](https://github.com/abrensch/brouter) | Get elevation-aware cycling directions | — | 761 | MIT | `Mob` |
 | [**osmosis**](https://github.com/openstreetmap/osmosis) | Command-line OpenStreetMap data processor | — | 748 | — | `CLI` |
 | [**stormy**](https://github.com/ashish0kumar/stormy) | Minimal, customizable and neofetch-like weather CLI based on rainy | — | 744 | MIT | `CLI` |
-| [**Colota - GPS Location Tracker**](https://github.com/dietrichmax/colota) | Self-hosted GPS tracker. Open source, geofencing, offline mode, no telemetry | — | 725 | AGPL-3.0 | `Mob` |
-| [**osmium-tool**](https://github.com/osmcode/osmium-tool) | Libosmium-based command-line tool for processing OpenStreetMap data | — | 722 | GPL-3.0 | `CLI` |
-| [**Compass**](https://github.com/Kr0oked/Compass) | A simple and clean compass | — | 718 | GPL-3.0 | `Mob` |
-| [**linecast**](https://github.com/ashuttl/linecast) | Weather, tides, the sun, the moon, and maps, drawn for the terminal | — | 706 | MIT | `CLI` |
+| [**Colota - GPS Location Tracker**](https://github.com/dietrichmax/colota) | Self-hosted GPS tracker. Open source, geofencing, offline mode, no telemetry | — | 734 | AGPL-3.0 | `Mob` |
+| [**osmium-tool**](https://github.com/osmcode/osmium-tool) | Libosmium-based command-line tool for processing OpenStreetMap data | — | 724 | GPL-3.0 | `CLI` |
+| [**Compass**](https://github.com/Kr0oked/Compass) | A simple and clean compass | — | 720 | GPL-3.0 | `Mob` |
+| [**linecast**](https://github.com/ashuttl/linecast) | Weather, tides, the sun, the moon, and maps, drawn for the terminal | — | 709 | MIT | `CLI` |
 | [**Navit**](https://github.com/navit-gps/navit) | Car navigation system | — | 676 | Other | `Mob` |
-| [**Metrodroid**](https://github.com/metrodroid/metrodroid) | Metrodroid can read information from some public transport NFC smartcards | — | 673 | GPL-3.0 | `Mob` |
+| [**Metrodroid**](https://github.com/metrodroid/metrodroid) | Metrodroid can read information from some public transport NFC smartcards | — | 674 | GPL-3.0 | `Mob` |
 | [**mapcrafter**](https://github.com/mapcrafter/mapcrafter) | Minecraft map renderer | — | 645 | GPL-3.0 | `CLI` |
 | [**Cirrus**](https://github.com/woheller69/omweather) | Weather and rain radar for any location - worldwide | — | 624 | GPL-3.0 | `Mob` |
-| [**MBCompass**](https://github.com/CompassMB/MBCompass) | Compass, GPS tracker & offline maps. No ads, no tracking. | — | 617 | GPL-3.0 | `Mob` |
+| [**MBCompass**](https://github.com/CompassMB/MBCompass) | Compass, GPS tracker & offline maps. No ads, no tracking. | — | 619 | GPL-3.0 | `Mob` |
 | [**Every Door**](https://github.com/Zverik/every_door) | Mobile OpenStreetMap editor for POI & micromapping | — | 569 | GPL-3.0 | `Mob` |
 | [**OSMTracker**](https://github.com/labexp/osmtracker-android) | GPS Track Recorder | — | 563 | GPL-3.0 | `Mob` |
 | [**gpsbabel**](https://github.com/GPSBabel/gpsbabel) | Converts/uploads GPS waypoints, tracks, and routes | — | 559 | GPL-2.0 | `CLI` |
-| [**Mousam**](https://github.com/amit9838/mousam) | Weather at a glance | — | 503 | GPL-3.0 | `D` |
+| [**Mousam**](https://github.com/amit9838/mousam) | Weather at a glance | — | 506 | GPL-3.0 | `D` |
 | [**wthrr**](https://github.com/ttytm/wthrr-the-weathercrab) | Weather Companion for the Terminal | — | 501 | MIT | `CLI` |
 | [**Vespucci - an OSM Editor**](https://github.com/MarcusWolschon/osmeditor4android) | Vespucci is the most comprehensive editor for OpenStreetMap on Android. | — | 482 | Other | `Mob` |
 | [**XCSoar**](https://github.com/XCSoar/XCSoar) | Tactical glide computer and maps | — | 464 | GPL-2.0 | `Mob` |
 | [**Bura**](https://github.com/davidtakac/bura) | Modern weather app with graphs and thoughtful data visualization | — | 398 | GPL-3.0 | `Mob` |
-| [**GeoShare: Jump Between Maps**](https://github.com/jakubvalenta/geoshare) | Open map links in other map apps and copy coordinates | — | 378 | GPL-3.0 | `Mob` |
-| [**cymbal**](https://github.com/1broseidon/cymbal) | Language-agnostic code navigation CLI powered by tree-sitter | — | 377 | MIT | `CLI` |
-| [**Μlogger**](https://github.com/bfabiszewski/ulogger-android) | Location tracker with focus on privacy and energy efficiency | — | 364 | GPL-3.0 | `Mob` |
+| [**GeoShare: Jump Between Maps**](https://github.com/jakubvalenta/geoshare) | Open map links in other map apps and copy coordinates | — | 381 | GPL-3.0 | `Mob` |
+| [**cymbal**](https://github.com/1broseidon/cymbal) | Language-agnostic code navigation CLI powered by tree-sitter | — | 379 | MIT | `CLI` |
+| [**Μlogger**](https://github.com/bfabiszewski/ulogger-android) | Location tracker with focus on privacy and energy efficiency | — | 365 | GPL-3.0 | `Mob` |
 | [**Tower Collector**](https://github.com/zamojski/TowerCollector) | Join the community and collect cell towers locations from your area! | — | 358 | MPL-2.0 | `Mob` |
-| [**Moscow Wi-Fi autologin**](https://github.com/mosmetro-android/mosmetro-android) | Automatically connect to public networks of Moscow public transport | — | 335 | GPL-3.0 | `Mob` |
-| [**Pure Maps**](https://github.com/rinigus/pure-maps) | Maps and navigation | — | 329 | GPL-3.0 | `D` |
-| [**NFSee - NFC Card Helper**](https://github.com/nfcim/nfsee) | Read Transit/Bank/ID cards/NFC tags on Android phones | — | 308 | MIT | `Mob` |
+| [**Moscow Wi-Fi autologin**](https://github.com/mosmetro-android/mosmetro-android) | Automatically connect to public networks of Moscow public transport | — | 336 | GPL-3.0 | `Mob` |
+| [**Pure Maps**](https://github.com/rinigus/pure-maps) | Maps and navigation | — | 330 | GPL-3.0 | `D` |
+| [**NFSee - NFC Card Helper**](https://github.com/nfcim/nfsee) | Read Transit/Bank/ID cards/NFC tags on Android phones | — | 307 | MIT | `Mob` |
 | [**GMaps WV**](https://github.com/woheller69/maps) | Google Maps WebView Wrapper | — | 295 | AGPL-3.0 | `Mob` |
 | [**NextGIS Web**](https://github.com/nextgis/nextgisweb) | Web GIS server for geospatial data management, web map publishing, and QGIS-centered collaborative workflows. | — | 294 | GPL-3.0 | `SH` |
 | [**Surmai**](https://github.com/rohitkumbhar/surmai) | Collaborative personal and family travel organizer. | — | 293 | MIT | `SH` |
 | [**GPS Cockpit**](https://github.com/woheller69/gpscockpit) | GPS Cockpit & Head-Up Display | — | 286 | AGPL-3.0 | `Mob` |
 | [**SCEE**](https://github.com/Helium314/SCEE) | OpenStreetMap surveyor app for experienced OSM contributors | — | 262 | GPL-3.0 | `Mob` |
-| [**PocketMaps**](https://github.com/junjunguo/PocketMaps) | A completely opensource map viewer with (offline) navigation system. | — | 250 | MIT | `Mob` |
+| [**PocketMaps**](https://github.com/junjunguo/PocketMaps) | A completely opensource map viewer with (offline) navigation system. | — | 249 | MIT | `Mob` |
 | [**CycleStreets**](https://github.com/cyclestreets/android) | UK cycling navigation | — | 227 | GPL-3.0 | `Mob` |
 | [**osm-pbf**](https://github.com/openstreetmap/OSM-binary) | Tools related to PBF (an alternative to XML format) | — | 217 | LGPL-3.0 | `CLI` |
 | [**QuickWeather**](https://github.com/TylerWilliamson/QuickWeather) | Weather at a glance for anywhere in the world! | — | 166 | GPL-3.0 | `Mob` |
@@ -84,30 +84,30 @@
 | [**Enroute Flight Navigation**](https://github.com/Akaflieg-Freiburg/enroute) | Navigation app for VFR pilots | — | 155 | GPL-3.0 | `D` |
 | [**NextGIS Mobile**](https://github.com/nextgis/nextgis_mobile_android) | GIS that lets you create, edit and export geodata, both online and offline | — | 150 | GPL-3.0 | `Mob` |
 | [**Tiny Travel Tracker**](https://github.com/redfish64/TinyTravelTracker) | Secure long term GPS tracker and log | — | 141 | GPL-3.0 | `Mob` |
-| [**FIND3 Scanner**](https://github.com/schollz/find3-android-scanner) | Scan Bluetooth and Wi-Fi for FIND3 | — | 139 | MIT | `Mob` |
+| [**FIND3 Scanner**](https://github.com/schollz/find3-android-scanner) | Scan Bluetooth and Wi-Fi for FIND3 | — | 138 | MIT | `Mob` |
 | [**osmcoastline**](https://github.com/osmcode/osmcoastline) | Extracts coastline data from OpenStreetMap planet file | — | 127 | GPL-3.0 | `CLI` |
 | [**UsbGps4Droid**](https://github.com/freshollie/UsbGps4Droid) | USB GPS Provider for Android | — | 123 | GPL-3.0 | `Mob` |
 | [**AndrOBD GpsProvider**](https://github.com/fr3ts0n/AndrOBD-Plugin) | Plugin extension for AndrOBD to provide mobile device's GPS data to AndrOBD | — | 116 | GPL-3.0 | `Mob` |
-| [**LavSeeker**](https://github.com/woheller69/lavatories) | LavSeeker shows toilets listed in OpenStreetMap | — | 115 | GPL-3.0 | `Mob` |
-| [**Dawarich (Community)**](https://github.com/sunstep/dawarich-community) | Open Source Community Mobile Client for Dawarich By Sunstep | — | 113 | GPL-3.0 | `Mob` |
+| [**LavSeeker**](https://github.com/woheller69/lavatories) | LavSeeker shows toilets listed in OpenStreetMap | — | 116 | GPL-3.0 | `Mob` |
+| [**Dawarich (Community)**](https://github.com/sunstep/dawarich-community) | Open Source Community Mobile Client for Dawarich By Sunstep | — | 114 | GPL-3.0 | `Mob` |
 | [**Déjà Vu - A local RF based back end for the µg Pro**](https://github.com/n76/DejaVu) | Mobile/cell and WLAN/Wi-Fi based network provider for UnifiedNlp and microG | — | 111 | GPL-3.0 | `Mob` |
-| [**My Location**](https://github.com/mirfatif/MyLocation) | Know your geo coordinates using on-device GPS and Network location providers | — | 105 | AGPL-3.0 | `Mob` |
+| [**My Location**](https://github.com/mirfatif/MyLocation) | Know your geo coordinates using on-device GPS and Network location providers | — | 104 | AGPL-3.0 | `Mob` |
 | [**OpenStop**](https://github.com/OPENER-next/OpenStop) | The app for collecting barrier data in local public transport. | — | 104 | GPL-3.0 | `Mob` |
 | [**Geo2tz**](https://github.com/noandrea/geo2tz) | Get the timezone from geo coordinates (lat, lon). | — | 99 | MIT | `SH` |
 | [**BTC Map**](https://github.com/teambtcmap/btcmap-android) | Find places to spend sats wherever you are | — | 96 | AGPL-3.0 | `Mob` |
 | [**Cartes IGN**](https://github.com/IGNF/cartes-ign-app) | Discover France another way and witness the land's evolution | — | 96 | GPL-3.0 | `Mob` |
 | [**Status Bar Speedometer**](https://github.com/Waboodoo/Status-Bar-Tachometer) | Displays your current speed in your status bar | — | 94 | MIT | `Mob` |
-| [**Alpha GPS**](https://github.com/Saschl/alpha-gps) | Transmit your phone's location to Sony cameras over Bluetooth for geotagging | — | 90 | GPL-3.0 | `Mob` |
+| [**Alpha GPS**](https://github.com/Saschl/alpha-gps) | Transmit your phone's location to Sony cameras over Bluetooth for geotagging | — | 92 | GPL-3.0 | `Mob` |
 | [**Apple UnifiedNlp Backend**](https://github.com/microg/AppleWifiNlpBackend) | UnifiedNlp location provider (Apple Wi-Fi) | — | 90 | Apache-2.0 | `Mob` |
 | [**Location Share**](https://github.com/pR0Ps/LocationShare) | Share your current location | — | 87 | GPL-3.0 | `Mob` |
 | [**Onloc**](https://github.com/onloc-app/onloc-android) | Self-hosted real-time device tracker. | — | 86 | GPL-3.0 | `Mob` |
 | [**GpsdRelay**](https://github.com/project-kaat/gpsdRelay) | Relay NMEA information from Android to gpsd. | — | 85 | Apache-2.0 | `Mob` |
-| [**PeakOrama**](https://github.com/woheller69/PeakOrama) | PeakOrama shows mountains around a location | — | 81 | GPL-3.0 | `Mob` |
+| [**PeakOrama**](https://github.com/woheller69/PeakOrama) | PeakOrama shows mountains around a location | — | 82 | GPL-3.0 | `Mob` |
 | [**Sensa Gram**](https://github.com/UmerCodez/SensaGram) | Stream Android sensor data over UDP with minimal latency. | — | 77 | GPL-3.0 | `Mob` |
 | [**CityZen**](https://github.com/CityZenApp/AndroidApp) | City navigation app | — | 76 | MPL-2.0 | `Mob` |
 | [**NominatimNlpBackend**](https://github.com/microg/NominatimGeocoderBackend) | UnifiedNlp geocoding provider (MapQuest Nominatim) | — | 71 | Apache-2.0 | `Mob` |
+| [**OpenTopoMap Viewer**](https://github.com/Pygmalion69/OpenTopoMapViewer) | Online client for maps from OTM project, import GPX and show own location | — | 69 | Apache-2.0 | `Mob` |
 | [**Blue Square Speedometer**](https://github.com/nhirokinet/bluesquarespeedometer) | Simple speedometer & GPS viewer | — | 68 | Apache-2.0 | `Mob` |
-| [**OpenTopoMap Viewer**](https://github.com/Pygmalion69/OpenTopoMapViewer) | Online client for maps from OTM project, import GPX and show own location | — | 68 | Apache-2.0 | `Mob` |
 | [**TICE – Secure GPS Location Sharing with Friends**](https://github.com/TICESoftware/tice-android) | Meet up and locate your friends, family and colleagues on a map | — | 68 | GPL-3.0 | `Mob` |
 | [**GPSd Forwarder**](https://github.com/tiagoshibata/Android-GPSd-Forwarder) | Service to forward NMEA messages to a GPSd server | — | 66 | MIT | `Mob` |
 | [**VirtualSoftKeys**](https://github.com/DaxiaK/VirtualSoftKeys) | A simple, safe and easy softKeys (navigation bar) | — | 66 | Other | `Mob` |
@@ -115,9 +115,9 @@
 | [**Bicimon**](https://github.com/knrdl/bicimon) | Bike Speedometer as Progressive Web App. | — | 64 | MIT | `SH` |
 | [**zsh-navigation-tools**](https://github.com/z-shell/zsh-navigation-tools) | Zsh curses-based tools, e.g. multi-word history searcher | — | 64 | Other | `CLI` |
 | [**Transport You**](https://github.com/you-apps/TransportYou) | Privacy focused public transport app built with MD3 | — | 58 | GPL-3.0 | `Mob` |
+| [**Forecast**](https://github.com/cosmic-ext-orbit/cosmic-ext-forecast) | View weather predictions | — | 56 | GPL-3.0 | `D` |
 | [**Tehran Metro**](https://github.com/mosayeb-a/tehran-metro) | An app to facilitate using tehran metro | — | 56 | GPL-3.0 | `Mob` |
 | [**Weather Radar**](https://github.com/dh4/WeatherRadar) | An application featuring customizable, real-time doppler radar images | — | 56 | GPL-3.0 | `Mob` |
-| [**Forecast**](https://github.com/cosmic-ext-orbit/cosmic-ext-forecast) | View weather predictions | — | 55 | GPL-3.0 | `D` |
 | [**OSMfocus Reborn**](https://github.com/ubipo/osmfocus) | Examine OpenStreetMap (OSM) elements to "focus" your view of the map | — | 55 | Apache-2.0 | `Mob` |
 | [**Typhoon**](https://github.com/archisman-panigrahi/typhoon) | Check the weather with style | — | 53 | GPL-3.0 | `D` |
 | [**AltLocationServices**](https://github.com/vayun-mathur/Alternative-Location-Services) | Connects to BeaconDB geolocation service to provide network location services. | — | 52 | MIT | `Mob` |
@@ -126,10 +126,10 @@
 | [**Clauncher**](https://github.com/mlm-games/CLauncher) | Yet Another Olauncher Fork, But With All Apps Hidden | — | 46 | GPL-3.0 | `Mob` |
 | [**GetBack GPS**](https://github.com/ruleant/getback_gps) | Find your way back to a previously visited location using GPS coordinates. | — | 45 | Other | `Mob` |
 | [**✉➡🌍 Acastus-Photon**](https://github.com/gjedeer/Acastus) | An online address/POI search for navigation apps | — | 45 | LGPL-3.0 | `Mob` |
-| [**C3nav**](https://github.com/c3nav/c3nav-android) | Indoor navigation for the Chaos Communication Congress | — | 43 | Apache-2.0 | `Mob` |
+| [**C3nav**](https://github.com/c3nav/c3nav-android) | Indoor navigation for the Chaos Communication Congress | — | 44 | Apache-2.0 | `Mob` |
 | [**Location Map Viewer**](https://github.com/k3b/locationMapViewer) | Display geografic information from url or local gpx/kml file in a map | — | 43 | GPL-3.0 | `Mob` |
 | [**SmsLoc**](https://github.com/wandomium/SmsLoc) | SMS based location query | — | 43 | GPL-3.0 | `Mob` |
-| [**Tridenta**](https://github.com/Stypox/tridenta) | Trentino public transport: trips, lines and stops | — | 42 | GPL-3.0 | `Mob` |
+| [**Tridenta**](https://github.com/Stypox/tridenta) | Trentino public transport: trips, lines and stops | — | 43 | GPL-3.0 | `Mob` |
 | [**Luftlinie**](https://github.com/westnordost/Luftlinie) | Navigation for Birds | — | 40 | GPL-3.0 | `Mob` |
 | [**GraphHopper Maps**](https://github.com/boldtrn/graphhopper-maps-capacitor) | Online route planner and experimental GPS navigation | — | 37 | Apache-2.0 | `Mob` |
 | [**GPS Locker**](https://github.com/MrRar/gps_locker) | Keep the GPS locked at all times on an Android device. | — | 36 | GPL-2.0 | `Mob` |
@@ -142,9 +142,9 @@
 | [**Insigno**](https://github.com/MindsHub/insigno_frontend) | Report and collect garbage, earning points! | — | 26 | GPL-3.0 | `Mob` |
 | [**Meteocool - Rain radar**](https://github.com/meteocool/android) | Live rain radar with a 45-minute nowcast. Open core, no ads | — | 26 | AGPL-3.0 | `Mob` |
 | [**Pimi widget**](https://github.com/kolakek/pimi-widget) | Your day, at a glance - with built-in weather app | — | 26 | LGPL-3.0 | `Mob` |
+| [**PhoneTrack SMS**](https://github.com/gideontek/phonetrack) | Location sharing over SMS — so simple. GPS phone tracking with permission. | — | 25 | GPL-3.0 | `Mob` |
 | [**PMetro**](https://github.com/Utyff/pMetro) | Calculate shortest metro routes in Russia | — | 24 | Other | `Mob` |
 | [**NextCompanion**](https://github.com/cybre-finn/next-companion) | Rogue client for nextbike (unofficial) | — | 23 | GPL-3.0 | `Mob` |
-| [**PhoneTrack SMS**](https://github.com/gideontek/phonetrack) | Location sharing over SMS — so simple. GPS phone tracking with permission. | — | 23 | GPL-3.0 | `Mob` |
 | [**PeakNav**](https://github.com/Upabjojr/PeakNavApp) | The mountains around you in 3D: peaks, paths, ski runs, GPX tracks and the sky | — | 22 | Other | `Mob` |
 | [**Trailence**](https://github.com/trailence/trailence-front) | Your hiking companion and GPS track manager. Open source, no trackers. | — | 22 | Apache-2.0 | `Mob` |
 | [**BikeSharingHub**](https://github.com/francoisfds/BikeSharingHub) | Shared bikes availability in your city | — | 21 | GPL-3.0 | `Mob` |
@@ -154,8 +154,8 @@
 | [**Vädret**](https://github.com/sphrak/vadret) | Weather app for Sweden | — | 18 | Other | `Mob` |
 | [**Gpx-viewer**](https://github.com/DaveDavenport/gpx-viewer) | A simple gpx viewer | — | 17 | GPL-2.0 | `D` |
 | [**Show Articles in Map**](https://github.com/k3b/AndroidGeo2ArticlesMap) | Show articles from Wikipedia near a given location in an interactive map. | — | 17 | GPL-3.0 | `Mob` |
+| [**ToLoShare**](https://github.com/zoff99/ToLoShare) | ToLoShare Location Share via Tox | — | 17 | GPL-3.0 | `Mob` |
 | [**NWS Weather Alerts Widget**](https://github.com/justdave/nwsweatheralertswidget) | Weather widget | — | 16 | Apache-2.0 | `Mob` |
-| [**ToLoShare**](https://github.com/zoff99/ToLoShare) | ToLoShare Location Share via Tox | — | 16 | GPL-3.0 | `Mob` |
 | [**DumpSeeker**](https://github.com/woheller69/dumpseeker) | DumpSeeker shows sanitary dump stations for camper vans listed in OpenStreetMap | — | 15 | GPL-3.0 | `Mob` |
 | [**GeoJoystick**](https://github.com/Kamui2040/K2040-GeoJoystick) | Floating mock-location joystick for emulator testing | — | 15 | GPL-3.0 | `Mob` |
 | [**CairnGPS**](https://github.com/MatthieuTinnes/CairnGPS) | Hike tracking, live GNSS satellite view, achievements. Works fully offline | — | 14 | AGPL-3.0 | `Mob` |
@@ -163,13 +163,13 @@
 | [**HK Transport**](https://github.com/angus6b23/hk-transport) | An app displaying transport mode in Hong Kong with a respect to your privacy. | — | 14 | GPL-3.0 | `Mob` |
 | [**Mapiah**](https://github.com/rsevero/mapiah) | User friendly multiplatform Therion map editor | — | 14 | Other | `D` |
 | [**Weather: Cool and Hot**](https://github.com/asafonov/weather.apk) | Another weather app | — | 14 | MIT | `Mob` |
+| [**BikeTrackd**](https://github.com/higorslva/biketrackd) | A cycling speedometer and GPS tracker with offline maps and bike maintenance | — | 13 | MIT | `Mob` |
 | [**GeoWeather**](https://github.com/FreetimeMaker/GeoWeather) | Modern weather app with 16-day forecast for multiple cities | — | 13 | Apache-2.0 | `Mob` |
+| [**Navi**](https://github.com/Supermagnum/Navi) | Offline-first navigation with terrain-aware eco routing | — | 13 | GPL-3.0 | `Mob` |
+| [**Pappus Travel Planner**](https://github.com/Calyptra-Software/PappusTravelPlanner) | From the plan to the settle-up — everything your trips involve | — | 13 | GPL-3.0 | `Mob` |
 | [**PebbleNTN**](https://github.com/optio/PebbleNTN) | Turn-by-turn directions from your phone's nav apps on your Pebble watch | — | 13 | MIT | `Mob` |
-| [**BikeTrackd**](https://github.com/higorslva/biketrackd) | A cycling speedometer and GPS tracker with offline maps and bike maintenance | — | 12 | MIT | `Mob` |
 | [**BoatSpeedy**](https://github.com/Glenn-Dandy/BoatSpeedy) | Route planner for canoes and boats, GPS speedometer and battery analytics | — | 12 | MIT | `Mob` |
 | [**E6B Flight Computer**](https://github.com/j05t/e6b) | This is a simulation of the E6B flight computer. | — | 12 | Unlicense | `Mob` |
-| [**Navi**](https://github.com/Supermagnum/Navi) | Offline-first navigation with terrain-aware eco routing | — | 12 | GPL-3.0 | `Mob` |
-| [**Pappus Travel Planner**](https://github.com/Calyptra-Software/PappusTravelPlanner) | From the plan to the settle-up — everything your trips involve | — | 12 | GPL-3.0 | `Mob` |
 | [**Variometer**](https://github.com/igorinov/variometer) | Inertial vertical speed indicator | — | 12 | Apache-2.0 | `Mob` |
 | [**Onloc**](https://github.com/onloc-app/onloc-api) | Track and share your location in real time. Control and lock stolen or lost phones. | — | 11 | AGPL-3.0 | `SH` |
 | [**BayesianBahn**](https://github.com/DerWeh/BayesianBahn) | Empirical arrival-time distributions for Deutsche Bahn trains | — | 10 | MIT | `Mob` |
@@ -185,12 +185,12 @@
 | [**Buses**](https://github.com/billthefarmer/buses) | Geographical GB bus times lookup app | — | 8 | GPL-3.0 | `Mob` |
 | [**BwareArea**](https://github.com/X-Ryl669/BwareArea) | An offline GPS based POI alerter with overlay | — | 8 | Other | `Mob` |
 | [**HardWhere**](https://github.com/seemoo-lab/Hardwhere) | Asset management app for snipe-it, requires a custom setup | — | 8 | GPL-3.0 | `Mob` |
+| [**Mock Location that actually works**](https://github.com/ma5ter/MockLock) | A reliable mock location provider that actually works to replay GPX tracks. | — | 8 | GPL-3.0 | `Mob` |
 | [**Paris Transport Traffic**](https://github.com/corenting/ParisTransportTraffic) | Traffic information for subway/tramway... (Paris and suburbs) | — | 8 | MIT | `Mob` |
 | [**Send2car**](https://github.com/ntruchsess/send2car) | Send geo-locations to your bmw car from any app that allows sharing locations | — | 8 | Other | `Mob` |
 | [**Stateful Speedometer**](https://github.com/timboode/stateful-speedometer) | Stateful speedometer & GPS viewer | — | 8 | Apache-2.0 | `Mob` |
-| [**Mock Location that actually works**](https://github.com/ma5ter/MockLock) | A reliable mock location provider that actually works to replay GPX tracks. | — | 7 | GPL-3.0 | `Mob` |
+| [**Transport Widgets**](https://github.com/someone-s/transport-widget) | Live bus, metro, trains and more widget. | — | 8 | Other | `Mob` |
 | [**Pinpoint - Personal POI Mapping**](https://github.com/StrangeGirlMurph/Pinpoint) | Map things/points of interest in your surroundings and across the globe | — | 7 | GPL-3.0 | `Mob` |
-| [**Transport Widgets**](https://github.com/someone-s/transport-widget) | Live bus, metro, trains and more widget. | — | 7 | Other | `Mob` |
 | [**WairToNow - Aviation Navigation**](https://github.com/mrieker/WairToNow) | Aviation mappng program, includes geo-referenced airport diagrams and plates. | — | 7 | — | `Mob` |
 | [**Where**](https://github.com/danmarg/where) | End-to-end encrypted realtime location sharing | — | 7 | MIT | `Mob` |
 | [**Zelp**](https://github.com/otaj/zelp) | Amazfit pairing keys, GPS packs, firmware, and watch apps for Gadgetbridge | — | 7 | GPL-3.0 | `Mob` |
@@ -209,6 +209,7 @@
 | [**Weather Overview**](https://github.com/HenriDellal/weather-overview) | Check current and hourly weather (data provided by wttr.in) | — | 4 | Other | `Mob` |
 | [**WeatherWidget**](https://github.com/gcclinux/WeatherWidget) | Live weather and world clocks | — | 4 | AGPL-3.0 | `D` |
 | [**Bicyweather**](https://github.com/phasenrauscher/Bicyweather) | A simple weather forecast for german cities. | — | 3 | GPL-3.0 | `Mob` |
+| [**Bivouac**](https://github.com/sebastienraison/Bivouac) | Plan multi-day hikes, relive and analyse the ones already done | — | 3 | GPL-3.0 | `Mob` |
 | [**GSAK for Locus**](https://github.com/bubendorf/LocusAddonGsakDatabase) | Add-on for Locus map to import geocaches from GSAK databases | — | 3 | WTFPL | `Mob` |
 | [**JRBP Survey**](https://github.com/samcrow/JRBPSurvey) | Jasper Ridge ant survey navigation and data entry | — | 3 | — | `Mob` |
 | [**London Transport**](https://github.com/DavidVentura/london-transport-android) | Shows transport (Tube, Bus, Cycle) in London | — | 3 | MIT | `Mob` |
@@ -216,7 +217,6 @@
 | [**Rando GPX**](https://github.com/Pierre-21-git/rando-gpx) | Record your hikes and export them as GPX, no Google Play Services required. | — | 3 | GPL-3.0 | `Mob` |
 | [**WeatherGrid**](https://github.com/sanderbaas/WeatherGrid) | A clean, modern 3-hour forecast grid widget for your home screen. | — | 3 | MIT | `Mob` |
 | [**Adiresy**](https://github.com/nynosy/adiresy-mobile) | Find, share and navigate to Madagascar's community address codes | — | 2 | GPL-3.0 | `Mob` |
-| [**Bivouac**](https://github.com/sebastienraison/Bivouac) | Plan multi-day hikes, relive and analyse the ones already done | — | 2 | GPL-3.0 | `Mob` |
 | [**Mapple: Redirect Apple Maps**](https://github.com/pluscubed/am2geo) | Open Apple Maps links in your default maps app | — | 2 | GPL-3.0 | `Mob` |
 | [**MaripànaTokana**](https://github.com/mpilasy/maripanaTokana) | Weather app showing metric and imperial units side by side in 8 languages | — | 2 | AGPL-3.0 | `Mob` |
 | [**Megalith LiDAR**](https://github.com/GlassOnTin/megalith-lidar) | UK 1 m LiDAR & aerial cropmark monument atlas with OsmAnd GPS exports | — | 2 | AGPL-3.0 | `Mob` |

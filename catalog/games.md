@@ -6,11 +6,11 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**ShadPS4**](https://github.com/shadps4-emu/shadPS4) | PS4 Emulator | — | 34.4k | GPL-2.0 | `D` |
+| [**ShadPS4**](https://github.com/shadps4-emu/shadPS4) | PS4 Emulator | — | 34.5k | GPL-2.0 | `D` |
 | [**Mindustry**](https://github.com/Anuken/Mindustry) | Factorio-like tower defense game. Build production chains to gather more resources, and build complex facilities. | — | 30k | GPL-3.0 | `Mob` `SH` |
-| [**Lila**](https://github.com/lichess-org/lila) | Ad-less chess server powering lichess.org, with official iOS and Android client apps. | — | 19k | AGPL-3.0 | `SH` |
+| [**Lila**](https://github.com/lichess-org/lila) | Ad-less chess server powering lichess.org, with official iOS and Android client apps. | — | 19.1k | AGPL-3.0 | `SH` |
 | [**stockfish**](https://github.com/official-stockfish/Stockfish) | Strong open-source chess engine | — | 17.6k | GPL-3.0 | `CLI` |
-| [**RomM**](https://github.com/rommapp/romm) | ROM manager for organizing, enriching, and playing retro games, with support for 400+ platforms. | — | 14.5k | AGPL-3.0 | `SH` |
+| [**RomM**](https://github.com/rommapp/romm) | ROM manager for organizing, enriching, and playing retro games, with support for 400+ platforms. | — | 14.6k | AGPL-3.0 | `SH` |
 | [**Habitica**](https://github.com/HabitRPG/habitica) | Habit tracker app which treats your goals like a Role Playing Game. | — | 14.3k | Other | `SH` |
 | [**Luanti**](https://github.com/luanti-org/luanti) | Voxel game engine (formerly Minetest). Play one of our many games, mod a game to your liking, make your own game, or play on a multiplayer server. | — | 13.9k | Other | `D` `Mob` `SH` |
 | [**Cataclysm: Dark Days Ahead**](https://github.com/CleverRaven/Cataclysm-DDA) | A turn-based survival game set in a post-apocalyptic world | — | 13.6k | Other | `CLI` `D` |
@@ -21,7 +21,7 @@
 | [**A Dark Room**](https://github.com/doublespeakgames/adarkroom) | Minimalist text adventure game for your browser. | — | 8.4k | MPL-2.0 | `SH` |
 | [**The Battle for Wesnoth**](https://github.com/wesnoth/wesnoth) | Turn-based tactical strategy game with a high fantasy theme, featuring both singleplayer and online/hotseat multiplayer combat. | — | 7k | GPL-2.0 | `Mob` `SH` |
 | [**Shattered Pixel Dungeon**](https://github.com/00-Evan/shattered-pixel-dungeon) | Roguelike RPG, with pixel art graphics and lots of variety and replayability | — | 6.9k | GPL-3.0 | `D` `Mob` |
-| [**Ludusavi**](https://github.com/mtkennerly/ludusavi) | Back up your PC video game save data | — | 6.6k | MIT | `CLI` `D` |
+| [**Ludusavi**](https://github.com/mtkennerly/ludusavi) | Back up your PC video game save data | — | 6.7k | MIT | `CLI` `D` |
 | [**VCMI**](https://github.com/vcmi/vcmi) | Open-source game engine for Heroes of Might and Magic III | — | 6.1k | GPL-2.0 | `D` `Mob` |
 | [**RuneLite**](https://github.com/runelite/runelite) | RuneLite OSRS Client | — | 5.5k | BSD-2-Clause | `D` |
 | [**SuperTuxKart**](https://github.com/supertuxkart/stk-code) | A 3D open-source kart racing game | — | 5.5k | Other | `D` `Mob` |
@@ -52,11 +52,11 @@
 | [**netcode**](https://github.com/mas-bandwidth/netcode) | Secure client/server protocol for multiplayer games built on top of UDP | — | 2.6k | BSD-3-Clause | `CLI` |
 | [**Modrinth App**](https://github.com/modrinth/code) | Play modded Minecraft with ease | — | 2.6k | Other | `D` |
 | [**LiveGalGame**](https://github.com/Live-GalGame/LiveGalGame) | An amazing app that lets you chat with girls like a GalGame. | — | 2.5k | — | `Mob` |
+| [**Pelican Panel**](https://github.com/pelican/panel) | Web application for easy management of game servers, offering a user-friendly interface for deploying, configuring, and managing servers, server monitoring tools, and extensive customization options (fork of… | — | 2.5k | AGPL-3.0 | `SH` |
 | [**arcade-learning-environment**](https://github.com/Farama-Foundation/Arcade-Learning-Environment) | Platform for AI research | — | 2.5k | GPL-2.0 | `CLI` |
 | [**chocolate-doom**](https://github.com/chocolate-doom/chocolate-doom) | Accurate source port of Doom | — | 2.5k | GPL-2.0 | `CLI` |
-| [**Pelican Panel**](https://github.com/pelican/panel) | Web application for easy management of game servers, offering a user-friendly interface for deploying, configuring, and managing servers, server monitoring tools, and extensive customization options (fork of… | — | 2.5k | AGPL-3.0 | `SH` |
 | [**UZDoom**](https://github.com/UZDoom/UZDoom) | Game engine for Classic Doom | — | 2.4k | Other | `D` |
-| [**Protontricks**](https://github.com/Matoking/protontricks) | Apps and fixes for Proton games | — | 2.3k | GPL-3.0 | `D` |
+| [**Protontricks**](https://github.com/Matoking/protontricks) | Apps and fixes for Proton games | — | 2.4k | GPL-3.0 | `D` |
 | [**An Anime Game Launcher**](https://github.com/an-anime-team/an-anime-game-launcher) | Play your favorite anime game on Linux | — | 2.3k | GPL-3.0 | `D` |
 | [**Dhewm 3**](https://github.com/dhewm/dhewm3) | Dhewm 3 is a Doom 3 GPL source port | — | 2.2k | GPL-3.0 | `D` |
 | [**Augustus**](https://github.com/keriew/augustus) | Augustus is an open source re-implementation of Caesar III with changes to gameplay | — | 2.2k | AGPL-3.0 | `D` |
@@ -70,7 +70,7 @@
 | [**ProtonPlus**](https://github.com/Vysp3r/ProtonPlus) | Manage compatibility tools | — | 1.9k | GPL-3.0 | `D` |
 | [**WiVRn server**](https://github.com/WiVRn/WiVRn) | Play your PC VR games on a standalone headset | — | 1.9k | GPL-3.0 | `D` |
 | [**RBDOOM-3-BFG**](https://github.com/RobertBeckebans/RBDOOM-3-BFG) | A modernization effort of DOOM-3-BFG | — | 1.9k | GPL-3.0 | `D` |
-| [**Cockatrice**](https://github.com/Cockatrice/Cockatrice) | Virtual tabletop for multiplayer card games | — | 1.8k | GPL-2.0 | `D` |
+| [**Cockatrice**](https://github.com/Cockatrice/Cockatrice) | Virtual tabletop for multiplayer card games | — | 1.9k | GPL-2.0 | `D` |
 | [**Pyfa**](https://github.com/pyfa-org/Pyfa) | Python fitting assistant for EVE: Online | — | 1.8k | GPL-3.0 | `D` |
 | [**LOOT**](https://github.com/loot/loot) | Modding utility for Starfield and some Elder Scrolls and Fallout games | — | 1.8k | GPL-3.0 | `D` |
 | [**PufferPanel**](https://github.com/pufferpanel/pufferpanel) | Game server management panel designed for both small networks and game server providers. | — | 1.8k | Apache-2.0 | `SH` |
@@ -78,10 +78,10 @@
 | [**X Minecraft Launcher**](https://github.com/Voxelum/x-minecraft-launcher) | Play and manage Minecraft | — | 1.7k | MIT | `D` |
 | [**Minecraft Bedrock Launcher**](https://github.com/minecraft-linux/mcpelauncher-manifest) | Download and play Minecraft Bedrock Edition on GNU/Linux | — | 1.7k | GPL-3.0 | `D` |
 | [**Cubiomes Viewer**](https://github.com/cubitect/cubiomes-viewer) | Minecraft seed finder and map viewer | — | 1.7k | GPL-3.0 | `D` |
-| [**rpg-cli**](https://github.com/facundoolano/rpg-cli) | Your filesystem as a dungeon! | — | 1.7k | MIT | `CLI` |
 | [**gittype**](https://github.com/unhappychoice/gittype) | CLI code-typing game that turns your source code into typing challenges | — | 1.7k | MIT | `CLI` |
-| [**Freeciv gtk+-3.22 client**](https://github.com/freeciv/freeciv) | Gtk+-3.22 based client for the Freeciv game | — | 1.6k | GPL-2.0 | `D` |
+| [**rpg-cli**](https://github.com/facundoolano/rpg-cli) | Your filesystem as a dungeon! | — | 1.7k | MIT | `CLI` |
 | [**Goverlay**](https://github.com/benjamimgois/goverlay) | Configure gaming overlays | — | 1.6k | GPL-3.0 | `D` |
+| [**Freeciv gtk+-3.22 client**](https://github.com/freeciv/freeciv) | Gtk+-3.22 based client for the Freeciv game | — | 1.6k | GPL-2.0 | `D` |
 | [**angband**](https://github.com/angband/angband) | Dungeon exploration game | — | 1.6k | — | `CLI` |
 | [**OpenArena**](https://github.com/ec-/Quake3e) | Free and open source first-person shooter | — | 1.6k | GPL-2.0 | `D` |
 | [**Brogue CE**](https://github.com/tmewett/BrogueCE) | Brogue: Community Edition - a community-lead fork of the much-loved minimalist roguelike game | — | 1.5k | AGPL-3.0 | `CLI` `D` |
@@ -104,122 +104,122 @@
 | [**Oversteer**](https://github.com/berarma/oversteer) | A steering wheel manager | — | 1.1k | GPL-3.0 | `D` |
 | [**FreeOrion**](https://github.com/freeorion/freeorion) | Turn-based space empire and galactic conquest game | — | 1.1k | — | `D` |
 | [**The Honkers Railway Launcher**](https://github.com/an-anime-team/the-honkers-railway-launcher) | Play your favorite Honkai Railway game on Linux | — | 1.1k | GPL-3.0 | `D` |
-| [**Pocket Sync**](https://github.com/neil-morrison44/pocket-sync) | A GUI to do stuff with the Analogue Pocket | — | 990 | AGPL-3.0 | `D` |
-| [**Ownfoil**](https://github.com/a1ex4/ownfoil) | Nintendo Switch library manager, with automated management tasks (file identification and organization, missing updates/DLC), serving your library to multiple supported clients on your Switch, with shop customization… | — | 979 | AGPL-3.0 | `SH` |
-| [**crispy-doom**](https://github.com/fabiangreffrath/crispy-doom) | Limit-removing enhanced-resolution Doom source port based on Chocolate Doom | — | 978 | GPL-2.0 | `CLI` |
-| [**Gaseous Server**](https://github.com/gaseous-project/gaseous-server) | Game ROM manager with a built-in web-based emulator using multiple sources to identify and provide metadata. | — | 962 | AGPL-3.0 | `SH` |
-| [**Pandora Launcher**](https://github.com/Moulberry/PandoraLauncher) | A balanced, easy to use, and powerful modern Minecraft launcher | — | 959 | MIT | `D` |
-| [**Unnamed SDVX Clone**](https://github.com/Drewol/unnamed-sdvx-clone) | A game based on KShootMANIA & SDVX | — | 955 | MIT | `D` |
-| [**Rare**](https://github.com/RareDevs/Rare) | Games launcher for Epic Games Store | — | 946 | GPL-3.0 | `D` |
-| [**Calagopus**](https://github.com/calagopus/panel) | Modern game server management panel. Deploy, monitor, and manage Minecraft, Hytale, and other game servers with industry-leading performance. | — | 938 | MIT | `SH` |
-| [**fairy-stockfish**](https://github.com/fairy-stockfish/Fairy-Stockfish) | Strong open source chess variant engine (with largeboards support) | — | 938 | GPL-3.0 | `CLI` |
-| [**Wheel Wizard**](https://github.com/TeamWheelWizard/WheelWizard) | Mario Kart Wii Mod Manager & Retro Rewind Auto Updater | — | 930 | GPL-3.0 | `D` |
+| [**Pocket Sync**](https://github.com/neil-morrison44/pocket-sync) | A GUI to do stuff with the Analogue Pocket | — | 991 | AGPL-3.0 | `D` |
+| [**crispy-doom**](https://github.com/fabiangreffrath/crispy-doom) | Limit-removing enhanced-resolution Doom source port based on Chocolate Doom | — | 981 | GPL-2.0 | `CLI` |
+| [**Ownfoil**](https://github.com/a1ex4/ownfoil) | Nintendo Switch library manager, with automated management tasks (file identification and organization, missing updates/DLC), serving your library to multiple supported clients on your Switch, with shop customization… | — | 980 | AGPL-3.0 | `SH` |
+| [**Gaseous Server**](https://github.com/gaseous-project/gaseous-server) | Game ROM manager with a built-in web-based emulator using multiple sources to identify and provide metadata. | — | 963 | AGPL-3.0 | `SH` |
+| [**Pandora Launcher**](https://github.com/Moulberry/PandoraLauncher) | A balanced, easy to use, and powerful modern Minecraft launcher | — | 962 | MIT | `D` |
+| [**Unnamed SDVX Clone**](https://github.com/Drewol/unnamed-sdvx-clone) | A game based on KShootMANIA & SDVX | — | 959 | MIT | `D` |
+| [**Rare**](https://github.com/RareDevs/Rare) | Games launcher for Epic Games Store | — | 947 | GPL-3.0 | `D` |
+| [**Calagopus**](https://github.com/calagopus/panel) | Modern game server management panel. Deploy, monitor, and manage Minecraft, Hytale, and other game servers with industry-leading performance. | — | 946 | MIT | `SH` |
+| [**fairy-stockfish**](https://github.com/fairy-stockfish/Fairy-Stockfish) | Strong open source chess variant engine (with largeboards support) | — | 943 | GPL-3.0 | `CLI` |
+| [**Wheel Wizard**](https://github.com/TeamWheelWizard/WheelWizard) | Mario Kart Wii Mod Manager & Retro Rewind Auto Updater | — | 936 | GPL-3.0 | `D` |
 | [**lgogdownloader**](https://github.com/Sude-/lgogdownloader) | Unofficial downloader for GOG.com games | — | 929 | WTFPL | `CLI` |
-| [**Lancache**](https://github.com/lancachenet/monolithic) | LAN Party game caching made easy. | — | 914 | Other | `SH` |
-| [**Zero-K**](https://github.com/ZeroK-RTS/Zero-K) | Traditional real time strategy game on the Springrts engine, with a focus on player creativity through terrain manipulation, physics, and a large roster of unique units - all while being balanced to support competitive… | — | 889 | GPL-2.0 | `SH` |
-| [**DDraceNetwork**](https://github.com/ddnet/ddnet) | Cooperative platformer version of DDRace, a Teeworlds modification featuring unique cooperative gameplay. | — | 870 | Other | `SH` |
+| [**Lancache**](https://github.com/lancachenet/monolithic) | LAN Party game caching made easy. | — | 917 | Other | `SH` |
+| [**Zero-K**](https://github.com/ZeroK-RTS/Zero-K) | Traditional real time strategy game on the Springrts engine, with a focus on player creativity through terrain manipulation, physics, and a large roster of unique units - all while being balanced to support competitive… | — | 890 | GPL-2.0 | `SH` |
+| [**DDraceNetwork**](https://github.com/ddnet/ddnet) | Cooperative platformer version of DDRace, a Teeworlds modification featuring unique cooperative gameplay. | — | 869 | Other | `SH` |
 | [**Vinegar**](https://github.com/vinegarhq/vinegar) | Run Roblox Studio on Linux | — | 825 | GPL-3.0 | `D` |
 | [**Minesweeper - Antimine**](https://github.com/lucasnlm/antimine-android) | A puzzle game where you search for all hidden mines. | — | 815 | GPL-3.0 | `Mob` |
-| [**OpenJKDF2**](https://github.com/shinyquagsire23/OpenJKDF2) | A cross-platform reimplementation of “Jedi Knight™: Dark Forces II” | — | 798 | Other | `D` |
-| [**OpenOMSI**](https://github.com/openOMSI-org/openOMSI) | OMSI 2 compatible reimplementation | — | 792 | AGPL-3.0 | `D` |
-| [**Drop**](https://github.com/Drop-OSS/drop) | Game distribution platform, designed for distributing and sharing DRM-free games efficiently. | Steam, GameVault | 782 | — | `SH` |
-| [**IO Return to Castle Wolfenstein**](https://github.com/iortcw/iortcw) | Game engine for Return to Castle Wolfenstein | — | 776 | GPL-3.0 | `D` |
-| [**TinyWiiBackupManager**](https://github.com/mq1/TinyWiiBackupManager) | A tiny game backup and homebrew app manager for the Wii | — | 767 | GPL-3.0 | `D` |
-| [**LibreSudoku**](https://github.com/kaajjo/LibreSudoku) | Sudoku app for Android | — | 752 | GPL-3.0 | `Mob` |
+| [**OpenJKDF2**](https://github.com/shinyquagsire23/OpenJKDF2) | A cross-platform reimplementation of “Jedi Knight™: Dark Forces II” | — | 801 | Other | `D` |
+| [**OpenOMSI**](https://github.com/openOMSI-org/openOMSI) | OMSI 2 compatible reimplementation | — | 800 | AGPL-3.0 | `D` |
+| [**Drop**](https://github.com/Drop-OSS/drop) | Game distribution platform, designed for distributing and sharing DRM-free games efficiently. | Steam, GameVault | 783 | — | `SH` |
+| [**IO Return to Castle Wolfenstein**](https://github.com/iortcw/iortcw) | Game engine for Return to Castle Wolfenstein | — | 778 | GPL-3.0 | `D` |
+| [**TinyWiiBackupManager**](https://github.com/mq1/TinyWiiBackupManager) | A tiny game backup and homebrew app manager for the Wii | — | 770 | GPL-3.0 | `D` |
+| [**LibreSudoku**](https://github.com/kaajjo/LibreSudoku) | Sudoku app for Android | — | 755 | GPL-3.0 | `Mob` |
 | [**Simon Tatham's Puzzles**](https://github.com/chrisboyle/sgtpuzzles) | 40 single-player logic games | — | 750 | Other | `Mob` |
 | [**Jazz² Resurrection**](https://github.com/deathkiller/jazz2-native) | A re-implementation of Jazz Jackrabbit 2 | — | 739 | GPL-3.0 | `D` |
 | [**HyperRogue**](https://github.com/zenorogue/hyperrogue) | Top-down rogue-like adventure | — | 730 | GPL-2.0 | `Mob` |
-| [**Exult Ultima VII Engine**](https://github.com/exult/exult) | Cross-platform engine for the Ultima VII games | — | 715 | GPL-2.0 | `CLI` `D` |
+| [**Exult Ultima VII Engine**](https://github.com/exult/exult) | Cross-platform engine for the Ultima VII games | — | 716 | GPL-2.0 | `CLI` `D` |
 | [**Frogatto & Friends**](https://github.com/frogatto/frogatto) | An old-school 2D platform game | — | 713 | Other | `D` |
 | [**Stendhal Game**](https://github.com/arianne/stendhal) | A multiplayer adventure with classic 2D graphics | — | 713 | GPL-2.0 | `Mob` |
-| [**Posio**](https://github.com/abrenaut/posio) | Geography multiplayer game. | — | 703 | MIT | `SH` |
-| [**Sonic 3: A.I.R**](https://github.com/Eukaryot/sonic3air) | Fan-made remaster of Sonic 3&K | — | 696 | GPL-3.0 | `D` |
+| [**Posio**](https://github.com/abrenaut/posio) | Geography multiplayer game. | — | 704 | MIT | `SH` |
+| [**Sonic 3: A.I.R**](https://github.com/Eukaryot/sonic3air) | Fan-made remaster of Sonic 3&K | — | 698 | GPL-3.0 | `D` |
 | [**Oolite**](https://github.com/OoliteProject/oolite) | Open-world space opera | — | 685 | Other | `D` |
-| [**Porymap**](https://github.com/huderlem/porymap) | A map editor for the Pokémon generation 3 decompilation projects | — | 683 | LGPL-3.0 | `D` |
-| [**Scribble.rs**](https://github.com/scribble-rs/scribble.rs) | Web-based pictionary game. | — | 675 | BSD-3-Clause | `SH` |
-| [**IdTech4A++**](https://github.com/glKarin/com.n0n3m4.diii4a) | DOOM III/Quake 4/Prey(2006)/DOOM3 BFG/Other idTech/open-source game runtime envi | — | 674 | GPL-3.0 | `Mob` |
-| [**LinCity-NG**](https://github.com/lincity-ng/lincity-ng) | Plan and build a city | — | 656 | GPL-2.0 | `D` |
-| [**Vassal**](https://github.com/vassalengine/vassal) | Play boardgames, virtually | — | 654 | LGPL-2.1 | `D` |
+| [**Porymap**](https://github.com/huderlem/porymap) | A map editor for the Pokémon generation 3 decompilation projects | — | 685 | LGPL-3.0 | `D` |
+| [**IdTech4A++**](https://github.com/glKarin/com.n0n3m4.diii4a) | DOOM III/Quake 4/Prey(2006)/DOOM3 BFG/Other idTech/open-source game runtime envi | — | 677 | GPL-3.0 | `Mob` |
+| [**Scribble.rs**](https://github.com/scribble-rs/scribble.rs) | Web-based pictionary game. | — | 674 | BSD-3-Clause | `SH` |
+| [**LinCity-NG**](https://github.com/lincity-ng/lincity-ng) | Plan and build a city | — | 657 | GPL-2.0 | `D` |
+| [**Vassal**](https://github.com/vassalengine/vassal) | Play boardgames, virtually | — | 657 | LGPL-2.1 | `D` |
 | [**Adventure Editor**](https://github.com/bladecoder/bladecoder-adventure-engine) | Classic point and click adventure game engine and editor | — | 646 | Apache-2.0 | `D` |
-| [**TurboWarp**](https://github.com/TurboWarp/desktop) | Make games, animations, and stories | — | 644 | GPL-3.0 | `D` |
-| [**GeForce NOW Electron**](https://github.com/hmlendea/gfn-electron) | Unofficial GeForce NOW application written in Electron | — | 636 | GPL-3.0 | `D` |
-| [**Twintail Launcher**](https://github.com/TwintailTeam/TwintailLauncher) | Run anime games hassle free | — | 625 | GPL-3.0 | `D` |
-| [**PortProton**](https://github.com/Castro-Fidel/PortWINE) | Run Windows games on Linux easily | — | 624 | MIT | `D` |
+| [**TurboWarp**](https://github.com/TurboWarp/desktop) | Make games, animations, and stories | — | 646 | GPL-3.0 | `D` |
+| [**GeForce NOW Electron**](https://github.com/hmlendea/gfn-electron) | Unofficial GeForce NOW application written in Electron | — | 638 | GPL-3.0 | `D` |
+| [**Twintail Launcher**](https://github.com/TwintailTeam/TwintailLauncher) | Run anime games hassle free | — | 631 | GPL-3.0 | `D` |
+| [**PortProton**](https://github.com/Castro-Fidel/PortWINE) | Run Windows games on Linux easily | — | 625 | MIT | `D` |
 | [**OpenTyrian**](https://github.com/opentyrian/opentyrian) | An open-source port of the DOS shoot-em-up Tyrian. | — | 616 | GPL-2.0 | `CLI` `D` |
-| [**gambit**](https://github.com/gambitproject/gambit) | Software tools for game theory | — | 606 | GPL-2.0 | `CLI` |
-| [**PySolFC**](https://github.com/shlomif/PySolFC) | Solitaire game compilation | — | 575 | GPL-3.0 | `D` `Mob` |
-| [**ZQuest Classic**](https://github.com/ZQuestClassic/ZQuestClassic) | Make and play adventure games | — | 573 | GPL-3.0 | `D` |
+| [**gambit**](https://github.com/gambitproject/gambit) | Software tools for game theory | — | 608 | GPL-2.0 | `CLI` |
+| [**PySolFC**](https://github.com/shlomif/PySolFC) | Solitaire game compilation | — | 576 | GPL-3.0 | `D` `Mob` |
+| [**ZQuest Classic**](https://github.com/ZQuestClassic/ZQuestClassic) | Make and play adventure games | — | 574 | GPL-3.0 | `D` |
 | [**pachi**](https://github.com/pasky/pachi) | Software for the Board Game of Go/Weiqi/Baduk | — | 562 | GPL-2.0 | `CLI` |
-| [**Idle Fantasy**](https://github.com/tristinbaker/IdleFantasy) | Idle RPG: train skills, fight dungeons, craft gear. No ads, no accounts. | — | 554 | GPL-3.0 | `Mob` |
-| [**Red Eclipse 2**](https://github.com/redeclipse/base) | Arena first-person shooter similar to Unreal Tournament. | — | 546 | — | `D` `SH` |
+| [**Idle Fantasy**](https://github.com/tristinbaker/IdleFantasy) | Idle RPG: train skills, fight dungeons, craft gear. No ads, no accounts. | — | 555 | GPL-3.0 | `Mob` |
+| [**Red Eclipse 2**](https://github.com/redeclipse/base) | Arena first-person shooter similar to Unreal Tournament. | — | 548 | — | `D` `SH` |
 | [**Akhenaten**](https://github.com/dalerank/Akhenaten) | Open-source engine for Pharaoh (1999) | — | 541 | AGPL-3.0 | `D` |
-| [**Tilemap Studio**](https://github.com/Rangi42/tilemap-studio) | A tilemap editor for Game Boy, Color, Advance, DS, and SNES projects | — | 540 | Other | `D` |
-| [**Chess**](https://github.com/jcarolus/android-chess) | Chess program and FICS client | — | 535 | MIT | `Mob` |
-| [**dsda-doom**](https://github.com/dsda-org/dsda-doom) | Fork of prboom+ with a focus on speedrunning | — | 533 | — | `CLI` |
+| [**Tilemap Studio**](https://github.com/Rangi42/tilemap-studio) | A tilemap editor for Game Boy, Color, Advance, DS, and SNES projects | — | 541 | Other | `D` |
+| [**Chess**](https://github.com/jcarolus/android-chess) | Chess program and FICS client | — | 539 | MIT | `Mob` |
+| [**dsda-doom**](https://github.com/dsda-org/dsda-doom) | Fork of prboom+ with a focus on speedrunning | — | 532 | — | `CLI` |
+| [**Epic Asset Manager**](https://github.com/AchetaGames/Epic-Asset-Manager) | Manage your Epic assets | — | 531 | MIT | `D` |
 | [**SGDBoop**](https://github.com/SteamGridDB/SGDBoop) | Apply SteamGridDB assets to Steam | — | 531 | Zlib | `D` |
-| [**Epic Asset Manager**](https://github.com/AchetaGames/Epic-Asset-Manager) | Manage your Epic assets | — | 530 | MIT | `D` |
 | [**Suroi**](https://github.com/HasangerGames/suroi) | 2D battle royale game inspired by surviv.io. | — | 521 | GPL-3.0 | `SH` |
-| [**Bugdom**](https://github.com/jorio/Bugdom) | Save Bugdom from Thorax's evil Fire Ants | — | 517 | Other | `D` |
-| [**OpenOMF**](https://github.com/omf2097/openomf) | Remake of One Must Fall 2097 | — | 510 | MIT | `D` |
-| [**auto-mcs**](https://github.com/macarooni-man/auto-mcs) | Cross-platform Minecraft server manager. | — | 508 | GPL-3.0 | `SH` |
-| [**Firefly Luciferin**](https://github.com/sblantipodi/firefly_luciferin) | Ambient lighting software | — | 495 | GPL-3.0 | `D` |
+| [**Bugdom**](https://github.com/jorio/Bugdom) | Save Bugdom from Thorax's evil Fire Ants | — | 518 | Other | `D` |
+| [**auto-mcs**](https://github.com/macarooni-man/auto-mcs) | Cross-platform Minecraft server manager. | — | 511 | GPL-3.0 | `SH` |
+| [**OpenOMF**](https://github.com/omf2097/openomf) | Remake of One Must Fall 2097 | — | 511 | MIT | `D` |
+| [**Firefly Luciferin**](https://github.com/sblantipodi/firefly_luciferin) | Ambient lighting software | — | 497 | GPL-3.0 | `D` |
 | [**Open Surge: retro game engine**](https://github.com/alemart/opensurge) | A retro game engine with a fun platformer inspired by 16-bit Sonic games. | — | 489 | GPL-3.0 | `Mob` |
-| [**Nanosaur**](https://github.com/jorio/Nanosaur) | Send dinosaur eggs to the future before a meteor hits the Earth! | — | 478 | Other | `D` |
-| [**Vector Pinball**](https://github.com/dozingcat/Vector-Pinball) | Pinball game | — | 478 | GPL-3.0 | `Mob` |
-| [**Freeminer**](https://github.com/freeminer/freeminer) | Voxel-based multiplayer game platform | — | 477 | Other | `Mob` |
+| [**Nanosaur**](https://github.com/jorio/Nanosaur) | Send dinosaur eggs to the future before a meteor hits the Earth! | — | 479 | Other | `D` |
+| [**Vector Pinball**](https://github.com/dozingcat/Vector-Pinball) | Pinball game | — | 479 | GPL-3.0 | `Mob` |
+| [**Freeminer**](https://github.com/freeminer/freeminer) | Voxel-based multiplayer game platform | — | 476 | Other | `Mob` |
 | [**Pixel Wheels**](https://github.com/agateau/pixelwheels) | A top-down retro racing game | — | 461 | Other | `Mob` |
+| [**Mocktail**](https://github.com/komaruworld/mocktail) | Play Roblox on Linux | — | 460 | Apache-2.0 | `D` |
 | [**git-game**](https://github.com/jsomers/git-game) | Game for git to guess who made which commit | — | 458 | MIT | `CLI` |
-| [**Mocktail**](https://github.com/komaruworld/mocktail) | Play Roblox on Linux | — | 455 | Apache-2.0 | `D` |
-| [**Neverball**](https://github.com/Neverball/neverball) | Deftly Guide a Rolling Ball through Many Slick 3D Levels | — | 454 | Other | `D` |
-| [**DroidFish**](https://github.com/peterosterlund2/droidfish) | Chess program | — | 453 | GPL-3.0 | `Mob` |
+| [**DroidFish**](https://github.com/peterosterlund2/droidfish) | Chess program | — | 456 | GPL-3.0 | `Mob` |
+| [**Neverball**](https://github.com/Neverball/neverball) | Deftly Guide a Rolling Ball through Many Slick 3D Levels | — | 456 | Other | `D` |
 | [**Gargoyle**](https://github.com/garglk/garglk) | An Interactive Fiction Player | — | 440 | Other | `D` |
-| [**Boxflat**](https://github.com/Lawstorant/boxflat) | Configure Moza Racing hardware | — | 437 | GPL-3.0 | `D` |
-| [**Principia**](https://github.com/Bithack/principia) | Physics-based sandbox building game | — | 433 | Other | `Mob` |
-| [**TheXTech**](https://github.com/TheXTech/TheXTech) | 2D-platformer game engine | — | 431 | GPL-3.0 | `Mob` |
+| [**Boxflat**](https://github.com/Lawstorant/boxflat) | Configure Moza Racing hardware | — | 439 | GPL-3.0 | `D` |
+| [**Principia**](https://github.com/Bithack/principia) | Physics-based sandbox building game | — | 434 | Other | `Mob` |
+| [**TheXTech**](https://github.com/TheXTech/TheXTech) | 2D-platformer game engine | — | 432 | GPL-3.0 | `Mob` |
 | [**Mr Rescue**](https://github.com/SimonLarsen/mrrescue) | Arcade-style fire fighting game | — | 430 | Other | `D` |
-| [**AdwSteamGtk**](https://github.com/Foldex/AdwSteamGtk) | Give Steam the Adwaita treatment | — | 424 | GPL-3.0 | `D` |
+| [**AdwSteamGtk**](https://github.com/Foldex/AdwSteamGtk) | Give Steam the Adwaita treatment | — | 426 | GPL-3.0 | `D` |
+| [**EzQuake**](https://github.com/QW-Group/ezquake-source) | A modern QuakeWorld client focused on competitive online play | — | 425 | GPL-2.0 | `D` |
 | [**Doom Runner**](https://github.com/Youda008/DoomRunner) | Preset-oriented graphical launcher of various ported Doom engines (an alternative to ZDL) | — | 424 | GPL-3.0 | `D` |
-| [**EzQuake**](https://github.com/QW-Group/ezquake-source) | A modern QuakeWorld client focused on competitive online play | — | 424 | GPL-2.0 | `D` |
-| [**OpenBVE**](https://github.com/leezer3/OpenBVE) | Free train simulator | — | 390 | — | `D` |
-| [**SourceBans++**](https://github.com/sbpp/sourcebans-pp) | Admin, ban, and communication management system for games running on the Source engine. | — | 379 | Other | `SH` |
+| [**OpenBVE**](https://github.com/leezer3/OpenBVE) | Free train simulator | — | 391 | — | `D` |
+| [**SourceBans++**](https://github.com/sbpp/sourcebans-pp) | Admin, ban, and communication management system for games running on the Source engine. | — | 380 | Other | `SH` |
+| [**PKVault**](https://github.com/Chnapy/PKVault) | Centralized Pokémon storage management & Pokedex app. | Pokémon Home | 379 | Other | `D` `SH` |
 | [**nudoku**](https://github.com/jubalh/nudoku) | Ncurses based sudoku game | — | 376 | GPL-3.0 | `CLI` |
-| [**PKVault**](https://github.com/Chnapy/PKVault) | Centralized Pokémon storage management & Pokedex app. | Pokémon Home | 376 | Other | `D` `SH` |
-| [**2048 Open Fun Game**](https://github.com/andstatus/game2048) | 2048 game with AI, Replay, History and other fun features, Open Source, no ads | — | 365 | Apache-2.0 | `Mob` |
+| [**2048 Open Fun Game**](https://github.com/andstatus/game2048) | 2048 game with AI, Replay, History and other fun features, Open Source, no ads | — | 366 | Apache-2.0 | `Mob` |
 | [**curseofwar**](https://github.com/a-nikolaev/curseofwar) | Fast-paced action strategy game | — | 365 | GPL-3.0 | `CLI` |
 | [**MegaMek**](https://github.com/MegaMek/megamek) | TableTop BattleTech on your computer | — | 364 | Other | `D` |
 | [**tty-solitaire**](https://github.com/mpereira/tty-solitaire) | Ncurses-based klondike solitaire game | — | 363 | MIT | `CLI` |
-| [**Braincup - Brain Training**](https://github.com/SimonSchubert/Braincup) | Train your focus, memory and math skills. | — | 358 | Apache-2.0 | `Mob` |
+| [**Braincup - Brain Training**](https://github.com/SimonSchubert/Braincup) | Train your focus, memory and math skills. | — | 359 | Apache-2.0 | `Mob` |
+| [**Quetoo**](https://github.com/jdolan/quetoo) | A free first person shooter for Mac, PC and Linux | — | 352 | — | `D` |
 | [**Destination Sol**](https://github.com/MovingBlocks/DestinationSol) | 2D space arcade/RPG with seamless open world & planets | — | 351 | Apache-2.0 | `Mob` |
-| [**Quetoo**](https://github.com/jdolan/quetoo) | A free first person shooter for Mac, PC and Linux | — | 350 | — | `D` |
+| [**XStreamingDesktop**](https://github.com/Geocld/XStreamingDesktop) | XStreaming: Lets you stream Xbox games to your device, supporting Xbox streaming and Xbox Cloud Gaming (XCloud). | — | 349 | MIT | `D` |
 | [**Cortex Command Community Project**](https://github.com/cortex-command-community/Cortex-Command-Community-Project) | 2D shooter/RTS with fully destructible terrain | — | 348 | AGPL-3.0 | `D` |
-| [**Sleepy Launcher**](https://github.com/an-anime-team/sleepy-launcher) | Play Zenless Zone Zero on Linux | — | 344 | GPL-3.0 | `D` |
+| [**Sleepy Launcher**](https://github.com/an-anime-team/sleepy-launcher) | Play Zenless Zone Zero on Linux | — | 346 | GPL-3.0 | `D` |
 | [**Dust Racing 2D**](https://github.com/juzzlin/DustRacing2D) | Traditional top-down car racing game including a level editor | — | 343 | GPL-3.0 | `D` |
+| [**Lexica**](https://github.com/lexica/lexica) | Find as many words as possible on a grid of random letters within a time limit | — | 342 | — | `Mob` |
 | [**Sandbox**](https://github.com/JMS55/sandbox) | A sand simulation game | — | 342 | AGPL-3.0 | `D` |
-| [**XStreamingDesktop**](https://github.com/Geocld/XStreamingDesktop) | XStreaming: Lets you stream Xbox games to your device, supporting Xbox streaming and Xbox Cloud Gaming (XCloud). | — | 342 | MIT | `D` |
-| [**Lexica**](https://github.com/lexica/lexica) | Find as many words as possible on a grid of random letters within a time limit | — | 341 | — | `Mob` |
 | [**woof-doom**](https://github.com/fabiangreffrath/woof) | Woof! is a continuation of the Boom/MBF bloodline of Doom source ports | — | 341 | GPL-2.0 | `CLI` |
 | [**BZFlag**](https://github.com/BZFlag-Dev/bzflag) | A 3D first person tank battle game | — | 335 | Other | `D` |
 | [**bastet**](https://github.com/fph/bastet) | Bastard Tetris | — | 322 | GPL-3.0 | `CLI` |
 | [**nbsdgames**](https://github.com/abakh/nbsdgames) | Text-based modern games | — | 318 | Other | `CLI` |
-| [**Odamex**](https://github.com/odamex/odamex) | Fast, faithful Classic DOOM action — solo or online | — | 309 | GPL-2.0 | `D` |
-| [**AAAAXY**](https://github.com/divVerent/aaaaxy) | Impossible spaces puzzle platformer | — | 306 | Apache-2.0 | `D` `Mob` |
+| [**Odamex**](https://github.com/odamex/odamex) | Fast, faithful Classic DOOM action — solo or online | — | 308 | GPL-2.0 | `D` |
+| [**AAAAXY**](https://github.com/divVerent/aaaaxy) | Impossible spaces puzzle platformer | — | 307 | Apache-2.0 | `D` `Mob` |
 | [**OpenLieroX**](https://github.com/openlierox/openlierox) | Sidescrolling shooter where you control worms armed with a range of weapons | — | 306 | Other | `D` |
 | [**AstroMenace**](https://github.com/viewizard/astromenace) | Hardcore 3D space scroll-shooter with spaceship upgrade possibilities | — | 300 | Other | `D` |
 | [**GeForce Infinity**](https://github.com/AstralVixen/GeForce-Infinity) | Next-gen GeForce NOW application | — | 296 | MIT | `D` |
-| [**Puzzle Games**](https://github.com/sidhant947/puzzle) | 300+ minimalist brain games. Challenge your logic, memory & attention in game | — | 290 | GPL-3.0 | `Mob` |
+| [**Puzzle Games**](https://github.com/sidhant947/puzzle) | 300+ minimalist brain games. Challenge your logic, memory & attention in game | — | 293 | GPL-3.0 | `Mob` |
+| [**Chogan**](https://github.com/choganhq/chogan) | Offline games: chess, sudoku, solitaire, pool, air hockey and more. No ads. | — | 289 | MIT | `Mob` |
 | [**vitetris**](https://github.com/vicgeralds/vitetris) | Terminal-based Tetris clone | — | 289 | BSD-2-Clause | `CLI` |
 | [**Wolfenstein: Blade of Agony**](https://github.com/Realm667/WolfenDoom) | Story-driven FPS inspired by WWII shooters from the 90's and early 2000's | — | 277 | — | `D` |
-| [**Chogan**](https://github.com/choganhq/chogan) | Offline games: chess, sudoku, solitaire, pool, air hockey and more. No ads. | — | 276 | MIT | `Mob` |
 | [**Freeciv21**](https://github.com/longturn/freeciv21) | Develop your civilization from humble roots to a global empire | — | 276 | GPL-3.0 | `D` |
+| [**The Unofficial Homestuck Collection**](https://github.com/GiovanH/unofficial-homestuck-collection) | Offline collection of Homestuck and its related works | — | 270 | GPL-3.0 | `D` |
 | [**Doom BFA**](https://github.com/maddecoder/Classic-RBDOOM-3-BFG) | Doom BFA is a Doom 3 BFG GPL source port | — | 269 | GPL-3.0 | `D` |
-| [**The Unofficial Homestuck Collection**](https://github.com/GiovanH/unofficial-homestuck-collection) | Offline collection of Homestuck and its related works | — | 269 | GPL-3.0 | `D` |
+| [**Gobandroid**](https://github.com/ligi/gobandroid) | Ancient Go game | — | 254 | — | `Mob` |
 | [**Polished Map++**](https://github.com/Rangi42/polished-map) | Edit pokecrystal maps and tilesets | — | 253 | Other | `D` |
-| [**Gobandroid**](https://github.com/ligi/gobandroid) | Ancient Go game | — | 252 | — | `Mob` |
 | [**EasyWI**](https://github.com/easy-wi/developer) | Web-interface that allows you to manage server daemons like gameservers. In addition it provides you with a CMS which includes a fully automated game- and voiceserver lending service. | — | 246 | GPL-3.0 | `SH` |
-| [**Anuto TD**](https://github.com/mjaun/android-anuto) | Another Ugly Tower Defense | — | 244 | GPL-2.0 | `Mob` |
+| [**Anuto TD**](https://github.com/mjaun/android-anuto) | Another Ugly Tower Defense | — | 245 | GPL-2.0 | `Mob` |
+| [**XIVLauncher**](https://github.com/goatcorp/XIVLauncher.Core) | Custom 3rd-party launcher for a critically acclaimed MMO | — | 241 | GPL-3.0 | `D` |
 | [**Super Retro Mega Wars**](https://github.com/retrowars/retrowars) | Play retro games against each other in any combination. | — | 240 | GPL-3.0 | `Mob` |
 | [**Race into Space**](https://github.com/raceintospace/raceintospace) | A game to relive the 1960s Space Race | — | 239 | GPL-2.0 | `D` |
-| [**XIVLauncher**](https://github.com/goatcorp/XIVLauncher.Core) | Custom 3rd-party launcher for a critically acclaimed MMO | — | 239 | GPL-3.0 | `D` |
 | [**piqueserver**](https://github.com/piqueserver/piqueserver) | Server for openspades, the first-person shooter in a destructible voxel world. | — | 238 | GPL-3.0 | `SH` |
 | [**nsnake**](https://github.com/alexdantas/nSnake) | Classic snake game with textual interface | — | 229 | GPL-3.0 | `CLI` |
 | [**Randomix - Decision Maker**](https://github.com/m-i-n-a-r/randomix) | An app to randomly choose between numbers, answers, options. 🃏 | — | 222 | MIT | `Mob` |
@@ -229,17 +229,17 @@
 | [**Blobby Volley 2**](https://github.com/danielknobe/blobbyvolley2) | The head-to-head multiplayer volley-ball game | — | 215 | GPL-2.0 | `D` |
 | [**Gauguin**](https://github.com/meikpiep/gauguin) | A Sudoku-like logic game | — | 215 | GPL-3.0 | `Mob` |
 | [**Chip Defense**](https://github.com/ochadenas/cpudefense) | A tower defense game with a microprocessor theme | — | 212 | MIT | `Mob` |
-| [**Threadbare**](https://github.com/endlessm/threadbare) | Rebuild an unraveling world | — | 210 | MPL-2.0 | `D` |
+| [**Threadbare**](https://github.com/endlessm/threadbare) | Rebuild an unraveling world | — | 211 | MPL-2.0 | `D` |
 | [**Sudoku (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-sudoku) | (SECUSO) Privacy Friendly Sudoku without permissions or advertising | — | 208 | GPL-3.0 | `Mob` |
 | [**Honkers Launcher**](https://github.com/an-anime-team/honkers-launcher) | Play your favorite Third Impact game on Linux | — | 206 | GPL-3.0 | `D` |
 | [**Mill**](https://github.com/calcitem/Sanmill) | A Mill Game which supports many rule variants, written in Flutter | — | 205 | AGPL-3.0 | `Mob` |
+| [**ChessX**](https://github.com/Isarhamster/chessx) | Free Chess Database | — | 204 | GPL-2.0 | `D` |
 | [**Hedge Mod Manager**](https://github.com/hedge-dev/HedgeModManager) | Manage mods for Sonic games | — | 204 | MIT | `D` |
-| [**ChessX**](https://github.com/Isarhamster/chessx) | Free Chess Database | — | 203 | GPL-2.0 | `D` |
 | [**JEveAssets**](https://github.com/GoldenGnu/jeveassets) | An out-of-game asset manager for Eve-Online | — | 198 | GPL-2.0 | `D` |
 | [**SeriousSamClassic**](https://github.com/tx00100xt/SeriousSamClassic) | Open source first person shooter | — | 197 | GPL-2.0 | `D` |
 | [**Eternal Lands**](https://github.com/raduprv/Eternal-Lands) | A free to play, graphical MMORPG | — | 186 | Other | `D` |
-| [**Olympus**](https://github.com/EverestAPI/Olympus) | Cross-platform Celeste Mod Manager | — | 186 | MIT | `D` |
 | [**Otto Matic**](https://github.com/jorio/OttoMatic) | Save the Earth from the clutches of the Giant Brain from Planet X | — | 186 | Other | `D` |
+| [**Olympus**](https://github.com/EverestAPI/Olympus) | Cross-platform Celeste Mod Manager | — | 185 | MIT | `D` |
 | [**Strongbox**](https://github.com/ogri-la/strongbox) | Addon manager for World of Warcraft | — | 184 | AGPL-3.0 | `D` |
 | [**yetris**](https://github.com/alexdantas/yetris) | Customizable Tetris for the terminal | — | 184 | GPL-3.0 | `CLI` |
 | [**Cro-Mag Rally**](https://github.com/jorio/CroMagRally) | The wildest racing game since man invented the wheel! | — | 179 | Other | `D` |
@@ -247,131 +247,133 @@
 | [**Form-N-Fun**](https://github.com/Rohithkvsp/Form-N-Fun) | Draw a custom maze on paper and play it on your device using the accelerometer | — | 176 | MIT | `Mob` |
 | [**enigma**](https://github.com/Enigma-Game/Enigma) | Puzzle game inspired by Oxyd and Rock'n'Roll | — | 174 | GPL-2.0 | `CLI` |
 | [**Nomm**](https://github.com/nomm-team/nomm-app) | Modern Linux-First Mod Manager | — | 168 | GPL-3.0 | `D` |
+| [**Astro Loop**](https://github.com/PubDeer/astro-loop) | Open-source roguelike shooter. Simple to play, no ads, no tracking, offline. | — | 167 | GPL-3.0 | `Mob` |
 | [**Chooser**](https://github.com/UrAvgCode/Chooser) | Select random fingers on the screen | — | 166 | GPL-3.0 | `Mob` |
 | [**X-Moto**](https://github.com/xmoto/xmoto) | 2D motocross platform game | — | 166 | GPL-2.0 | `D` |
-| [**Astro Loop**](https://github.com/PubDeer/astro-loop) | Open-source roguelike shooter. Simple to play, no ads, no tracking, offline. | — | 165 | GPL-3.0 | `Mob` |
 | [**SeriousSamClassic-VK**](https://github.com/tx00100xt/SeriousSamClassic-VK) | Open source first person shooter | — | 165 | GPL-2.0 | `D` |
 | [**Ricochlime**](https://github.com/adil192/ricochlime) | Satisfying monster shooter | — | 164 | AGPL-3.0 | `D` `Mob` |
+| [**Vermouth**](https://github.com/dekomote/vermouth) | Launch Windows games on KDE | — | 163 | MIT | `D` |
 | [**Outer Wilds Mod Manager**](https://github.com/ow-mods/ow-mod-man) | Install and run Outer Wilds mods | — | 161 | GPL-3.0 | `D` |
-| [**Vermouth**](https://github.com/dekomote/vermouth) | Launch Windows games on KDE | — | 161 | MIT | `D` |
 | [**Andor's Trail**](https://github.com/AndorsTrailRelease/andors-trail) | Quest-driven RPG | — | 158 | — | `Mob` |
 | [**Warmux**](https://github.com/yeKcim/warmux) | A 2D game where funny characters launch funny weapons | — | 153 | GPL-2.0 | `D` |
-| [**Black Chocobo**](https://github.com/sithlord48/blackchocobo) | Save editor for Final Fantasy VII | — | 150 | GPL-3.0 | `D` |
+| [**Black Chocobo**](https://github.com/sithlord48/blackchocobo) | Save editor for Final Fantasy VII | — | 151 | GPL-3.0 | `D` |
 | [**Gameeky**](https://github.com/tchx84/gameeky) | Play, create and learn | — | 145 | GPL-3.0 | `D` |
 | [**The Legend of Edgar**](https://github.com/riksweeney/edgar) | 2D Adventure Platform Game | — | 145 | — | `D` |
 | [**TowerJumper**](https://github.com/Dariasteam/TowerJumper) | Casual ability game | — | 143 | GPL-3.0 | `Mob` |
-| [**GameAP**](https://github.com/gameap/gameap) | Game Administration Panel for managing game servers on Linux and Windows. | — | 139 | MIT | `SH` |
+| [**GameAP**](https://github.com/gameap/gameap) | Game Administration Panel for managing game servers on Linux and Windows. | — | 141 | MIT | `SH` |
 | [**MagicSetEditor**](https://github.com/twanvl/MagicSetEditor2) | A program used to make custom cards | — | 136 | Other | `D` |
 | [**FTB Electron App**](https://github.com/FTBTeam/FTB-App) | Explore and manage FTB modpacks! | — | 130 | LGPL-2.1 | `D` |
-| [**Not Tetris 2**](https://github.com/Stabyourself/nottetris2) | Physics-based Tetris | — | 128 | MIT | `D` |
+| [**Not Tetris 2**](https://github.com/Stabyourself/nottetris2) | Physics-based Tetris | — | 129 | MIT | `D` |
 | [**Controlloid**](https://github.com/experiment322/controlloid-client) | Turn your phone into a real game controller for PCs | — | 126 | GPL-3.0 | `Mob` |
 | [**Feudal Tactics**](https://github.com/Sesu8642/FeudalTactics) | Strategy game with countless unique and challenging levels. | — | 125 | GPL-3.0 | `D` `Mob` |
+| [**Arrow Escape: Infinite Puzzle**](https://github.com/sidhant947/ArrowEscape) | Minimalist arrow puzzle game with infinite levels, zero ads, and total privacy | — | 124 | GPL-3.0 | `Mob` |
 | [**Sopwith**](https://github.com/fragglet/sdl-sopwith) | Classic biplane shoot-'em up | — | 122 | GPL-2.0 | `D` |
 | [**Cuberite**](https://github.com/cuberite/android) | A lightweight, fast and extensible game server for Minecraft Java Edition | — | 119 | Apache-2.0 | `Mob` |
-| [**Arrow Escape: Infinite Puzzle**](https://github.com/sidhant947/ArrowEscape) | Minimalist arrow puzzle game with infinite levels, zero ads, and total privacy | — | 118 | GPL-3.0 | `Mob` |
+| [**Stud**](https://github.com/Studstrap/Stud) | Play and create games on Roblox | — | 117 | AGPL-3.0 | `D` |
+| [**The Ur-Quan Masters HD MegaMod**](https://github.com/JHGuitarFreak/UQM-MegaMod) | A standalone Mod for The Ur-Quan Masters | — | 114 | GPL-2.0 | `D` |
 | [**Blokish**](https://github.com/scoutant/blokish) | Board game | — | 112 | GPL-3.0 | `Mob` |
-| [**The Ur-Quan Masters HD MegaMod**](https://github.com/JHGuitarFreak/UQM-MegaMod) | A standalone Mod for The Ur-Quan Masters | — | 112 | GPL-2.0 | `D` |
 | [**L'Abbaye des morts**](https://github.com/nevat/abbayedesmorts-gpl) | An obsolete video game for a dark passage of history | — | 110 | GPL-3.0 | `D` |
 | [**Nanosaur 2: Hatchling**](https://github.com/jorio/Nanosaur2) | Fly a pterodactyl who’s loaded with hi-tech weaponry | — | 109 | Other | `D` |
 | [**Dooz**](https://github.com/yamin8000/Dooz) | A Tic-Tac-Tao clone, a simple pen-and-paper game | — | 107 | GPL-3.0 | `Mob` |
-| [**Stud**](https://github.com/Studstrap/Stud) | Play and create games on Roblox | — | 107 | AGPL-3.0 | `D` |
-| [**HyperPlay**](https://github.com/HyperPlay-Gaming/hyperplay-desktop-client) | Play Windows and Linux Games | — | 106 | GPL-3.0 | `D` |
+| [**HyperPlay**](https://github.com/HyperPlay-Gaming/hyperplay-desktop-client) | Play Windows and Linux Games | — | 107 | GPL-3.0 | `D` |
 | [**Tremulous**](https://github.com/GrangerHub/tremulous) | Aliens vs Humans, First Person Shooter game with elements of Real Time Strategy | — | 106 | Other | `D` |
 | [**ReGeX**](https://github.com/phikal/ReGeX) | A regular expression matching game | — | 105 | GPL-3.0 | `Mob` |
 | [**Flowit — Block Puzzle**](https://github.com/Flowit-Game/Flowit) | Fill all boxes with the color of their border | — | 104 | GPL-3.0 | `Mob` |
 | [**Near Infinity**](https://github.com/NearInfinityBrowser/NearInfinity) | Infinity Engine Resource Editor | — | 104 | LGPL-2.1 | `D` |
-| [**Pylux**](https://github.com/ForWard-Technologies-LLC/Pylux) | Free and Open Source Remote Play Client | — | 102 | AGPL-3.0 | `D` |
+| [**Pylux**](https://github.com/ForWard-Technologies-LLC/Pylux) | Free and Open Source Remote Play Client | — | 103 | AGPL-3.0 | `D` |
 | [**LibreMines**](https://github.com/Bollos00/LibreMines) | A Free/Libre and Open Source Software Qt based Minesweeper game | — | 100 | GPL-3.0 | `D` |
+| [**Water Sort**](https://github.com/sidhant947/water-sort) | Relaxing color-sorting puzzle. Infinite levels. Zero tracking. No ads. | — | 99 | GPL-3.0 | `Mob` |
 | [**SUD💜KU**](https://github.com/TheSunCat/Sudoku) | A sleek and customizable Sudoku game | — | 98 | GPL-3.0 | `Mob` |
-| [**Water Sort**](https://github.com/sidhant947/water-sort) | Relaxing color-sorting puzzle. Infinite levels. Zero tracking. No ads. | — | 98 | GPL-3.0 | `Mob` |
 | [**Aerofoil**](https://github.com/elasota/Aerofoil) | A modern cross-platform port of Glider PRO, the classic Macintosh paper airplane game | — | 97 | GPL-2.0 | `D` |
-| [**Hydra Castle Labyrinth**](https://github.com/ptitSeb/hydracastlelabyrinth) | A modern Linux port of the "metroidvania" game Hydra Castle Labyrinth | — | 97 | GPL-2.0 | `D` |
+| [**Hydra Castle Labyrinth**](https://github.com/ptitSeb/hydracastlelabyrinth) | A modern Linux port of the "metroidvania" game Hydra Castle Labyrinth | — | 96 | GPL-2.0 | `D` |
 | [**FaFa Runner**](https://github.com/fafarunner/fafarunner) | Enjoy smooth gameplay, stunning graphics, and endless fun | — | 95 | MIT | `D` `Mob` |
 | [**BlockDrop: Block Puzzle**](https://github.com/brandonp2412/BlockDrop) | Free and open source block-stacking puzzle game. Arrange falling shapes to clear | — | 94 | MIT | `Mob` |
 | [**Naikari: Eye of Chaos**](https://github.com/naikari/naikari) | 2-D freeform space mystery game | — | 94 | Other | `D` |
 | [**Pekka Kana 2**](https://github.com/danilolc/pk2) | A jump'n'run game - bring the rooster to the exit | — | 94 | MIT | `Mob` |
 | [**Dragengine IGDE**](https://github.com/LordOfDragons/dragengine) | Edit Drag[en]gine game projects. | — | 93 | MIT | `D` |
 | [**Bim!**](https://github.com/j-jorge/bim) | An online multiplayer mobile game of the last man standing genre | — | 91 | AGPL-3.0 | `Mob` |
+| [**Vice**](https://github.com/mmp/vice) | Air Traffic Control Simulator | — | 90 | GPL-3.0 | `D` |
 | [**Warble**](https://github.com/avojak/warble) | The word-guessing game | — | 90 | GPL-3.0 | `D` |
 | [**Freebloks**](https://github.com/shlusiak/Freebloks-Android) | Strategy board game similar to the famous board game Blokus | — | 89 | GPL-2.0 | `Mob` |
 | [**Hurrican**](https://github.com/HurricanGame/Hurrican) | Freeware jump and shoot game created by Poke53280 | — | 86 | — | `D` |
 | [**Tessel – A tile game**](https://github.com/gvtulder/tessel) | Place tiles with matching colors to make shapes and fill the board. | — | 86 | GPL-3.0 | `Mob` |
-| [**Vice**](https://github.com/mmp/vice) | Air Traffic Control Simulator | — | 86 | GPL-3.0 | `D` |
 | [**Beat Feet**](https://github.com/beat-feet/beat-feet) | Jump through cities generated to the beat of the music. | — | 85 | GPL-3.0 | `Mob` |
 | [**Everest**](https://github.com/mwageringel/everest) | Mathematical puzzle game | — | 85 | GPL-3.0 | `Mob` |
 | [**AntWare**](https://github.com/YamanQD/AntWare) | An FPS game. | — | 83 | GPL-3.0 | `D` |
-| [**Cube Run**](https://github.com/Eve-146T/cube-run) | Dodge, jump and slam through a neon 3-lane gauntlet. One-thumb 3D runner. | — | 82 | GPL-3.0 | `Mob` |
+| [**Cube Run**](https://github.com/Eve-146T/cube-run) | Dodge, jump and slam through a neon 3-lane gauntlet. One-thumb 3D runner. | — | 83 | GPL-3.0 | `Mob` |
 | [**Makou Reactor**](https://github.com/myst6re/makoureactor) | A Field Editor for Final Fantasy VII | — | 82 | GPL-3.0 | `D` |
 | [**RRootage**](https://github.com/abagames/rrootage) | Defeat autocreated huge battleships | — | 82 | Other | `D` |
+| [**PeaSyo4Desk**](https://github.com/Geocld/PeaSyo4Desk) | PeaSyo4Desk: A simple desktop application for Playstation remote play. | — | 78 | AGPL-3.0 | `D` |
 | [**PianOli**](https://github.com/nicolasbrailo/PianOli) | Baby game to keep your device safe from random baby-taps | — | 78 | GPL-3.0 | `Mob` |
 | [**Bugdom 2**](https://github.com/jorio/Bugdom2) | Track down the Bully Bee and get your knapsack back! | — | 76 | Other | `D` |
 | [**PlayHex**](https://github.com/playhex/playhex) | Play Hex board game online | — | 75 | AGPL-3.0 | `Mob` |
-| [**PeaSyo4Desk**](https://github.com/Geocld/PeaSyo4Desk) | PeaSyo4Desk: A simple desktop application for Playstation remote play. | — | 73 | AGPL-3.0 | `D` |
-| [**Q3Rally**](https://github.com/Q3Rally-Team/q3rally) | Survival racing game | — | 72 | — | `D` |
+| [**Q3Rally**](https://github.com/Q3Rally-Team/q3rally) | Survival racing game | — | 74 | — | `D` |
 | [**Dynablaster Revenge**](https://github.com/varnholt/dynablaster_revenge) | Remake of the game Dynablaster | — | 71 | Other | `D` |
+| [**Hosty**](https://github.com/sugarycandybar/Hosty) | Host Minecraft servers | — | 70 | GPL-3.0 | `D` |
 | [**Signus: The Artefact Wars**](https://github.com/signus-game/signus) | Turn-based strategy game | — | 70 | GPL-2.0 | `D` |
 | [**Gurgle**](https://github.com/billthefarmer/gurgle) | Word game | — | 69 | GPL-3.0 | `Mob` |
-| [**Hosty**](https://github.com/sugarycandybar/Hosty) | Host Minecraft servers | — | 69 | GPL-3.0 | `D` |
 | [**Pentobi**](https://github.com/enz/pentobi) | Computer opponent for Blokus | — | 68 | GPL-3.0 | `D` |
 | [**Sudoku**](https://github.com/sepehr-rs/Sudoku) | Solve puzzles in style | — | 67 | GPL-3.0 | `D` |
+| [**Bati: Fitness RPG**](https://github.com/Guiforge/bati) | Turn workouts into quests, boss fights and a village built by your training. | — | 65 | Other | `Mob` |
 | [**Ludo (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-ludo) | (SECUSO) Boardgame for 4 up to 6 players (persons or computer opponents) | — | 64 | GPL-3.0 | `Mob` |
-| [**Bati: Fitness RPG**](https://github.com/Guiforge/bati) | Turn workouts into quests, boss fights and a village built by your training. | — | 63 | Other | `Mob` |
 | [**2048 (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-2048) | (SECUSO) Try to reach 2048 in this puzzle game | — | 62 | GPL-3.0 | `Mob` |
 | [**Enchanted Fortress**](https://github.com/subchannel13/EnchantedFortress) | Build, manage and defend your castle | — | 62 | LGPL-3.0 | `Mob` |
-| [**OpenGlad**](https://github.com/openglad/openglad) | Top-down gauntlet-style action RPG with online multiplayer | — | 61 | GPL-2.0 | `D` |
+| [**OpenGlad**](https://github.com/openglad/openglad) | Top-down gauntlet-style action RPG with online multiplayer | — | 62 | GPL-2.0 | `D` |
 | [**Suika3**](https://github.com/awemorris/suika3) | 2D game engine for visual novels | — | 61 | Zlib | `D` |
-| [**OpenSGolf**](https://github.com/crspytopgn/opensgolf) | Build and run your own golf resort: a free engine that plays like SimGolf | — | 58 | GPL-2.0 | `Mob` |
-| [**Kisel**](https://github.com/seinedkoda/kisel) | Efficient launch of Windows programs | — | 55 | GPL-3.0 | `D` |
+| [**OpenSGolf**](https://github.com/crspytopgn/opensgolf) | Build and run your own golf resort: a free engine that plays like SimGolf | — | 60 | GPL-2.0 | `Mob` |
+| [**Quiet Grid: Logic Puzzles**](https://github.com/lendl/quiet-grid) | Sudoku, Nonogram, Minesweeper, Word Search & more. Calm puzzles, fully offline. | — | 56 | GPL-3.0 | `Mob` |
+| [**Screeps**](https://github.com/keeshii/screeps-client) | Web based client for Screeps | — | 55 | — | `Mob` |
 | [**TacticMaster**](https://github.com/jazzm0/tactic-master) | Chess tactic trainer based on https://database.lichess.org/#puzzles. | — | 55 | GPL-3.0 | `Mob` |
+| [**Kisel**](https://github.com/seinedkoda/kisel) | Efficient launch of Windows programs | — | 54 | GPL-3.0 | `D` |
+| [**Maelstrom**](https://github.com/libsdl-org/Maelstrom) | High Quality Asteroids Clone | — | 54 | Other | `D` |
+| [**Mobapp Game**](https://github.com/vipaol/mobapp-game) | Minimalist physics arcade: speed, flips, built-in editor | — | 54 | GPL-3.0 | `D` `Mob` |
 | [**Project: Starfighter**](https://github.com/pr-starfighter/starfighter) | Space shoot 'em up game. | — | 54 | GPL-3.0 | `D` |
-| [**Quiet Grid: Logic Puzzles**](https://github.com/lendl/quiet-grid) | Sudoku, Nonogram, Minesweeper, Word Search & more. Calm puzzles, fully offline. | — | 54 | GPL-3.0 | `Mob` |
-| [**Screeps**](https://github.com/keeshii/screeps-client) | Web based client for Screeps | — | 54 | — | `Mob` |
-| [**Maelstrom**](https://github.com/libsdl-org/Maelstrom) | High Quality Asteroids Clone | — | 53 | Other | `D` |
-| [**Mobapp Game**](https://github.com/vipaol/mobapp-game) | Minimalist physics arcade: speed, flips, built-in editor | — | 53 | GPL-3.0 | `D` `Mob` |
 | [**Open Chaos Chess**](https://github.com/CorruptedArk/open-chaos-chess) | A chess game with randomized moves | — | 52 | GPL-3.0 | `Mob` |
 | [**Gods Deluxe**](https://github.com/jotd666/gods-deluxe) | A remake of the platform game | — | 51 | MIT | `D` |
 | [**Halma**](https://github.com/Crazy-Marvin/Halma) | Chinese checkers (Halma) to play with friends. Try this strategy board game now! | — | 51 | Apache-2.0 | `Mob` |
 | [**Advanced Strategic Command**](https://github.com/ValHaris/asc-hq) | Turn-based strategy game | — | 49 | GPL-2.0 | `D` |
 | [**Block Puzzle Stone Wars**](https://github.com/SoltauFintel/blockpuzzle) | Addicting classic game, completely free, with multi-player mode | — | 48 | MIT | `Mob` |
 | [**Doors of Doom**](https://github.com/msx80/DoorsOfDoomOmicron) | Adventure into the dungeon of infinite doors! Behind each, a monster awaits! | — | 48 | Apache-2.0 | `D` `Mob` |
+| [**Match 3**](https://github.com/sidhant947/Match3) | Minimal and open-source Match-3 puzzle game | — | 48 | GPL-3.0 | `Mob` |
 | [**Nonocross**](https://github.com/jaredforrest/nonocross) | Nonocross is a simple number puzzle game | — | 48 | GPL-3.0 | `Mob` |
 | [**Sonic Robo Blast 2 Kart Saturn**](https://github.com/Indev450/SRB2Kart-Saturn) | Modded SRB2Kart adding many custom features | — | 48 | GPL-2.0 | `D` |
-| [**Match 3**](https://github.com/sidhant947/Match3) | Minimal and open-source Match-3 puzzle game | — | 47 | GPL-3.0 | `Mob` |
 | [**Minus Games**](https://github.com/Accessory/minus_games) | Sync games and save files across multiple devices. | — | 47 | MIT | `D` `SH` |
 | [**Pirate Solitaire**](https://github.com/Pheonyxior/Pirate-Solitaire-Git-Repo) | Custom variant of the Free-Cell solitaire with pirate themed cards in pixel art. | — | 47 | MIT | `Mob` |
 | [**Dungeon Crawl: Stone Soup for Android**](https://github.com/michaelbarlow7/dungeon-crawl-android) | An ASCII port of Dungeon Crawl: Stone Soup. | — | 43 | Other | `Mob` |
+| [**Mobile Maia**](https://github.com/Dash1971/maia-chess-android) | Play human-like chess offline and review your games with Maia and Stockfish | — | 43 | AGPL-3.0 | `Mob` |
 | [**Planes Android**](https://github.com/xxxcucus/planes) | Planes Android is a variant of the Battleships game for Android | — | 42 | MIT | `Mob` |
+| [**ScidCommunity**](https://github.com/whelanh/scidCommunity) | Community-enhanced chess database and analysis application | — | 42 | Other | `D` |
 | [**TuxPusher**](https://github.com/mrbid/TuxPusher) | Coin pusher game featuring Tux | — | 42 | GPL-2.0 | `D` |
 | [**Cards With Cats**](https://github.com/dozingcat/CardsWithCats) | Play Hearts, Spades, and duplicate bridge with cat opponents and partners | — | 41 | GPL-3.0 | `Mob` |
+| [**Lona**](https://github.com/lufte/lona) | A snake-like HTML5 game | — | 41 | GPL-3.0 | `Mob` |
 | [**Tux Fishing**](https://github.com/mrbid/tuxfishing) | 3D Fishing Game | — | 41 | MIT | `D` |
+| [**Burger Party**](https://github.com/agateau/burgerparty) | Are you fast enough to put together the burgers ordered by your customers? | — | 40 | Other | `Mob` |
 | [**Cow's Revenge**](https://github.com/Dariasteam/Cows-Revenge) | Indie Platformer in Pixel Art Game | — | 40 | Other | `Mob` |
 | [**Crossword**](https://github.com/billthefarmer/crossword) | Simple crossword solver | — | 40 | GPL-3.0 | `Mob` |
 | [**Edge Roll**](https://github.com/Eve-146T/edge-roll) | Tumble a cube across a crumbling tile bridge. One-thumb 3D arcade. | — | 40 | GPL-3.0 | `Mob` |
-| [**Lona**](https://github.com/lufte/lona) | A snake-like HTML5 game | — | 40 | GPL-3.0 | `Mob` |
 | [**Reaction**](https://github.com/ReactionQuake3/reaction) | Movie realism first-person-shooter | — | 40 | GPL-2.0 | `D` |
-| [**ScidCommunity**](https://github.com/whelanh/scidCommunity) | Community-enhanced chess database and analysis application | — | 40 | Other | `D` |
 | [**Box Smasher**](https://github.com/rollerozxa/boxsmasher) | Shoot balls to smash boxes into the void! | — | 39 | Other | `Mob` |
-| [**Burger Party**](https://github.com/agateau/burgerparty) | Are you fast enough to put together the burgers ordered by your customers? | — | 39 | Other | `Mob` |
 | [**Goat Attack**](https://github.com/goatattack/goatattack) | Multiplayer Pixel Art Shooter Game | — | 39 | GPL-3.0 | `D` |
 | [**OpenFool**](https://github.com/trolley813/OpenFool) | Russian national Fool (дурак) card game | — | 39 | — | `Mob` |
 | [**ReTux**](https://github.com/retux-game/retux) | Action platformer starring the Linux mascot, Tux | — | 39 | GPL-3.0 | `D` |
 | [**StarryDex**](https://github.com/mariinkys/starrydex) | A Pokédex Application | — | 39 | GPL-3.0 | `D` |
-| [**Mobile Maia**](https://github.com/Dash1971/maia-chess-android) | Play human-like chess offline and review your games with Maia and Stockfish | — | 38 | AGPL-3.0 | `Mob` |
 | [**Pekka Kana 2**](https://github.com/SaturninTheAlien/pk2_greta) | Jump 'n run game made in the spirit of old classic platformers | — | 38 | Other | `D` |
 | [**Stately for NationStates**](https://github.com/lloydtorres/stately) | An unofficial app for NationStates — a political nation simulation game. | — | 38 | Apache-2.0 | `Mob` |
 | [**Taigo**](https://github.com/sowelipililimute/taigo) | Taigo is a virtual pet for your desktop | — | 38 | GPL-3.0 | `D` |
+| [**Torch Client**](https://github.com/torch-client/torch-client) | Minecraft client written in Rust | — | 38 | AGPL-3.0 | `Mob` |
 | [**TriPeaks NEUE**](https://github.com/mimoguz/tripeaks_neue) | Patience game | — | 38 | AGPL-3.0 | `D` `Mob` |
 | [**Tux Rider**](https://github.com/drodin/TuxRider) | Downhill racing game | — | 38 | — | `Mob` |
 | [**Godot Dice Roller**](https://github.com/vokimon/godot-dice-roller) | A Godot UI control that rolls 3D dices in a box. | — | 37 | AGPL-3.0 | `Mob` |
 | [**Adnihilation**](https://github.com/TrianguloY/Adnihilation) | This is just a very small app to allow you take out on those nasty ads. | — | 36 | Other | `Mob` |
+| [**CoreChess**](https://github.com/sakya/corechess) | Open source chess GUI for chess engines | — | 36 | GPL-3.0 | `D` |
 | [**Lumoria**](https://github.com/Windower/Lumoria) | Play a classic MMORPG on Linux | — | 36 | GPL-3.0 | `D` |
+| [**PadConnect**](https://github.com/PadConnectApp/PadConnect) | Turn your phone into a PC game controller | — | 36 | GPL-3.0 | `Mob` |
 | [**GuessThatPokemon**](https://github.com/NimaKhajehpour/GuessThatPokemon) | A game where you guess pokemon names and you capture them. | — | 35 | MIT | `Mob` |
+| [**INSTEAD**](https://github.com/btimofeev/instead-launcher-android) | Interactive fiction games | — | 35 | MIT | `Mob` |
 | [**Li-Ri**](https://github.com/petitlapin/Li-Ri) | Kids game, drive a toy wood engine | — | 35 | GPL-3.0 | `D` `Mob` |
-| [**PadConnect**](https://github.com/PadConnectApp/PadConnect) | Turn your phone into a PC game controller | — | 35 | GPL-3.0 | `Mob` |
 | [**Slingshot**](https://github.com/ryanakca/slingshot) | 2D space shooting game with gravity | — | 35 | GPL-2.0 | `D` |
-| [**CoreChess**](https://github.com/sakya/corechess) | Open source chess GUI for chess engines | — | 34 | GPL-3.0 | `D` |
 | [**Fabularium**](https://github.com/davidar/fabularium) | Create and play interactive fiction | — | 34 | GPL-2.0 | `Mob` |
-| [**INSTEAD**](https://github.com/btimofeev/instead-launcher-android) | Interactive fiction games | — | 34 | MIT | `Mob` |
+| [**Learn Math**](https://github.com/sidhant947/LearnMath) | A modern, fast, and tactile mental math training game | — | 34 | GPL-3.0 | `Mob` |
 | [**Memo Game (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-memo-game) | (SECUSO) Privacy friendly card game to find pairs of cards | — | 34 | GPL-3.0 | `Mob` |
 | [**Nonogram**](https://github.com/sidhant947/Nonogram) | A free, open-source picture logic puzzle game with no ads or tracking | — | 34 | GPL-3.0 | `Mob` |
 | [**Queens**](https://github.com/sidhant947/queens) | Challenging crown-placement logic puzzle. Infinite levels. No tracking & ads. | — | 34 | GPL-3.0 | `Mob` |
@@ -379,18 +381,16 @@
 | [**CrankBoy Manager**](https://github.com/CrankBoyHQ/crankboy-manager) | Transfer Game Boy ROMs to CrankBoy | — | 33 | MIT | `D` |
 | [**Falling Blocks**](https://github.com/Sajeg/falling-blocks) | A mobile Game, where you need to collect the blocks matching your colour | — | 33 | MIT | `Mob` |
 | [**Hot Death**](https://github.com/jpriebe/hotdeath) | Card game | — | 33 | — | `Mob` |
-| [**Learn Math**](https://github.com/sidhant947/LearnMath) | A modern, fast, and tactile mental math training game | — | 33 | GPL-3.0 | `Mob` |
 | [**Minesweeper (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-minesweeper) | (SECUSO) Privacy friendly Minesweeper without ads or permissions | — | 33 | GPL-3.0 | `Mob` |
+| [**Sudoku You**](https://github.com/Galaxy-rio/SudokuYou) | Offline Sudoku with logical hints, advanced notes and flexible import/export | — | 33 | GPL-3.0 | `Mob` |
 | [**Eat Poop You Cat**](https://github.com/JamesOsborn-SE/eat-poop-you-cat-android) | Eat Poop You Cat is a bit like telephone with writing and drawing. | — | 32 | GPL-3.0 | `Mob` |
 | [**Gobandroid ai gnugo**](https://github.com/ligi/gobandroid-ai-gnugo) | GNU Go AI player service for Gobandroid | — | 32 | GPL-3.0 | `Mob` |
 | [**JClic**](https://github.com/projectestac/jclic) | Educational activities and games for school students and educators | — | 32 | GPL-2.0 | `D` |
-| [**Sudoku You**](https://github.com/Galaxy-rio/SudokuYou) | Offline Sudoku with logical hints, advanced notes and flexible import/export | — | 32 | GPL-3.0 | `Mob` |
-| [**Torch Client**](https://github.com/torch-client/torch-client) | Minecraft client written in Rust | — | 32 | AGPL-3.0 | `Mob` |
+| [**SudoQ**](https://github.com/timo-a/SudoQ) | Play many sudoku types, with many assistances, all offline. | — | 32 | GPL-3.0 | `Mob` |
 | [**2050**](https://github.com/mattvchandler/2050) | A game loosely based on 2048, but with circles instead of squares | — | 31 | MIT | `Mob` |
 | [**Colorful**](https://github.com/suve/LD25) | Side-view shooter game | — | 31 | Other | `D` `Mob` |
 | [**Nexus LU Launcher**](https://github.com/TheNexusAvenger/Nexus-LU-Launcher) | Launcher for LEGO Universe | — | 31 | MIT | `D` |
 | [**Solitaire (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-solitaire) | (SECUSO) Privacy Friendly Solitiare is a Klondike Solitaire Game. | — | 31 | GPL-3.0 | `Mob` |
-| [**SudoQ**](https://github.com/timo-a/SudoQ) | Play many sudoku types, with many assistances, all offline. | — | 31 | GPL-3.0 | `Mob` |
 | [**Turns Of War**](https://github.com/msx80/turnsofwar) | A pixelart styled turn based strategy game | — | 31 | GPL-3.0 | `D` `Mob` |
 | [**AI Generated Game**](https://github.com/mrbid/AIGeneratedGame) | Save your friends from the ghosts! | — | 30 | MIT | `D` |
 | [**Mahjong Solitaire**](https://github.com/sidhant947/Mahjong) | Classic tile-matching puzzles without interruptions, tracking, or ads. | — | 30 | GPL-3.0 | `Mob` |
@@ -407,36 +407,38 @@
 | [**Reckoning Skills (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-reckoning-skills) | (SECUSO) Improve your calculation skills in the four basic operations | — | 28 | GPL-3.0 | `Mob` |
 | [**Ultimate Tic Tac Toe**](https://github.com/Nokse22/ultimate-tic-tac-toe) | (Tic Tac Toe)² | — | 28 | GPL-3.0 | `D` |
 | [**Dicer (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-dicer) | Roll dices | — | 27 | GPL-3.0 | `Mob` |
+| [**Frogue**](https://github.com/necrashter/frogue) | 3D FPS with Boss Fights and Randomized Weapons | — | 27 | MIT | `Mob` |
 | [**Gridle**](https://github.com/billthefarmer/gridle) | Word game | — | 27 | GPL-3.0 | `Mob` |
 | [**Mafia**](https://github.com/IamRezaMousavi/Mafia) | A Mafia party game app for Android +4.4 | — | 27 | GPL-3.0 | `Mob` |
+| [**RetroArr**](https://github.com/RiDDiX/RetroArr) | Game library manager for PC and retro consoles, with metadata scraping, indexer search, download automation and browser-based emulation. | RomM | 27 | MIT | `SH` |
+| [**RISC-V Adventure**](https://github.com/GGalya1/RiscvAdventure) | This is a quest through the layers of computer architecture | — | 27 | GPL-3.0 | `D` |
 | [**The Catrooms**](https://github.com/mrbid/catrooms) | Liminal Cat Horror | — | 27 | MIT | `D` |
 | [**EVIL SPIN!!**](https://github.com/Eve-146T/EVILSPIN) | Evil Spin is a free, fun and open source App for spinning a wheel. | — | 26 | GPL-2.0 | `Mob` |
-| [**Frogue**](https://github.com/necrashter/frogue) | 3D FPS with Boss Fights and Randomized Weapons | — | 26 | MIT | `Mob` |
 | [**I Keep Having This Dream**](https://github.com/FuzionCD/dream-game-android) | Build a path of tiles to escape each cycle of a dangerous recurring dream | — | 26 | GPL-3.0 | `Mob` |
 | [**OpenMadoola**](https://github.com/nfroggy/openmadoola) | Wing of Madoola reimplementation | — | 26 | GPL-2.0 | `D` |
-| [**RetroArr**](https://github.com/RiDDiX/RetroArr) | Game library manager for PC and retro consoles, with metadata scraping, indexer search, download automation and browser-based emulation. | RomM | 26 | MIT | `SH` |
 | [**Shadowcast-electron**](https://github.com/nicokimmel/shadowcast-electron) | Shows the videostream of ShadowCast by Genki | — | 26 | — | `D` |
 | [**Block Blast**](https://github.com/sidhant947/BlockBlast) | A minimal, privacy-focused block puzzle game | — | 25 | GPL-3.0 | `Mob` |
 | [**GLXY**](https://github.com/KaeruCT/GLXY) | A simplified gravity simulator for Android, built with libgdx. | — | 25 | Apache-2.0 | `Mob` |
 | [**GodotGem**](https://github.com/iSlammedMyKindle/godotGem) | Controller client to emulate an xbox360 controller for windows | — | 25 | — | `D` |
 | [**PoryDrive**](https://github.com/mrbid/PoryDrive-2.0) | A car game where you must catch Porygon! | — | 25 | MIT | `D` |
-| [**RISC-V Adventure**](https://github.com/GGalya1/RiscvAdventure) | This is a quest through the layers of computer architecture | — | 25 | GPL-3.0 | `D` |
 | [**Battleship Game (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-battleship) | (SECUSO) Play the battleship game on your smartphone without ads or permissions. | — | 24 | GPL-3.0 | `Mob` |
+| [**Brogue CE Android**](https://github.com/tyrannotorus/c-brogue-ce-android) | Brogue CE Android - a classic dungeon crawling roguelike | — | 24 | AGPL-3.0 | `Mob` |
 | [**dungeon**](https://github.com/GOFAI/dungeon) | Classic text adventure game | — | 24 | — | `CLI` |
+| [**OpenLF2**](https://github.com/OpenLF2/OpenLF2) | Fight together in Little Fighter 2 | — | 24 | MIT | `D` |
 | [**Primary**](https://github.com/quaap/Primary) | A simple educational practice game for kids (and adults). | — | 24 | GPL-3.0 | `Mob` |
 | [**Screw Jam**](https://github.com/sidhant947/ScrewJam) | Unscrew plates, match colors with active toolboxes | — | 24 | GPL-3.0 | `Mob` |
 | [**Tarock Palčka**](https://github.com/mytja/Tarok) | A fully open-source Tarock program. | — | 24 | AGPL-3.0 | `Mob` |
 | [**9P**](https://github.com/tube42/9p) | Word puzzle game | — | 23 | GPL-2.0 | `Mob` |
-| [**Brogue CE Android**](https://github.com/tyrannotorus/c-brogue-ce-android) | Brogue CE Android - a classic dungeon crawling roguelike | — | 23 | AGPL-3.0 | `Mob` |
 | [**Game Server Watcher**](https://github.com/lxndr/gswatcher) | Monitor and admin game servers | — | 23 | AGPL-3.0 | `D` |
 | [**GameMaster Dice**](https://github.com/ge0rg/gamemasterdice) | Dice Generator | — | 23 | GPL-2.0 | `Mob` |
 | [**RaumBaller**](https://github.com/KaeruCT/RaumBaller) | Old-school scrolling shoot 'em up game | — | 23 | GPL-3.0 | `Mob` |
 | [**The AMC Squad**](https://github.com/dibollinger/amcduke32) | Epic story-driven FPS running on the Build Engine | — | 23 | — | `D` |
+| [**Twist Cubee**](https://github.com/zk-haunt/Twist-cubee) | Offline 3D cube puzzle from 2×2 to 20×20 with timer, solver and hints | — | 23 | MIT | `Mob` |
 | [**BobBall**](https://github.com/bobthekingofegypt/BobBall) | Jezzball style clone | — | 22 | Other | `Mob` |
 | [**Kobo Deluxe**](https://github.com/olofson/kobodeluxe) | Third person scrolling 2D shooter | — | 22 | GPL-2.0 | `D` |
-| [**OpenLF2**](https://github.com/OpenLF2/OpenLF2) | Fight together in Little Fighter 2 | — | 22 | MIT | `D` |
 | [**Tux VS Dragon**](https://github.com/mrbid/TuxVsDragon) | Slay the Red Dragon Tux! | — | 22 | MIT | `D` |
 | [**Tuxocide**](https://github.com/mrbid/Tuxocide) | 3D FPS a war rages on in antarctica | — | 22 | MIT | `D` |
+| [**Who Wants To Be a Millionaire**](https://github.com/martinszeltins/who-wants-to-be-a-millionaire) | Answer all questions to win $1 million. | — | 22 | GPL-2.0 | `D` |
 | [**Digits**](https://github.com/foxtrotdev/learn-digits) | App dedicated to children to learn numbers in an interactive and fun way! | — | 21 | Apache-2.0 | `Mob` |
 | [**Fire Strike Retro**](https://github.com/restorer/fire-strike) | An old-school 3d-shooter with cartoon graphics from creators of Gloomy Dungeons. | — | 21 | MIT | `Mob` |
 | [**Flood It**](https://github.com/tfuxu/floodit) | Flood the board | — | 21 | GPL-3.0 | `D` |
@@ -445,8 +447,6 @@
 | [**Paper Loop 2**](https://github.com/Eve-146T/paper-loop2) | Grow your turf and slice other sneks' tails — a free-movement territory game. | — | 21 | GPL-3.0 | `Mob` |
 | [**Roboyard**](https://github.com/Eastcoast-Laboratories/Roboyard) | Problem-solving game - find the optimal moves to move one robot to its target | — | 21 | GPL-3.0 | `Mob` |
 | [**Temple Driver**](https://github.com/mrbid/TempleDriver) | Terry's 1st Temple | — | 21 | Unlicense | `D` |
-| [**Twist Cubee**](https://github.com/zk-haunt/Twist-cubee) | Offline 3D cube puzzle from 2×2 to 20×20 with timer, solver and hints | — | 21 | MIT | `Mob` |
-| [**Who Wants To Be a Millionaire**](https://github.com/martinszeltins/who-wants-to-be-a-millionaire) | Answer all questions to win $1 million. | — | 21 | GPL-2.0 | `D` |
 | [**Asteroids Revenge**](https://github.com/mlm-games/asteroids-revenge) | Evade lasers as an enigmatic entity | — | 20 | GPL-3.0 | `D` `Mob` |
 | [**Bouncy**](https://github.com/ebraminio/bouncy) | A tiny bouncing ball that plays musical notes when it hits the walls. | — | 20 | Apache-2.0 | `Mob` |
 | [**DékaDico**](https://github.com/vivekthazhathattil/dekadico) | Spoken numbers memory trainer | — | 20 | MIT | `Mob` |
@@ -469,21 +469,22 @@
 | [**Infra Arcana**](https://github.com/tyrannotorus/cpp-infra-arcana-android) | Infra Arcana - a Lovecraftian horror roguelike | — | 18 | AGPL-3.0 | `Mob` |
 | [**MOROway App**](https://github.com/MOROway/moroway-app-oc) | Play with the MORO model railroad… | — | 18 | GPL-3.0 | `Mob` |
 | [**Plutonic**](https://github.com/mlm-games/plutonic) | Suikalike game where you shoot planets in space | — | 18 | GPL-3.0 | `D` `Mob` |
+| [**Sky Checkers**](https://github.com/zorgiepoo/Sky-Checkers) | Blast enemies off a stage | — | 18 | GPL-3.0 | `D` |
 | [**Spelling Bee**](https://github.com/josephmawa/SpellingBee) | Learn new English words | — | 18 | GPL-3.0 | `D` |
 | [**Werewolves_game**](https://github.com/davidchilin/werewolves_game) | Multiplayer server for Mafia party game Werewolves. Plays in webbrowser on WiFi. | — | 18 | GPL-3.0 | `Mob` |
 | [**Zatikon**](https://github.com/zatikon/zatikon) | Chess-like, fantasy game of conquering the enemy's castle | — | 18 | AGPL-3.0 | `D` |
+| [**Cubit**](https://github.com/taynotfound/cubit) | A hard puzzle cube of winding arrows. Free the pink one. | — | 17 | MIT | `Mob` |
 | [**Game of Life**](https://github.com/sixpounder/game-of-life) | Play Conway's Game of Life | — | 17 | GPL-3.0 | `D` |
 | [**Go To Sleep**](https://github.com/KaeruCT/Go-To-Sleep-Android) | Count sheep until you fall asleep! | — | 17 | GPL-3.0 | `Mob` |
 | [**Seafood Berserker!**](https://github.com/quaap/SeafoodBerserker) | Help the Vikings repel a fish attack! | — | 17 | GPL-3.0 | `Mob` |
 | [**Shikaku**](https://github.com/sidhant947/Shikaku) | A minimalist block logic puzzle game | — | 17 | GPL-3.0 | `Mob` |
-| [**Sky Checkers**](https://github.com/zorgiepoo/Sky-Checkers) | Blast enemies off a stage | — | 17 | GPL-3.0 | `D` |
 | [**SPRAWL 96**](https://github.com/voidforce/qsprawl) | A Quake mod based on the retro shooter SPRAWL | — | 17 | GPL-2.0 | `D` |
 | [**TicTacToe**](https://github.com/princesanjivy/tic-tac-toe) | Tic Tac Toe: Play offline, with friends. | — | 17 | — | `Mob` |
 | [**Accelerrace**](https://github.com/asafonov/accelerace.apk) | Simple HTML5 racing game made just for fun. | — | 16 | MIT | `Mob` |
 | [**BabbyPaint**](https://github.com/alexjyong/BabbyPaint) | Simple little paint application for kids. | — | 16 | GPL-3.0 | `Mob` |
 | [**Clean Timer**](https://github.com/mzhang/cleanTimer) | A simple timer for speedsolving Rubik's cubes and other twisty puzzles. | — | 16 | MIT | `Mob` |
-| [**Cubit**](https://github.com/taynotfound/cubit) | A hard puzzle cube of winding arrows. Free the pink one. | — | 16 | MIT | `Mob` |
 | [**HexGL**](https://github.com/alexlarsson/gnome-hexgl) | Space racing game | — | 16 | MIT | `D` |
+| [**Minesweeper**](https://github.com/john-athan/minesweeper) | Beautiful Minesweeper. No ads, no trackers, no permissions. | — | 16 | Other | `Mob` |
 | [**Oblique Strategies**](https://github.com/hobgoblina/oblique-strategies) | Over one hundred worthwhile dilemmas | — | 16 | Unlicense | `Mob` |
 | [**TarotCaster**](https://github.com/alamahant/TarotCaster) | Cast in Style | — | 16 | GPL-3.0 | `D` |
 | [**Tuty Fruty Slot for Android**](https://github.com/VelbazhdSoftwareLLC/tuty-fruty-slot-for-android) | This is a playing for fun slot machine game (no gambling). It has five reels, th | — | 16 | GPL-3.0 | `Mob` |
@@ -493,11 +494,11 @@
 | [**Egg Returns Home**](https://github.com/yepgoryo/EggReturnsHome) | A simple platformer about an egg | — | 15 | CC0-1.0 | `Mob` |
 | [**Egyptian Mouse Pounce**](https://github.com/dozingcat/MousePounce) | Play Egyptian Rat Screw against humans or cats. | — | 15 | GPL-3.0 | `Mob` |
 | [**Lander**](https://github.com/nickg/lander) | Lunar Lander style arcade game | — | 15 | GPL-3.0 | `D` |
-| [**Minesweeper**](https://github.com/john-athan/minesweeper) | Beautiful Minesweeper. No ads, no trackers, no permissions. | — | 15 | Other | `Mob` |
 | [**Naija Ludo +**](https://github.com/mshdabiola/NaijaLudo) | Naija Ludo: A Modern Twist on the Classic Board Game | — | 15 | GPL-3.0 | `Mob` |
 | [**RTTT**](https://github.com/kirkezz/rttt) | Recursive Tic-Tac-Toe game | — | 15 | GPL-3.0 | `Mob` |
 | [**Space Vertex Multiplayer**](https://github.com/smart-fun/spacevertex) | Have you ever played a Cat and Mouse game with your friends ... in Space? | — | 15 | MIT | `Mob` |
 | [**Stack Tower 3D**](https://github.com/Eve-146T/3DStackTower) | Stack sliding blocks into the tallest tower you can. One-tap 3D arcade. | — | 15 | GPL-3.0 | `Mob` |
+| [**The Last Carrot**](https://github.com/AcideFluorhydrique/carrot) | A cheerful tower defence game with no ads, no trackers and no permissions | — | 15 | GPL-3.0 | `Mob` |
 | [**The Universe Decides**](https://github.com/hugoalves-dev/the_universe_decides) | Can't decide? Let the universe choose. | — | 15 | MIT | `Mob` |
 | [**CBG -- Clavierhaus BackGammon**](https://github.com/clavierhaus/gnubg-android) | The complete GNU Backgammon engine: play, coach, rollouts, career. Offline. | — | 14 | GPL-3.0 | `Mob` |
 | [**Devinettes**](https://github.com/fenimore/devinettes-android) | A collection of riddles in verse | — | 14 | GPL-3.0 | `Mob` |
@@ -507,7 +508,6 @@
 | [**Square Chess**](https://github.com/chriotte/square-chess) | Chess built for square screens, compact devices, e-ink and physical keyboards. | — | 14 | GPL-3.0 | `Mob` |
 | [**Tensy**](https://github.com/rollerozxa/tensy) | Select numbers that sum to ten | — | 14 | Other | `Mob` |
 | [**Tents**](https://github.com/sidhant947/Tents) | A logic puzzle game where goal is to place tents in the grid | — | 14 | GPL-3.0 | `Mob` |
-| [**The Last Carrot**](https://github.com/AcideFluorhydrique/carrot) | A cheerful tower defence game with no ads, no trackers and no permissions | — | 14 | GPL-3.0 | `Mob` |
 | [**Voxel Paint**](https://github.com/mrbid/VoxelPaint) | Paint in 3D using Voxels | — | 14 | GPL-2.0 | `D` |
 | [**Brick Blast**](https://github.com/ashrafimostafa/Brick-Blast) | Turn-based brick breaker: aim, shoot, bounce and clear the bricks. | — | 13 | MIT | `Mob` |
 | [**Chance**](https://github.com/jameshnsears/Chance) | Create custom dice with text and SVG faces. | — | 13 | Apache-2.0 | `Mob` |
@@ -518,19 +518,19 @@
 | [**Hue Sort**](https://github.com/sidhant947/HueSort) | A color sorting puzzle game. Swap tiles to reconstruct the hidden gradient. | — | 13 | GPL-3.0 | `Mob` |
 | [**Sudoku**](https://github.com/likhithpraveenk/sudoku) | A clean Sudoku app with logic-based difficulty and helpful assists | — | 13 | GPL-3.0 | `Mob` |
 | [**Custom Riddle Generator [small, no ads]**](https://github.com/TrianguloY/NumericRiddleGenerator) | A tool app to create your own custom riddle apps (number-text/image). | — | 12 | Other | `Mob` |
+| [**Flow: Connect Dots Puzzle**](https://github.com/sidhant947/Flow) | Relax your brain with satisfying color line puzzles. Connect dots & clear boards | — | 12 | GPL-3.0 | `Mob` |
 | [**FreeTheBugs**](https://github.com/mlm-games/free-the-bugs) | A short game on fixing java bugs | — | 12 | GPL-3.0 | `D` `Mob` |
 | [**IntelPy**](https://github.com/Riftr/intelpy) | IntelPy is a cross-platform chat log monitor and alert system for the game Eve Online | — | 12 | Other | `D` |
 | [**MoveAPiece: Offline Chess**](https://github.com/egdels/moveapiece) | Offline chess vs Stockfish or Maia, opening trainer, Pegasus & Chessnut boards | — | 12 | GPL-3.0 | `Mob` |
 | [**Nounours and friends**](https://github.com/caarmen/nounours-android) | Nounours the teddy bear and friends | — | 12 | GPL-3.0 | `Mob` |
+| [**Pipes: Water Flow Puzzle**](https://github.com/sidhant947/Pipes) | Tap and rotate pipes to solve the water network. Relaxing offline logic puzzles! | — | 12 | GPL-3.0 | `Mob` |
 | [**TuxScape2**](https://github.com/mrbid/tuxscape2) | SpaceTux adventure | — | 12 | AGPL-3.0 | `D` |
 | [**Bagatur Chess Engine**](https://github.com/MetatransApps/Android_APK_ChessEngineBagatur) | Offline chess play with 16 strength levels. Chess Engine with its own GUI. Chess | — | 11 | GPL-2.0 | `Mob` |
 | [**Echo Tiles - Play Your Music**](https://github.com/sidhant947/EchoTiles) | Play piano tiles to your own music. Open-source, offline, and completely ad-free | — | 11 | GPL-3.0 | `Mob` |
-| [**Flow: Connect Dots Puzzle**](https://github.com/sidhant947/Flow) | Relax your brain with satisfying color line puzzles. Connect dots & clear boards | — | 11 | GPL-3.0 | `Mob` |
 | [**FreeCell4**](https://github.com/lufebe16/freecell4maemo) | FreeCell4 is a patience / solitaire card game. | — | 11 | GPL-3.0 | `Mob` |
 | [**Ithaka Board Game**](https://github.com/VelbazhdSoftwareLLC/Ithaka-Board-Game) | Ithaka board game is played on a four by four square grid with three pieces in e | — | 11 | GPL-3.0 | `Mob` |
 | [**Matrix Puzzle**](https://github.com/sidhant947/Matrix-Puzzle) | A minimal, open-source matrix puzzle game also known as floor puzzle | — | 11 | GPL-3.0 | `Mob` |
 | [**Memory**](https://github.com/sanskritbscs/memory) | Learn Devanagari letters (used by Sanskrit and Hindi) and develop your alertness | — | 11 | GPL-3.0 | `Mob` |
-| [**Pipes: Water Flow Puzzle**](https://github.com/sidhant947/Pipes) | Tap and rotate pipes to solve the water network. Relaxing offline logic puzzles! | — | 11 | GPL-3.0 | `Mob` |
 | [**SokoGrump**](https://github.com/hmlendea/sokogrump) | Sokoban-like logic game featuring the Grumpy Cat | — | 11 | GPL-3.0 | `D` |
 | [**TuxPusher & Friends**](https://github.com/mrbid/TuxPusherAF) | 515 Unique Prizes + 6 Penguins | — | 11 | GPL-2.0 | `D` |
 | [**BallBreak**](https://github.com/schorschii/ballBreak-Android) | Minigame | — | 10 | GPL-3.0 | `Mob` |
@@ -541,6 +541,7 @@
 | [**Dots'n'Boxes**](https://github.com/StefanOltmann/dots-and-boxes) | Classic puzzle game | — | 10 | GPL-3.0 | `Mob` |
 | [**Hexsweeper**](https://github.com/lukeslp/hexsweeper) | Hexagonal minesweeper on a 3D sphere. Offline, no account, no ads | — | 10 | MIT | `Mob` |
 | [**Mancala**](https://github.com/Willie169/mancala-android) | Mancala Game | — | 10 | AGPL-3.0 | `Mob` |
+| [**Matewave**](https://github.com/kalarina-bit/Matewave) | Play chess offline, sharpen tactics, and practice openings with AI or friends. | — | 10 | GPL-3.0 | `Mob` |
 | [**Meganimus**](https://github.com/Kyuyrii/Meganimus) | A game shortcut creator. | — | 10 | GPL-3.0 | `D` |
 | [**Paint Spill**](https://github.com/avojak/paint-spill) | The color-filling puzzle game | — | 10 | GPL-3.0 | `D` |
 | [**Politrics**](https://github.com/VelbazhdSoftwareLLC/Politrics) | Politrics is a strategic board game inspired by Chess, where strategy and tactic | — | 10 | GPL-3.0 | `Mob` |
@@ -548,6 +549,7 @@
 | [**Trivia App**](https://github.com/NimaKhajehpour/TriviaApp) | A simple app that pulls out trivia out of OpenTriviaDB and challenges you. | — | 10 | MIT | `Mob` |
 | [**Vitosha Blackjack**](https://github.com/VelbazhdSoftwareLLC/vitosha-blackjack) | Another implementation of the popular game Blackjack | — | 10 | GPL-3.0 | `Mob` |
 | [**Athanor**](https://github.com/athanor-dev/athanor-launcher) | Launch RPG Maker Game | — | 9 | GPL-3.0 | `D` |
+| [**Chess Puzzles**](https://github.com/cocodedk/chess-puzzles) | Lichess chess puzzles, offline, with TalkBack. No account, ads or tracking | — | 9 | Apache-2.0 | `Mob` |
 | [**Fairy Mahjong**](https://github.com/FairyTrick/FairyMahjong) | Clear a layered garden board with a four-slot matching hand | — | 9 | Apache-2.0 | `Mob` |
 | [**Fish Rings Puzzle**](https://github.com/VelbazhdSoftwareLLC/Fish-Rings-for-Android) | Fish Rings Puzzle game developed by Velbazhd Software LLC (c) 2005-2026 | — | 9 | GPL-3.0 | `Mob` |
 | [**Geoperion**](https://github.com/vulnerabbity/Geoperion) | Geological games built using web | — | 9 | GPL-3.0 | `Mob` |
@@ -555,23 +557,21 @@
 | [**Ham Test**](https://github.com/DubsterDev/HamTestAndroid) | Prepare for and pass all three US Amateur Radio license exams | — | 9 | GPL-3.0 | `Mob` |
 | [**Hunt**](https://github.com/SwordPuffin/Hunt) | Find every word | — | 9 | GPL-3.0 | `D` |
 | [**HyleX (Entropy / Hyle 7)**](https://github.com/jenspfahl/hylex) | Chaos against Order: An Entropy / Hyle 7 like board game | — | 9 | GPL-3.0 | `Mob` |
+| [**Impostor MX**](https://github.com/retired64/ImpostorMX) | Classic multiplayer party game, now digital and open source | — | 9 | GPL-3.0 | `Mob` |
 | [**Kumquats**](https://github.com/dozingcat/Kumquats) | Place letters to create intersecting words as quickly as possible. | — | 9 | GPL-3.0 | `Mob` |
 | [**Learning Memory**](https://github.com/niccokunzmann/app.memory.quelltext.eu) | Play memory and solve different challenges: Numbers, Letters & more | — | 9 | AGPL-3.0 | `Mob` |
 | [**Libre TrainSim**](https://github.com/Jean28518/Libre-TrainSim) | Free Train Simulator for everyone | — | 9 | GPL-3.0 | `D` |
 | [**Mahjong Solitaire**](https://github.com/PcmciaKai/mahjong_solitaire) | A performance-oriented classic Mahjong Solitaire game. | — | 9 | GPL-3.0 | `Mob` |
-| [**Matewave**](https://github.com/kalarina-bit/Matewave) | Play chess offline, sharpen tactics, and practice openings with AI or friends. | — | 9 | GPL-3.0 | `Mob` |
 | [**MCCompanion**](https://github.com/MCCORG/MCCompanion) | A Minecraft companion app | — | 9 | GPL-3.0 | `D` |
 | [**Paper Loop**](https://github.com/Eve-146T/paper-loop) | Grow your turf and slice rival sneks' tails — an offline territory game. | — | 9 | GPL-3.0 | `Mob` |
 | [**Space Trader Classic**](https://github.com/lunchwine/space-trader-classic) | Trade, fight and explore the galaxy in the classic Space Trader, fully offline | — | 9 | GPL-3.0 | `Mob` |
 | [**Subster**](https://github.com/pLum0/subster) | Music timeline party game that plays songs from your own Subsonic library | — | 9 | MIT | `Mob` |
 | [**WikiLYNX**](https://github.com/flamboyantpenguin/wikilynx) | A simple app to play wikipedia speedruns the right way | — | 9 | Other | `D` |
 | [**2 Player Battle**](https://github.com/HassanHeydariNasab/2-player-battle) | Destroy enemy base | — | 8 | — | `Mob` |
-| [**Chess Puzzles**](https://github.com/cocodedk/chess-puzzles) | Lichess chess puzzles, offline, with TalkBack. No account, ads or tracking | — | 8 | Apache-2.0 | `Mob` |
 | [**EmojiClu**](https://github.com/timcharper/EmojiClu) | Deductive Zebra Puzzle Logic Game | — | 8 | MIT | `D` |
 | [**Futoshiki**](https://github.com/samgrande/Simple-Futoshiki) | A clean, modern Futoshiki logic puzzle game | — | 8 | Apache-2.0 | `Mob` |
 | [**GameOutlet**](https://github.com/AppOutlet/GameOutlet) | Find the best prices on PC games | — | 8 | GPL-3.0 | `D` |
 | [**Iam Pirate Dice**](https://github.com/raydac/AndroidPirateDice) | Virtual dice for Pirates boardgame | — | 8 | Apache-2.0 | `Mob` |
-| [**Impostor MX**](https://github.com/retired64/ImpostorMX) | Classic multiplayer party game, now digital and open source | — | 8 | GPL-3.0 | `Mob` |
 | [**PhoneFoneFun**](https://github.com/quaap/PhoneFoneFun) | A playphone for toddlers | — | 8 | GPL-3.0 | `Mob` |
 | [**StoryGame**](https://github.com/PrivacyDragon/StoryGame_Android) | In this game the main goal is to make a story with the words you get. | — | 8 | BSD-3-Clause | `Mob` |
 | [**Sudoku — Hand-drawn Puzzle**](https://github.com/zakharenka/sudoku-android) | Hand-drawn Sudoku with notes, hints, themes and offline play. No ads. | — | 8 | GPL-3.0 | `Mob` |
@@ -583,6 +583,7 @@
 | [**Desktop Mascot**](https://github.com/DesktopMascot/DesktopMascot_android) | A customizable animated mascot for your Android screen | — | 7 | Other | `Mob` |
 | [**Hue Spill**](https://github.com/sidhant947/HueSpill) | Fill the entire board with a single color. | — | 7 | GPL-3.0 | `Mob` |
 | [**KrassesSpiel**](https://github.com/Gh05t-1337/krassesSpiel) | A little Game where you shoot bullets at squares | — | 7 | — | `Mob` |
+| [**Lantern Sudoku**](https://github.com/ukpratik/lantern-sudoku) | Calm, readable sudoku with hints that teach. No ads, no game over, offline. | — | 7 | GPL-3.0 | `Mob` |
 | [**Latin Defense**](https://github.com/bommbomm34/latindefense) | Expand your own Roman Empire! | — | 7 | Other | `D` `Mob` |
 | [**Non Stop Balloons Shooter**](https://github.com/MetatransApps/Android_APK_2DBalloons) | Flying balloons shooting. Action. Shooter for kids and adults. | — | 7 | GPL-2.0 | `Mob` |
 | [**Oubliettes**](https://github.com/all3f0r1/oubliettes) | Dungeon logic puzzle: find the walls from the row and column counts | — | 7 | GPL-3.0 | `Mob` |
@@ -593,6 +594,7 @@
 | [**Xjump**](https://github.com/hugomg/xjump-sdl) | Falling platforms game | — | 7 | GPL-3.0 | `D` |
 | [**500 - Multiplayer card game**](https://github.com/rotundtapir/500) | Play 500, the Australian trick-taking card game — bots or friends online. | — | 6 | GPL-3.0 | `Mob` |
 | [**Ahorcado**](https://github.com/Webierta/ahorcandroid) | Spanish Hangman | — | 6 | GPL-3.0 | `Mob` |
+| [**Battleship**](https://github.com/cocodedk/Battleship) | Offline naval combat against an AI opponent, with no ads and no account | — | 6 | Other | `Mob` |
 | [**Blidraughts**](https://github.com/vovagorodok/blidraughts) | Play draughts games over Bluetooth | — | 6 | GPL-3.0 | `Mob` |
 | [**Chess Comp Stomp with Hacks**](https://github.com/dtsudo/Chess-Comp-Stomp-with-Hacks-Electron-Version) | Defeat the chess AI using hacks! | — | 6 | Other | `D` |
 | [**Classic Tic Tac Toe**](https://github.com/Itsfrz/TicTacToe) | Fun with emoji naughts and crosses | — | 6 | MIT | `Mob` |
@@ -602,7 +604,6 @@
 | [**Go-minesweeper**](https://github.com/heathcliff26/go-minesweeper) | A minesweeper game | — | 6 | Apache-2.0 | `D` |
 | [**Gravity Force**](https://github.com/MetatransApps/Android_APK_2DGravity) | Demonstrates Gravity in Space. Play with Asteroids Orbits. Physics. | — | 6 | GPL-2.0 | `Mob` |
 | [**King Pong**](https://github.com/KingAlexGilbert/king-pong) | Retro Pong campaign with multiplayer and a secret ending | — | 6 | AGPL-3.0 | `Mob` |
-| [**Lantern Sudoku**](https://github.com/ukpratik/lantern-sudoku) | Calm, readable sudoku with hints that teach. No ads, no game over, offline. | — | 6 | GPL-3.0 | `Mob` |
 | [**Little Adventure**](https://github.com/imikado/dupotLittleAdventure) | RPG Pixel Art little Game | — | 6 | LGPL-2.1 | `D` |
 | [**MyKanji**](https://github.com/hathibelagal-dev/MyKanji) | A simple Android app to help you practice and memorize basic Japanese kanji. | — | 6 | GPL-3.0 | `Mob` |
 | [**Number Guesser**](https://github.com/Reepeecheep/NumberGuesser) | Guess the right number | — | 6 | GPL-3.0 | `Mob` |
@@ -619,6 +620,7 @@
 | [**IChingDiviner**](https://github.com/alamahant/IChingDiviner) | AI reads your IChing | — | 5 | GPL-3.0 | `D` |
 | [**Its Dicey!**](https://github.com/EmmanuelMess/ItsDicey) | Randomly select between friends. | — | 5 | GPL-3.0 | `Mob` |
 | [**Janken (Rock Paper Scissors)**](https://github.com/attenomy/janken) | Modern offline Rock Paper Scissors with private Pass & Play, Bot AI and RPSLS. | — | 5 | GPL-3.0 | `Mob` |
+| [**Life RPG**](https://github.com/hellArcom/life_rpg) | Gamify your life: complete quests, level up, build streaks. | — | 5 | GPL-3.0 | `Mob` |
 | [**Minesweeper**](https://github.com/JoelDankert/Minesweeper-for-Android) | Configurable offline Minesweeper for Android. | — | 5 | Other | `Mob` |
 | [**Navy Fleet Battle**](https://github.com/tigrino/navy-fleet-battle) | The classic Russian sea battle game, for one player or two | — | 5 | MIT | `Mob` |
 | [**Regex Crossword**](https://github.com/CuSO4Deposit/regex-crossword) | Offline regex-crossword puzzles in hexagon and rectangle grids. | — | 5 | MIT | `Mob` |
@@ -627,7 +629,7 @@
 | [**Wortmühle**](https://github.com/bhuepping/wortmuehle) | Daily German word puzzle — 9 or 8 letters, one pangram, fully offline | — | 5 | GPL-3.0 | `Mob` |
 | [**清正学園将棋部**](https://github.com/hiroshiyui/SeiShinGakuen_ShougiBu) | Offline Shogi with an AlphaZero-style AI and eight opponents. | — | 5 | GPL-3.0 | `Mob` |
 | [**Balance the Ball**](https://github.com/baturkey/Balance-the-Ball) | A dexterity testing toy | — | 4 | — | `Mob` |
-| [**Battleship**](https://github.com/cocodedk/Battleship) | Offline naval combat against an AI opponent, with no ads and no account | — | 4 | Other | `Mob` |
+| [**Binary Puzzle**](https://github.com/sidhant947/BinaryPuzzle) | A minimalist binary placement logic puzzle game. | — | 4 | GPL-3.0 | `Mob` |
 | [**Bubble Night**](https://github.com/SyscallBrain/bubble-night) | Offline bubble shooter: 600 certified levels, daily challenge, Endless and Zen | — | 4 | MIT | `Mob` |
 | [**Cat Hunt**](https://github.com/Xtratter/cat-hunt) | A game for cats: mice, bugs, a fish, a butterfly and a laser dot to catch | — | 4 | GPL-3.0 | `Mob` |
 | [**Complica4**](https://github.com/VelbazhdSoftwareLLC/Complica4) | Puzzle game | — | 4 | GPL-3.0 | `Mob` |
@@ -637,7 +639,6 @@
 | [**Hungarian Rings for Android**](https://github.com/VelbazhdSoftwareLLC/Hungarian-Rings-for-Android) | Puzzle game | — | 4 | GPL-3.0 | `Mob` |
 | [**Jigsaw Solitaire**](https://github.com/sidhant947/Jigsaw) | A beautifully tactile, relaxing jigsaw puzzle game | — | 4 | GPL-3.0 | `Mob` |
 | [**Kulki**](https://github.com/jockx-net/kulki) | A game of matching marbles | — | 4 | MIT | `D` |
-| [**Life RPG**](https://github.com/hellArcom/life_rpg) | Gamify your life: complete quests, level up, build streaks. | — | 4 | GPL-3.0 | `Mob` |
 | [**MasterMindy**](https://github.com/Matteljay/mastermindy-android) | The customizable Mastermind clone | — | 4 | MIT | `Mob` |
 | [**MTUO**](https://github.com/APN-Pucky/mTUO) | Tuo port to android | — | 4 | MIT | `Mob` |
 | [**Numbers & Letters**](https://github.com/Pierre-21-git/chiffreslettres) | Mental arithmetic and vocabulary game, no ads, no trackers | — | 4 | GPL-3.0 | `Mob` |
@@ -650,7 +651,6 @@
 | [**21Life**](https://github.com/blackistoostrong/21life) | Commander life counter, playgroup stats, deck history, and live match tools | — | 3 | MIT | `Mob` |
 | [**Adventure Wrench**](https://github.com/nogasgofast/Adventure_Wrench) | Table Top Turn Tracker | — | 3 | Other | `D` |
 | [**Auth's RNG**](https://github.com/authsrng-game/auths-RNG-apk) | Roll for rarities, sell them, buy upgrades. an incremental RNG game. | — | 3 | MIT | `Mob` |
-| [**Binary Puzzle**](https://github.com/sidhant947/BinaryPuzzle) | A minimalist binary placement logic puzzle game. | — | 3 | GPL-3.0 | `Mob` |
 | [**BreakThrough**](https://github.com/Halftab/BreakThrough) | Offline side-scrolling glass-breaking game | — | 3 | Other | `Mob` |
 | [**ConnectFour Studio**](https://github.com/Patrick-Ric/connectfour-studio-android) | Connect Four with 15 levels, 20 boards, match mode and perfect analysis | — | 3 | AGPL-3.0 | `Mob` |
 | [**Draughts**](https://github.com/tobagin/Draughts) | Play 16 draughts variants online | — | 3 | GPL-3.0 | `D` |
@@ -668,6 +668,8 @@
 | [**Truckers Tool Linux**](https://github.com/efzynx/truckers-tool-linux) | Manage ATS and ETS2 profiles | — | 3 | GPL-3.0 | `D` |
 | [**Tux Planet Speedrun Any%**](https://github.com/dtsudo/Tux-Planet-Speedrun-Any-Percent-Electron-Version) | Speedrun your way through 10 levels using save states! | — | 3 | Other | `D` |
 | [**Asteroid Shooter**](https://github.com/denzilferreira/asteroid_shooter) | Co-op space survival | — | 2 | Apache-2.0 | `D` |
+| [**Block Night**](https://github.com/SyscallBrain/block-night) | Offline falling blocks: 600 certified floors, daily challenge, Marathon and Zen | — | 2 | MIT | `Mob` |
+| [**Block Sort - Reassemble Grid**](https://github.com/sidhant947/BlockSort) | Break down, fit back, and solve relaxing n x n square grid puzzles! | — | 2 | GPL-3.0 | `Mob` |
 | [**BlocksTV**](https://github.com/22pumba22/BlocksTV) | Neon falling-block puzzle for Android TV, remotes and gamepads | — | 2 | MIT | `Mob` |
 | [**Cavern Cravers**](https://github.com/mlm-games/cavern-cravers) | A roguelike turn-based virtual board game | — | 2 | GPL-3.0 | `D` `Mob` |
 | [**Cifras o letras**](https://github.com/pacoandres/cifrasoletras) | A simplified version of Countdown UK game-show. | — | 2 | GPL-3.0 | `Mob` |
@@ -700,8 +702,6 @@
 | [**Abstract Dots and Lines**](https://github.com/towerillusionii/Abstract-Dots-and-Lines) | Abstract Dots and Lines is a libre implementation of a pen-and-paper game. | — | 1 | MIT | `Mob` |
 | [**Aliens Eradication TC**](https://github.com/mbugni/AliensEradicationTC) | Aliens Eradication Total Conversion 2.0 | — | 1 | — | `D` |
 | [**AstroImpact**](https://github.com/mrbid/AstroImpact) | A multi-player space game, defend the planet from the incoming asteroids! | — | 1 | GPL-3.0 | `D` |
-| [**Block Night**](https://github.com/SyscallBrain/block-night) | Offline falling blocks: 600 certified floors, daily challenge, Marathon and Zen | — | 1 | MIT | `Mob` |
-| [**Block Sort - Reassemble Grid**](https://github.com/sidhant947/BlockSort) | Break down, fit back, and solve relaxing n x n square grid puzzles! | — | 1 | GPL-3.0 | `Mob` |
 | [**Brainstonz for Android**](https://github.com/VelbazhdSoftwareLLC/Brainstonz-for-Android) | Brainstonz is a board game for two players | — | 1 | GPL-3.0 | `Mob` |
 | [**Colorbook : Drawing for Kids**](https://github.com/sidhant947/Colorbook) | Safe offline doodle and coloring book for toddlers. | — | 1 | GPL-3.0 | `Mob` |
 | [**ColorDeducto**](https://github.com/sugarlabs/colordeducto) | A game based on logical induction | — | 1 | GPL-3.0 | `D` |

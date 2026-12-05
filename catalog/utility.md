@@ -2,31 +2,30 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=utility)
 
-308 entries, sorted by GitHub stars.
+307 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
 | [**qrcp**](https://github.com/claudiodangelis/qrcp) | Transfer files to and from your computer by scanning a QR code | — | 10.5k | MIT | `CLI` |
 | [**scc**](https://github.com/boyter/scc) | Fast and accurate code counter with complexity and COCOMO estimates | — | 8.9k | MIT | `CLI` |
 | [**Kando**](https://github.com/kando-menu/kando) | Do things with utmost efficiency | — | 6.7k | Other | `D` |
-| [**Fwupd**](https://github.com/fwupd/fwupd) | Update device firmware on Linux | — | 4.2k | LGPL-2.1 | `CLI` `D` |
-| [**Impactor**](https://github.com/claration/Impactor) | Easily sideload apps | — | 4k | MIT | `D` |
+| [**Fwupd**](https://github.com/fwupd/fwupd) | Update device firmware on Linux | — | 4.3k | LGPL-2.1 | `CLI` `D` |
 | [**CherryTree**](https://github.com/giuspen/cherrytree) | Hierarchical Note Taking | — | 4k | Other | `CLI` `D` |
 | [**Klick'r - Smart AutoClicker**](https://github.com/Nain57/Smart-AutoClicker) | Automating clicks based on what is displayed | — | 3.8k | GPL-3.0 | `Mob` |
 | [**Waifu2x-ncnn-vulkan**](https://github.com/nihui/waifu2x-ncnn-vulkan) | Waifu2x converter ncnn version | — | 3.5k | MIT | `D` |
 | [**qrencode**](https://github.com/fukuchi/libqrencode) | QR Code generation | — | 3.1k | LGPL-2.1 | `CLI` |
 | [**Raspberry Pi Imager**](https://github.com/raspberrypi/rpi-imager) | Raspberry Pi Imaging utility | — | 2.7k | Other | `D` |
 | [**Binary Eye**](https://github.com/markusfisch/BinaryEye) | QR code and barcode scanner with no ads | — | 2.5k | MIT | `Mob` |
-| [**Gear Lever**](https://github.com/mijorus/gearlever) | Manage AppImages | — | 2.4k | GPL-3.0 | `D` |
+| [**Gear Lever**](https://github.com/mijorus/gearlever) | Manage AppImages | — | 2.5k | GPL-3.0 | `D` |
 | [**Focus Timer**](https://github.com/focustimerhq/FocusTimer) | Work better with regular breaks | — | 2.3k | GPL-3.0 | `D` |
-| [**Chrono**](https://github.com/vicolo-dev/chrono) | Modern and powerful clock, alarms, timer and stopwatch. | — | 1.8k | GPL-3.0 | `Mob` |
 | [**Flatseal**](https://github.com/tchx84/flatseal) | Manage Flatpak permissions | — | 1.8k | GPL-3.0 | `D` |
+| [**Chrono**](https://github.com/vicolo-dev/chrono) | Modern and powerful clock, alarms, timer and stopwatch. | — | 1.8k | GPL-3.0 | `Mob` |
 | [**Live Captions**](https://github.com/abb128/LiveCaptions) | Live Captioning for the desktop | — | 1.8k | GPL-3.0 | `D` |
 | [**Safe Eyes**](https://github.com/slgobinath/safeeyes) | Protect your eyes from eye strain | — | 1.8k | GPL-3.0 | `D` |
 | [**Extension Manager**](https://github.com/mjakeman/extension-manager) | Install GNOME Extensions | — | 1.4k | GPL-3.0 | `D` |
 | [**Ponysay**](https://github.com/erkin/ponysay) | Cowsay reimplemention for ponies | — | 1.3k | GPL-3.0 | `CLI` `D` |
 | [**Chameleon Ultra GUI**](https://github.com/GameTec-live/ChameleonUltraGUI) | Cross-platform Chameleon Ultra GUI | — | 1.3k | GPL-3.0 | `D` |
-| [**Artisan scope**](https://github.com/artisan-roaster-scope/artisan) | Visual scope for coffee roasters | — | 1.2k | AGPL-3.0 | `D` |
+| [**Artisan scope**](https://github.com/artisan-roaster-scope/artisan) | Visual scope for coffee roasters | — | 1.3k | AGPL-3.0 | `D` |
 | [**Clock**](https://github.com/BlackyHawky/Clock) | Alarm, clock, timer and stopwatch mode | — | 1.2k | GPL-3.0 | `Mob` |
 | [**tty-clock**](https://github.com/xorg62/tty-clock) | Digital clock in ncurses | — | 1.2k | BSD-3-Clause | `CLI` |
 | [**Hamster**](https://github.com/projecthamster/hamster) | Personal time keeping tool | — | 1.1k | GPL-3.0 | `D` |
@@ -36,13 +35,13 @@
 | [**gocloc**](https://github.com/hhatto/gocloc) | Little fast LoC counter | — | 904 | MIT | `CLI` |
 | [**Emote**](https://github.com/tom-james-watson/Emote) | Popup emoji picker | — | 865 | GPL-3.0 | `D` |
 | [**QR & Barcode Scanner**](https://github.com/wewewe718/QrAndBarcodeScanner) | QR and barcode scanner with all the features you need. | — | 864 | Unlicense | `Mob` |
-| [**Save Desktop**](https://github.com/vikdevelop/SaveDesktop) | Save your desktop configuration | — | 827 | GPL-3.0 | `D` |
-| [**Delta Patcher**](https://github.com/marco-calautti/DeltaPatcher) | Applies and creates patches in xdelta format | — | 806 | GPL-2.0 | `D` |
-| [**Fossify Clock Beta**](https://github.com/FossifyOrg/Clock) | Handy, lightweight, open-source clock app with essential features. | — | 736 | GPL-3.0 | `Mob` |
-| [**AppImage Pool**](https://github.com/prateekmedia/appimagepool) | A simple, modern AppImageHub Client. | — | 729 | GPL-3.0 | `D` |
-| [**Clock You**](https://github.com/you-apps/ClockYou) | Privacy focused clock app build with MD3 | — | 714 | GPL-3.0 | `Mob` |
+| [**Save Desktop**](https://github.com/vikdevelop/SaveDesktop) | Save your desktop configuration | — | 828 | GPL-3.0 | `D` |
+| [**Delta Patcher**](https://github.com/marco-calautti/DeltaPatcher) | Applies and creates patches in xdelta format | — | 811 | GPL-2.0 | `D` |
+| [**Fossify Clock Beta**](https://github.com/FossifyOrg/Clock) | Handy, lightweight, open-source clock app with essential features. | — | 737 | GPL-3.0 | `Mob` |
+| [**AppImage Pool**](https://github.com/prateekmedia/appimagepool) | A simple, modern AppImageHub Client. | — | 730 | GPL-3.0 | `D` |
+| [**Clock You**](https://github.com/you-apps/ClockYou) | Privacy focused clock app build with MD3 | — | 717 | GPL-3.0 | `Mob` |
 | [**Touché**](https://github.com/JoseExposito/touche) | Multi-touch gestures | — | 656 | GPL-3.0 | `D` |
-| [**XClicker**](https://github.com/robiot/xclicker) | Fast gui autoclicker for x11 linux desktops | — | 649 | GPL-3.0 | `D` |
+| [**XClicker**](https://github.com/robiot/xclicker) | Fast gui autoclicker for x11 linux desktops | — | 650 | GPL-3.0 | `D` |
 | [**Unit Converter**](https://github.com/ferraridamiano/ConverterNOW) | Simple unit and currency converter | — | 636 | GPL-3.0 | `D` `Mob` |
 | [**Simple Alarm Clock**](https://github.com/yuriykulikov/AlarmClock) | Improved alarm clock | — | 623 | — | `Mob` |
 | [**Wasted**](https://github.com/x13a/Wasted) | Lock a device and wipe its data on emergency | — | 606 | GPL-3.0 | `Mob` |
@@ -51,15 +50,15 @@
 | [**PlayOnLinux 4**](https://github.com/PlayOnLinux/POL-POM-4) | Graphical front-end for Wine | — | 498 | GPL-3.0 | `D` |
 | [**Smile**](https://github.com/mijorus/smile) | An emoji picker | — | 466 | GPL-3.0 | `D` |
 | [**Cofi - Brew Timer**](https://github.com/rozPierog/Cofi) | Open-source coffee timer. Easy-to-use interface. Perfect cup every time! | — | 446 | GPL-3.0 | `Mob` |
-| [**ReManager**](https://github.com/rmitchellscott/reManager) | Manage mods on reMarkable tablets | — | 420 | GPL-3.0 | `D` |
-| [**Rewaita**](https://github.com/SwordPuffin/Rewaita) | Bring color to Adwaita | — | 407 | GPL-3.0 | `D` |
-| [**Mango Juice**](https://github.com/radiolamp/mangojuice) | Customizable performance display | — | 399 | GPL-3.0 | `D` |
-| [**ASHPD Demo**](https://github.com/bilelmoussaoui/ashpd) | Play with portals | — | 385 | MIT | `D` |
-| [**TimeR Machine**](https://github.com/timer-machine/timer-machine-android) | A highly customizable interval timer | — | 377 | GPL-3.0 | `Mob` |
+| [**ReManager**](https://github.com/rmitchellscott/reManager) | Manage mods on reMarkable tablets | — | 425 | GPL-3.0 | `D` |
+| [**Rewaita**](https://github.com/SwordPuffin/Rewaita) | Bring color to Adwaita | — | 413 | GPL-3.0 | `D` |
+| [**Mango Juice**](https://github.com/radiolamp/mangojuice) | Customizable performance display | — | 402 | GPL-3.0 | `D` |
+| [**ASHPD Demo**](https://github.com/bilelmoussaoui/ashpd) | Play with portals | — | 386 | MIT | `D` |
+| [**TimeR Machine**](https://github.com/timer-machine/timer-machine-android) | A highly customizable interval timer | — | 375 | GPL-3.0 | `Mob` |
 | [**Binjr**](https://github.com/binjr/binjr) | Browse time series | — | 371 | Apache-2.0 | `D` |
 | [**QRAlarm**](https://github.com/sweakpl/qralarm-android) | Disable alarms with a QR scanner | — | 356 | GPL-3.0 | `Mob` |
 | [**Flemozi**](https://github.com/krtirtho/flemozi) | Advanced⚡ Emoji Picker😀 for Linux🐧, Windows🪟 and macOS🍎 | — | 330 | GPL-3.0 | `D` |
-| [**Ripple: respond when panicking**](https://github.com/guardianproject/ripple) | Trigger apps to protect your privacy when in anxious or panic situations | — | 305 | GPL-3.0 | `Mob` |
+| [**Ripple: respond when panicking**](https://github.com/guardianproject/ripple) | Trigger apps to protect your privacy when in anxious or panic situations | — | 304 | GPL-3.0 | `Mob` |
 | [**qrtool**](https://github.com/sorairolake/qrtool) | Utility for encoding or decoding QR code | — | 302 | — | `CLI` |
 | [**SecScanQR**](https://github.com/Fr4gorSoftware/SecScanQR) | The QR code scanner/generator that cares about your privacy | — | 271 | GPL-3.0 | `Mob` |
 | [**Hisn Elmoslem - Azkar & Dua**](https://github.com/muslimpack/HisnElmoslem_App) | Comprehensive Azkar & Dua app from Hisn Elmoslem. | — | 250 | GPL-3.0 | `Mob` |
@@ -67,27 +66,27 @@
 | [**Tweaks**](https://github.com/cosmic-ext-orbit/cosmic-ext-tweaks) | Beyond the limits of your desktop | — | 207 | GPL-3.0 | `D` |
 | [**FlipClock**](https://github.com/AlynxZhou/flipclock) | A flip clock screensaver supported by SDL2. | — | 199 | Apache-2.0 | `D` |
 | [**Sleep Timer**](https://github.com/SimonMarquis/SleepTimer) | Simplest Sleep Timer | — | 188 | Apache-2.0 | `Mob` |
-| [**Luminance**](https://github.com/sidevesh/Luminance) | Control brightness of displays | — | 186 | GPL-3.0 | `D` |
+| [**Luminance**](https://github.com/sidevesh/Luminance) | Control brightness of displays | — | 185 | GPL-3.0 | `D` |
 | [**Add Water**](https://github.com/largestgithubuseronearth/addwater) | Keep Firefox in fashion | — | 181 | GPL-3.0 | `D` |
 | [**VibrantLinux**](https://github.com/libvibrant/vibrantLinux) | System utility to adjust color saturation of X11 screens | — | 178 | GPL-3.0 | `D` |
 | [**AAT**](https://github.com/bailuk/AAT) | Track your outdoor activities | — | 177 | GPL-3.0 | `D` `Mob` |
+| [**OpenterfaceQT**](https://github.com/TechxArtisanStudio/Openterface_QT) | App control openterface-Mini-KVM | — | 172 | AGPL-3.0 | `D` |
 | [**Tuhi**](https://github.com/tuhiproject/tuhi) | Utility to download drawings from the Wacom Ink range of devices | — | 172 | GPL-2.0 | `D` |
-| [**OpenterfaceQT**](https://github.com/TechxArtisanStudio/Openterface_QT) | App control openterface-Mini-KVM | — | 170 | AGPL-3.0 | `D` |
 | [**Watchmate**](https://github.com/azymohliad/watchmate) | Manage your PineTime | — | 167 | GPL-3.0 | `D` |
 | [**Millisecond**](https://github.com/gaheldev/Millisecond) | Optimize for low latency | — | 160 | GPL-3.0 | `D` |
 | [**Private Lock**](https://github.com/wesaphzt/privatelock) | Lock your phone from its movement force | — | 154 | GPL-3.0 | `Mob` |
 | [**fastk**](https://github.com/thegenemyers/FASTK) | K-mer counter for high-fidelity shotgun datasets | — | 150 | Other | `CLI` |
 | [**Flatpak External Data Checker**](https://github.com/flathub-infra/flatpak-external-data-checker) | Check updates to external data in Flatpak manifests | — | 147 | GPL-2.0 | `D` |
-| [**Flatsweep**](https://github.com/giantpinkrobots/flatsweep) | Flatpak leftover cleaner | — | 143 | MPL-2.0 | `D` |
+| [**Flatsweep**](https://github.com/giantpinkrobots/flatsweep) | Flatpak leftover cleaner | — | 144 | MPL-2.0 | `D` |
 | [**Hushboard**](https://github.com/stuartlangridge/hushboard) | Mute your mic while you’re typing | — | 142 | MIT | `D` |
 | [**OpenNumismat**](https://github.com/OpenNumismat/open-numismat) | Custom coin collection catalog | — | 142 | GPL-3.0 | `D` |
 | [**Pins**](https://github.com/fabrialberio/Pins) | Create and edit app shortcuts | — | 138 | GPL-3.0 | `D` |
 | [**Ignition**](https://github.com/flattool/ignition) | Manage startup apps and scripts | — | 137 | GPL-3.0 | `D` |
 | [**Share Preview**](https://github.com/rafaelmardojai/share-preview) | Test social media cards locally | — | 127 | GPL-3.0 | `D` |
-| [**EspansoGUI**](https://github.com/unobserved-io/espanso-gui) | GUI interface for espanso | — | 123 | GPL-3.0 | `D` |
-| [**Mihrab: The Muslim Companion**](https://github.com/MihrabHQ/Mihrab) | Prayer times matching Diyanet, Kemenag & more to the minute. Quran, dua, qibla. | — | 110 | AGPL-3.0 | `Mob` |
+| [**EspansoGUI**](https://github.com/unobserved-io/espanso-gui) | GUI interface for espanso | — | 122 | GPL-3.0 | `D` |
+| [**Mihrab: The Muslim Companion**](https://github.com/MihrabHQ/Mihrab) | Prayer times matching Diyanet, Kemenag & more to the minute. Quran, dua, qibla. | — | 109 | AGPL-3.0 | `Mob` |
 | [**Passes**](https://github.com/pablo-s/passes) | Manage your digital passes | — | 109 | GPL-3.0 | `D` |
-| [**Sane Break**](https://github.com/AllanChain/sane-break) | Break reminder, no mindless skips | — | 107 | GPL-3.0 | `D` |
+| [**Sane Break**](https://github.com/AllanChain/sane-break) | Break reminder, no mindless skips | — | 108 | GPL-3.0 | `D` |
 | [**Collector**](https://github.com/mijorus/collector) | Drag and Drop to the next level | — | 105 | GPL-3.0 | `D` |
 | [**QRshare**](https://github.com/mrwm/QRshare) | Generate QR codes on share intent | — | 101 | Apache-2.0 | `Mob` |
 | [**Tauno Serial Plotter**](https://github.com/taunoe/tauno-serial-plotter) | Serial plotter | — | 101 | GPL-3.0 | `D` |
@@ -96,8 +95,8 @@
 | [**Paranoid's Pal - Privacy Lock**](https://github.com/hardalgorithm/ParanoidsPal-PrivacyLock) | Unlock Privacy, Secure Your World | — | 95 | GPL-3.0 | `Mob` |
 | [**Dharmik Online**](https://github.com/shub39/Dharmik) | Browse Bhagavad Gita | — | 92 | GPL-3.0 | `Mob` |
 | [**Dippi**](https://github.com/cassidyjames/dippi) | Calculate display info like DPI | — | 92 | GPL-3.0 | `D` |
+| [**Spedread**](https://github.com/Darazaki/Spedread) | GTK speed reading software: Read like a speedrunner! | — | 92 | GPL-3.0 | `D` |
 | [**Play Timer**](https://github.com/efogdev/mpris-timer) | Native-feeling timers | — | 91 | MIT | `D` |
-| [**Spedread**](https://github.com/Darazaki/Spedread) | GTK speed reading software: Read like a speedrunner! | — | 91 | GPL-3.0 | `D` |
 | [**Simple Counter**](https://github.com/quicksc0p3r/simplecounter) | Keep track of things | — | 89 | Apache-2.0 | `Mob` |
 | [**Inspector**](https://github.com/Nokse22/inspector) | View information about your system | — | 87 | GPL-3.0 | `D` |
 | [**Linux Theme Store**](https://github.com/debasish-patra-1987/linuxthemestore) | Browse, preview, and install desktop themes | — | 87 | GPL-3.0 | `D` |
@@ -106,18 +105,18 @@
 | [**Mini Text**](https://github.com/Nokse22/mini-text) | Ephemeral scratch pad | — | 83 | GPL-3.0 | `D` |
 | [**Yet Another Framework Interface**](https://github.com/Steve-Tech/YAFI) | YAFI is another GUI for the Framework Laptop Embedded Controller | — | 82 | GPL-2.0 | `D` |
 | [**Teleprompter**](https://github.com/Nokse22/teleprompter) | Stay on track during speeches | — | 79 | GPL-3.0 | `D` |
-| [**SimpleReminder**](https://github.com/felixwiemuth/SimpleReminder) | Quickly create reminders and get notified later | — | 77 | Other | `Mob` |
+| [**SimpleReminder**](https://github.com/felixwiemuth/SimpleReminder) | Quickly create reminders and get notified later | — | 78 | Other | `Mob` |
 | [**ProgressBars**](https://github.com/mattvchandler/progressbars) | A simple timer / countdown app | — | 75 | MIT | `Mob` |
-| [**WiiLink Patcher**](https://github.com/WiiLink24/WiiLink-Patcher-GUI) | Revive WiiConnect24 channels | — | 73 | MPL-2.0 | `D` |
-| [**NFC Alarm Clock**](https://github.com/gabeg805/NFC-Alarm-Clock) | Customizable and feature-rich alarm clock app. | — | 72 | GPL-3.0 | `Mob` |
+| [**WiiLink Patcher**](https://github.com/WiiLink24/WiiLink-Patcher-GUI) | Revive WiiConnect24 channels | — | 74 | MPL-2.0 | `D` |
+| [**NFC Alarm Clock**](https://github.com/gabeg805/NFC-Alarm-Clock) | Customizable and feature-rich alarm clock app. | — | 73 | GPL-3.0 | `Mob` |
 | [**LibreLinkUpDesktop**](https://github.com/Crazy-Marvin/LibreLinkUpDesktop) | This is a desktop application that fetches your blood sugar from LibreLinkUp | — | 67 | Apache-2.0 | `D` |
 | [**Timer**](https://github.com/vikdevelop/timer) | Simple countdown timer | — | 67 | GPL-3.0 | `D` |
-| [**Al-Azan - Prayer Times**](https://github.com/meypod/al-azan-compose) | Privacy focused open-source muslim Adhan (islamic prayer times) and qibla app | — | 64 | AGPL-3.0 | `Mob` |
+| [**Al-Azan - Prayer Times**](https://github.com/meypod/al-azan-compose) | Privacy focused open-source muslim Adhan (islamic prayer times) and qibla app | — | 65 | AGPL-3.0 | `Mob` |
 | [**Timed Shutdown [No Root]**](https://github.com/maforn/TimedShutdownAndroid) | This app emulates manual gestures to power off the phone. | — | 64 | GPL-3.0 | `Mob` |
 | [**EVE Preview Manager**](https://github.com/h0lylag/EVE-Preview-Manager) | Utility for EVE Online multiboxing with real-time previews and hotkeys | — | 63 | MIT | `D` |
+| [**Scriptorium**](https://github.com/cgueret/Scriptorium) | Design and write manuscripts | — | 62 | GPL-3.0 | `D` |
 | [**QRCode & Barcode scanner**](https://github.com/AndreMiras/QrScan) | QR Code & Barcode scanner cross-platform application | — | 61 | MIT | `Mob` |
 | [**Qadaa**](https://github.com/muslimpack/Qadaa) | Helps you to organize your missed prayers and fasting. | — | 60 | GPL-3.0 | `Mob` |
-| [**Scriptorium**](https://github.com/cgueret/Scriptorium) | Design and write manuscripts | — | 60 | GPL-3.0 | `D` |
 | [**Flatpak Builder Flatpak**](https://github.com/flathub/org.flatpak.Builder) | Flatpak Builder Flatpak (org.flatpak.Builder) | — | 58 | — | `D` |
 | [**Netsleuth**](https://github.com/vmkspv/netsleuth) | Calculate IP subnets | — | 57 | GPL-3.0 | `D` |
 | [**My Quran - قرآني**](https://github.com/dmouayad/my_quran) | A lightweight, offline Quran with search | — | 56 | GPL-3.0 | `Mob` |
@@ -133,42 +132,43 @@
 | [**Valuta**](https://github.com/ideveCore/valuta) | Convert between currencies | — | 47 | GPL-3.0 | `D` |
 | [**ReReminder**](https://github.com/ProfessorQuantumUniverse/reReminder) | Open-source recurring reminders, many timers, own schedules, no tracking. | — | 46 | GPL-3.0 | `Mob` |
 | [**Chibe**](https://github.com/raatmarien/chibe) | Vibrates to remind you of the time | — | 45 | GPL-3.0 | `Mob` |
-| [**Redumper GUI**](https://github.com/Deterous/Redumper-GUI) | Dump optical discs with a graphical interface | — | 43 | GPL-3.0 | `D` |
-| [**Emojify**](https://github.com/riothedev/emojify) | Find and copy emojis quickly | — | 42 | GPL-3.0 | `D` |
+| [**Redumper GUI**](https://github.com/Deterous/Redumper-GUI) | Dump optical discs with a graphical interface | — | 44 | GPL-3.0 | `D` |
+| [**Emojify**](https://github.com/riothedev/emojify) | Find and copy emojis quickly | — | 43 | GPL-3.0 | `D` |
 | [**Keenetic Manager**](https://github.com/Toxblh/Keenetic-Manager) | Provides the ability to manage some features of the Keenetic router more easily | — | 42 | MIT | `D` |
 | [**Telegraph**](https://github.com/fkinoshita/Telegraph) | Write and decode morse | — | 42 | GPL-3.0 | `D` |
+| [**C2K — Couch to 5K & 10K**](https://github.com/AnalogGhost/c2k) | Offline Couch to 5K & 10K trainer with voice cues. No ads, no tracking. | — | 41 | GPL-3.0 | `Mob` |
 | [**Shortcut**](https://github.com/andreibachim/shortcut) | Make app shortcuts | — | 41 | GPL-3.0 | `D` |
 | [**Clairvoyant**](https://github.com/cassidyjames/clairvoyant) | Ask questions, get psychic answers | — | 40 | GPL-3.0 | `D` |
-| [**C2K — Couch to 5K & 10K**](https://github.com/AnalogGhost/c2k) | Offline Couch to 5K & 10K trainer with voice cues. No ads, no tracking. | — | 39 | GPL-3.0 | `Mob` |
-| [**Lux Alarm**](https://github.com/salmundani/LuxAlarm) | Wake up with light! This alarm can only be turned off when your room is bright | — | 38 | GPL-3.0 | `Mob` |
+| [**Lux Alarm**](https://github.com/salmundani/LuxAlarm) | Wake up with light! This alarm can only be turned off when your room is bright | — | 39 | GPL-3.0 | `Mob` |
 | [**Vakt-i Salah**](https://github.com/eminfedar/vaktisalah-gtk-rs) | Simple prayer/adhan times app | — | 38 | MIT | `D` |
 | [**Wardrobe**](https://github.com/SwordPuffin/Wardrobe) | Prettify your desktop effortlessly | — | 38 | GPL-3.0 | `D` |
 | [**Wineglass**](https://github.com/aggalex/Wineglass) | A GUI for Wine | — | 38 | GPL-3.0 | `D` |
 | [**Length**](https://github.com/herve4m/length) | Measure objects on screen | — | 37 | GPL-3.0 | `D` |
 | [**Barcode Buddy**](https://github.com/Forceu/barcodebuddy-android) | App for Barcode Buddy | — | 35 | GPL-3.0 | `Mob` |
+| [**LocReminder**](https://github.com/zaifears/locreminder) | Reminds you at the right place | — | 35 | Other | `Mob` |
 | [**Wifi QR Code Creator**](https://github.com/hacker1024/android-wifi-qr-code-generator) | View Wi-Fi credentials and share networks as QR codes | — | 35 | GPL-3.0 | `Mob` |
-| [**LocReminder**](https://github.com/zaifears/locreminder) | Reminds you at the right place | — | 34 | Other | `Mob` |
 | [**Memorado**](https://github.com/wbernard/Memorado) | Memorize anything | — | 34 | GPL-3.0 | `D` |
 | [**PS2 Pnacher**](https://github.com/Snaggly/PS2_Pnacher) | Applying Pnaches directly to PS2 ISOs. | — | 34 | GPL-3.0 | `D` |
+| [**De Fide**](https://github.com/tristinbaker/DeFide) | Offline Catholic app for prayer, Scripture, novenas, and the Rosary. | — | 33 | AGPL-3.0 | `Mob` |
 | [**Alarm Klock**](https://github.com/kraigs-android/kraigsandroid) | An alarm clock | — | 32 | — | `Mob` |
-| [**De Fide**](https://github.com/tristinbaker/DeFide) | Offline Catholic app for prayer, Scripture, novenas, and the Rosary. | — | 32 | AGPL-3.0 | `Mob` |
 | [**vtclock**](https://github.com/dse/vtclock) | Text-mode fullscreen digital clock | — | 32 | GPL-2.0 | `CLI` |
+| [**Ambio: Focus Timer & Sounds**](https://github.com/jaimebg/Ambio) | Blend up to 3 of 12 ambient sounds into a focus soundscape you build yourself | — | 31 | MIT | `Mob` |
 | [**Electron Sample App**](https://github.com/flathub/org.flathub.electron-sample-app) | Sample Electron application for the Flatpak tutorial | — | 31 | GPL-3.0 | `D` |
 | [**[lWS.QR] lightweight Web Server QR code**](https://github.com/mvbasov/lWS.QR) | Ilightweight Web Server QR code companion application | — | 30 | MIT | `Mob` |
-| [**Ambio: Focus Timer & Sounds**](https://github.com/jaimebg/Ambio) | Blend up to 3 of 12 ambient sounds into a focus soundscape you build yourself | — | 30 | MIT | `Mob` |
 | [**Binary**](https://github.com/fizzyizzy05/binary) | Convert numbers between bases | — | 30 | GPL-3.0 | `D` |
 | [**Picard Barcode Scanner**](https://github.com/phw/PicardBarcodeScanner) | Simplifies tagging your CDs and LPs with MusicBrainz Picard | — | 30 | GPL-3.0 | `Mob` |
+| [**Timezones**](https://github.com/hernantz/timezones) | World time clocks with native GTK4 UI | — | 30 | GPL-3.0 | `D` |
 | [**Aka Alarm**](https://github.com/seeingred/aka-alarm) | Wakes you within a 30-min window when you start stirring | — | 29 | MIT | `Mob` |
-| [**Timezones**](https://github.com/hernantz/timezones) | World time clocks with native GTK4 UI | — | 29 | GPL-3.0 | `D` |
 | [**Pomolin**](https://github.com/lockedmutex/Pomolin) | Focus on what matters | — | 28 | AGPL-3.0 | `D` |
 | [**Tranquil Stopwatch**](https://github.com/tibarj/tranquilstopwatch) | Stopwatch with current time display for long, non-interactive sessions. | — | 28 | GPL-3.0 | `Mob` |
 | [**Bible Lock Screen**](https://github.com/DaKlok/BibleLockScreen) | Daily Bible verse on your lock screen wallpaper | — | 27 | Apache-2.0 | `Mob` |
 | [**Interval Timer**](https://github.com/randombits-dev/interval-timer) | The simplest interval timer you can imagine | — | 26 | MIT | `Mob` |
 | [**QLogExplorer**](https://github.com/rafaelfassi/qlogexplorer) | Fast log explorer with advanced tools | — | 26 | GPL-3.0 | `D` |
 | [**Stochastic Reminder**](https://github.com/tcoppex/stochastic-reminder) | Fixed and random reminder scheduler. | — | 26 | GPL-3.0 | `Mob` |
-| [**Hadith Searcher**](https://github.com/MAymanKH/HadithSearcher) | Search Arabic hadiths, read explanations, and save them for offline reading | — | 24 | GPL-3.0 | `Mob` |
+| [**Hadith Searcher**](https://github.com/MAymanKH/HadithSearcher) | Search Arabic hadiths, read explanations, and save them for offline reading | — | 25 | GPL-3.0 | `Mob` |
 | [**Compose Stopwatch**](https://github.com/JustDeax/ComposeStopwatch) | Stopwatch in the Material You theme, designed for ease of use and best features | — | 23 | Apache-2.0 | `Mob` |
 | [**Repeat Me**](https://github.com/SamarthDesai01/RepeatMe) | Schedule custom, interval based reminders | — | 23 | Apache-2.0 | `Mob` |
+| [**Privacy QR And Barcode Scanner**](https://github.com/Laert-Android/Privacy-QR-And-Barcode-Scanner) | Fast, offline QR code and barcode scanner - no tracking, no ads | — | 22 | GPL-3.0 | `Mob` |
 | [**ShareAsQR**](https://github.com/mikulash/ShareAsQR) | A lightweight app for QR code generation from text or sharing from other apps. | — | 22 | MIT | `Mob` |
 | [**Enthusiast Tea Timer**](https://github.com/Sesu8642/InfusionTimer) | Tea timer for Gong Fu and western style brewing for true enthusiasts. | — | 21 | GPL-3.0 | `Mob` |
 | [**Giant Stopwatch**](https://github.com/arpruss/simplestopwatch) | Stopwatch and clock with giant digits | — | 21 | Other | `Mob` |
@@ -176,7 +176,6 @@
 | [**Runemaster**](https://github.com/johnfactotum/runemaster) | Unleash the magic of Unicode characters | — | 21 | GPL-3.0 | `D` |
 | [**Atomic**](https://github.com/AM2R-Community-Developers/Atomic) | A mod packaging toolchain for AM2R mods. | — | 20 | GPL-3.0 | `D` |
 | [**Poliedros**](https://github.com/kriptolix/Poliedros) | Roll multi-type dice | — | 20 | GPL-3.0 | `D` |
-| [**Privacy QR And Barcode Scanner**](https://github.com/Laert-Android/Privacy-QR-And-Barcode-Scanner) | Fast, offline QR code and barcode scanner - no tracking, no ads | — | 20 | GPL-3.0 | `Mob` |
 | [**QR Scanner**](https://github.com/YoussefLasheen/qr) | A QR code scanner/generator | — | 20 | MIT | `D` |
 | [**Stretch Break**](https://github.com/pieterdd/StretchBreak) | Reminds you to take regular breaks | — | 20 | GPL-3.0 | `D` |
 | [**Outlet**](https://github.com/jardon/outlet) | App management client | — | 19 | GPL-3.0 | `D` |
@@ -184,15 +183,15 @@
 | [**Chance**](https://github.com/zelikos/rannum) | Roll the dice | — | 18 | GPL-3.0 | `D` |
 | [**DungeonJournal**](https://github.com/trytonlux/DungeonJournal) | A 5e Character Manager | — | 18 | GPL-3.0 | `D` |
 | [**Epoch**](https://github.com/RealNoitasinagro/epoch) | Time display for nerds: Unix, sidereal, binary clocks & more. | — | 18 | GPL-3.0 | `Mob` |
+| [**Noise Timer**](https://github.com/chmouel/noise-timer) | Calming white, pink, and brown noise with a sleep timer | — | 18 | MIT | `Mob` |
 | [**Aktivpause to Go**](https://github.com/SecUSo/Aktivpause) | App to integrate planned breaks into your day. | — | 17 | GPL-3.0 | `Mob` |
-| [**Noise Timer**](https://github.com/chmouel/noise-timer) | Calming white, pink, and brown noise with a sleep timer | — | 17 | MIT | `Mob` |
 | [**PMIM**](https://github.com/fm-elpac/pmim-ibus) | Chinese pinyin input method | — | 17 | GPL-3.0 | `D` |
 | [**Prayer mode**](https://github.com/prayermode/prayermode) | Automatic Do Not Disturb for Islamic prayer times - Your Salah first. | — | 17 | GPL-3.0 | `Mob` |
+| [**Aya: Quran, Hadith & Prayer Times**](https://github.com/Cancelllls/Aya) | Offline Quran with 10 Qira'at, Hadith, prayer times, adhan, azkar & qibla. | — | 15 | MIT | `Mob` |
 | [**CTL Dash**](https://github.com/nikelaz/ctldash) | Manage services | — | 15 | MPL-2.0 | `D` |
 | [**Deep Dive**](https://github.com/tanaybhomia/DeepDive) | Stay focused with strict limits | — | 15 | GPL-3.0 | `D` |
 | [**KonbuCase**](https://github.com/ryonakano/konbucase) | Convert case in your text | — | 15 | GPL-3.0 | `D` |
 | [**ThemeGenerator**](https://github.com/ThiefMD/theme-generator) | Generate Styles with Style. | — | 15 | MIT | `D` |
-| [**Aya: Quran, Hadith & Prayer Times**](https://github.com/Cancelllls/Aya) | Offline Quran with 10 Qira'at, Hadith, prayer times, adhan, azkar & qibla. | — | 14 | MIT | `Mob` |
 | [**Flashy Alarm**](https://github.com/yahyatinani/flashy-alarm) | Turn on flashlight/torch when alarm goes off. | — | 14 | GPL-3.0 | `Mob` |
 | [**HashVerifier**](https://github.com/ostapkonst/HashVerifier) | Checksum generation and verification | — | 14 | MIT | `D` |
 | [**Stopwatch**](https://github.com/mueller-ma/Stopwatch) | Stopwatch as quick tile | — | 14 | Apache-2.0 | `Mob` |
@@ -202,23 +201,23 @@
 | [**Camp Counselor**](https://github.com/line72/campcounselor) | Bandcamp.com Wishlist Manager | — | 12 | GPL-3.0 | `D` |
 | [**Kefir Control**](https://github.com/raulmoralesruiz/kefir-control) | Minimalist app to track milk kefir, water kefir, and kombucha fermentation times | — | 12 | AGPL-3.0 | `Mob` |
 | [**Rental Calc**](https://github.com/brarcher/rental-calc) | Evaluate rental property investment prospects | — | 12 | GPL-3.0 | `Mob` |
+| [**Huda**](https://github.com/abdulwahed-s/huda) | Prayer times, Quran, Qibla, Tasbih, Adhkar and more — your Islamic companion | — | 11 | MIT | `Mob` |
 | [**FallASleep - Device sleep timer**](https://github.com/moritzgloeckl/FallASleep) | Lock the screen after a timer runs out. | — | 10 | MIT | `Mob` |
 | [**Octal Sun Time**](https://github.com/votacom/octalsuntime) | A clock for solar time in the octal number system | — | 10 | GPL-3.0 | `Mob` |
+| [**QR Code Displayer**](https://github.com/cbdm/QRCodeDisplayer) | Reconstruct damaged or blurry QR codes entirely on-device for easy scanning. | — | 10 | MIT | `Mob` |
 | [**Salatok**](https://github.com/adenlall/salatok-gtk) | Get all day prayer times | — | 10 | Other | `D` |
+| [**AlarmClock Deluxe (Wecker, Uhr, Timer, Stoppuhr)**](https://github.com/RapidAppCoder/mighty-alarm-clock) | Alarm, clock, timer and stopwatch with advanced alarm tools | — | 9 | GPL-3.0 | `Mob` |
 | [**Cyclic Alarms**](https://github.com/pramodbeema/cyclic-alarms) | Alarm app for shift schedules — repeats every N days, not just weekly | — | 9 | Apache-2.0 | `Mob` |
-| [**Huda**](https://github.com/abdulwahed-s/huda) | Prayer times, Quran, Qibla, Tasbih, Adhkar and more — your Islamic companion | — | 9 | MIT | `Mob` |
 | [**JRomManager**](https://github.com/optyfr-org/JRomManager) | A Mame and Retrogaming Rom Manager | — | 9 | GPL-2.0 | `D` |
 | [**Picker**](https://github.com/mezoahmedii/picker) | Randomly pick something to do | — | 9 | GPL-3.0 | `D` |
-| [**QR Code Displayer**](https://github.com/cbdm/QRCodeDisplayer) | Reconstruct damaged or blurry QR codes entirely on-device for easy scanning. | — | 9 | MIT | `Mob` |
-| [**AlarmClock Deluxe (Wecker, Uhr, Timer, Stoppuhr)**](https://github.com/RapidAppCoder/mighty-alarm-clock) | Alarm, clock, timer and stopwatch with advanced alarm tools | — | 8 | GPL-3.0 | `Mob` |
 | [**GX52**](https://github.com/leinardi/gx52) | Configure your X52 joystick | — | 8 | GPL-3.0 | `D` |
 | [**Wake Me**](https://github.com/anka1981/WeckMich) | Alarm clock for alternating weeks, timetables and rules like every 1st Tuesday | — | 8 | GPL-3.0 | `Mob` |
 | [**Dynamic Night Light**](https://github.com/quaddy-services/DynamicNightLight) | Low brightness clock | — | 7 | — | `Mob` |
+| [**Turbo Clicker**](https://github.com/heathcliff26/turbo-clicker) | Graphical auto-clicker app | — | 7 | Apache-2.0 | `D` |
 | [**CPR Beat**](https://github.com/alessioalcini/cpr-beat) | Offline CPR metronome: 100–120 bpm, 30:2 mode, rescuer-switch timer | — | 6 | GPL-3.0 | `Mob` |
 | [**HIIT**](https://github.com/ATryder/HIIT) | Interval timer | — | 6 | Other | `Mob` |
 | [**Malarm**](https://github.com/adriablo/malarm) | Flexible no-frills alarm scheduler, free and open source | — | 6 | MIT | `Mob` |
 | [**Pulse**](https://github.com/srpvpn/pulse) | Local-first burnout and energy tracking for GNOME | — | 6 | GPL-3.0 | `D` |
-| [**Turbo Clicker**](https://github.com/heathcliff26/turbo-clicker) | Graphical auto-clicker app | — | 6 | Apache-2.0 | `D` |
 | [**Box Breathing**](https://github.com/cosmoslab58/box-breathing) | Lightweight 50 KB box breathing timer that ticks the seconds out loud | — | 5 | MIT | `Mob` |
 | [**Ethic QR Scanner**](https://github.com/IDEH-Labs/ethic-qr-scanner) | An offline QR and barcode scanner that never opens links automatically. | — | 5 | GPL-3.0 | `Mob` |
 | [**EventRecorder**](https://github.com/FedericoCalzoni/EventRecorder) | Record Timed Events | — | 5 | MIT | `D` |
@@ -232,11 +231,11 @@
 | [**Timer Bundle**](https://github.com/hitchclimber/universaltimers) | Flexible interval timers for sports training with dynamic duration control | — | 4 | GPL-2.0 | `Mob` |
 | [**DataStopwatch**](https://github.com/seoulcodingcafe/DataStopwatch) | Stopwatch, but for data usage | — | 3 | GPL-3.0 | `Mob` |
 | [**Deliveries**](https://github.com/danst0/deliveries) | DHL Shipment Tracker | — | 3 | AGPL-3.0 | `D` |
+| [**Lepse**](https://github.com/lepsehq/lepse) | Personal focus companion | — | 3 | Other | `D` |
 | [**LoanPro**](https://github.com/mkaltner/LoanPro) | Fast mortgage, auto, credit, and personal loan calculations | — | 3 | Apache-2.0 | `Mob` |
 | [**Reminder Mate 2.0**](https://github.com/qspapps-com/ReminderMate2) | Simple, private, offline & ad-free reminder app built with Material 3. | — | 3 | GPL-3.0 | `Mob` |
 | [**Bpm2fps**](https://github.com/breadmakesyoufull/bpm2fps) | Match beats to frames for animation | — | 2 | MIT | `D` |
 | [**JustQuran**](https://github.com/awaism257/justquran) | Free, ad-free Quran reader with IndoPak Arabic, English and Urdu translations. | — | 2 | Other | `Mob` |
-| [**Lepse**](https://github.com/lepsehq/lepse) | Personal focus companion | — | 2 | Other | `D` |
 | [**LifeMeter**](https://github.com/cocodedk/lifemeter) | Your birthdate turned into a live dashboard of numbers about your life | — | 2 | Other | `Mob` |
 | [**Minimal Currency Converter**](https://github.com/simone-05/currency-converter-app) | Offline, manual input, minimal currency converter | — | 2 | AGPL-3.0 | `Mob` |
 | [**Nift**](https://github.com/nift-dev/nift) | Fast dependency-aware website generator | — | 2 | MIT | `CLI` `D` |

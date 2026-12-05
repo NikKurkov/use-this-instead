@@ -963,6 +963,27 @@
      ]
     },
     {
+     "for": "Obsidian",
+     "use": "Zettlr",
+     "repo": "Zettlr/Zettlr",
+     "desc": "Markdown editor that works on a plain folder of .md files; wiki links, citations, export.",
+     "desc_tr": "Düz .md klasörü üzerinde çalışan Markdown düzenleyici; wiki bağlantıları, kaynakça, dışa aktarma.",
+     "tags": [
+      "desktop"
+     ]
+    },
+    {
+     "for": "Obsidian",
+     "use": "SilverBullet",
+     "repo": "silverbulletmd/silverbullet",
+     "desc": "Self-hosted Markdown notes in plain files with [[links]], backlinks and queries; works in any browser.",
+     "desc_tr": "Düz dosyalarda kendi sunucunda Markdown notlar; [[bağlantı]], geri bağlantı ve sorgular; her tarayıcıda çalışır.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
      "for": "Evernote, OneNote",
      "use": "Joplin",
      "repo": "laurent22/joplin",
