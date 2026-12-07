@@ -7,13 +7,13 @@
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
 | [**act**](https://github.com/nektos/act) ★ | Run GitHub Actions workflows locally. | GitHub Actions (local runs) | 72.9k | MIT | `CLI` |
-| [**bat**](https://github.com/sharkdp/bat) | Clone of cat(1) with syntax highlighting and Git integration | — | 61.8k | Apache-2.0 | `CLI` |
+| [**bat**](https://github.com/sharkdp/bat) | Clone of cat(1) with syntax highlighting and Git integration | — | 61.9k | Apache-2.0 | `CLI` |
 | [**Gitea**](https://github.com/go-gitea/gitea) ★ | Lightweight self-hosted git service with Actions-compatible CI. | GitHub, Bitbucket | 59.5k | MIT | `W` `SH` |
-| [**gh**](https://github.com/cli/cli) | GitHub command-line tool | — | 47.5k | MIT | `CLI` |
+| [**gh**](https://github.com/cli/cli) | GitHub command-line tool | — | 47.6k | MIT | `CLI` |
 | [**nushell**](https://github.com/nushell/nushell) | Modern shell for the GitHub era | — | 41.3k | MIT | `CLI` |
 | [**git-delta**](https://github.com/dandavison/delta) | Syntax-highlighting pager for git and diff output | — | 33.1k | MIT | `CLI` |
 | [**jj**](https://github.com/jj-vcs/jj) | Git-compatible distributed version control system | — | 32.8k | Apache-2.0 | `CLI` |
-| [**Jenkins**](https://github.com/jenkinsci/jenkins) ★ | Automation server with thousands of plugins. | CircleCI, GitHub Actions | 26.8k | MIT | `SH` `W` |
+| [**Jenkins**](https://github.com/jenkinsci/jenkins) ★ | Automation server with thousands of plugins. | CircleCI, GitHub Actions | 26.9k | MIT | `SH` `W` |
 | [**dolt**](https://github.com/dolthub/dolt) | Git for Data | — | 25.1k | Apache-2.0 | `CLI` |
 | [**Renovate**](https://github.com/renovatebot/renovate) ★ | Automates dependency update pull requests. | Renovate Pro, Dependabot | 23.4k | AGPL-3.0 | `CLI` `SH` |
 | [**hub**](https://github.com/mislav/hub) | Add GitHub support to git on the command-line | — | 23k | MIT | `CLI` |
@@ -38,7 +38,7 @@
 | [**Concourse**](https://github.com/concourse/concourse) ★ | Pipeline-centric CI. | CircleCI | 7.9k | Apache-2.0 | `SH` |
 | [**git-standup**](https://github.com/nilbuild/git-standup) | Git extension to generate reports for standup meetings | — | 7.9k | MIT | `CLI` |
 | [**backlog-md**](https://github.com/MrLesk/Backlog.md) | Markdown‑native Task Manager & Kanban visualizer for any Git repository | — | 7.6k | MIT | `CLI` |
-| [**zizmor**](https://github.com/zizmorcore/zizmor) | Find security issues in GitHub Actions setups | — | 7.2k | MIT | `CLI` |
+| [**zizmor**](https://github.com/zizmorcore/zizmor) | Find security issues in GitHub Actions setups | — | 7.3k | MIT | `CLI` |
 | [**git-quick-stats**](https://github.com/git-quick-stats/git-quick-stats) | Simple and efficient way to access statistics in git | — | 7k | MIT | `CLI` |
 | [**bash-git-prompt**](https://github.com/magicmonty/bash-git-prompt) | Informative, fancy bash prompt for Git users | — | 6.9k | BSD-2-Clause | `CLI` |
 | [**grip**](https://github.com/joeyespo/grip) | GitHub Markdown previewer | — | 6.8k | MIT | `CLI` |
@@ -57,7 +57,6 @@
 | [**git-sizer**](https://github.com/github/git-sizer) | Compute various size metrics for a Git repository | — | 4.1k | MIT | `CLI` |
 | [**git-secret**](https://github.com/sobolevn/git-secret) | Bash-tool to store the private data inside a git repo | — | 4.1k | MIT | `CLI` |
 | [**tuicr**](https://github.com/agavra/tuicr) | Code review TUI with vim keybindings | — | 3.7k | MIT | `CLI` |
-| [**git-subrepo**](https://github.com/ingydotnet/git-subrepo) | Git Submodule Alternative | — | 3.6k | MIT | `CLI` |
 | [**gql**](https://github.com/AmrDeveloper/GQL) | Git Query language is a SQL like language to perform queries on .git files | — | 3.5k | MIT | `CLI` |
 | [**git-town**](https://github.com/git-town/git-town) | High-level command-line interface for Git | — | 3.4k | MIT | `CLI` |
 | [**wrkflw**](https://github.com/bahdotsh/wrkflw) | Validate and execute GitHub Actions workflows locally | — | 3.4k | MIT | `CLI` |
@@ -93,8 +92,8 @@
 | [**hk**](https://github.com/jdx/hk) | Git hook and pre-commit lint manager | — | 1.4k | MIT | `CLI` |
 | [**weave**](https://github.com/Ataraxy-Labs/weave) | Entity-level semantic merge driver for Git using tree-sitter | — | 1.4k | Apache-2.0 | `CLI` |
 | [**pinact**](https://github.com/suzuki-shunsuke/pinact) | Pins GitHub Actions to full hashes and versions | — | 1.3k | MIT | `CLI` |
-| [**ghr**](https://github.com/tcnksm/ghr) | Upload multiple artifacts to GitHub Release in parallel | — | 1.3k | MIT | `CLI` |
 | [**changelogen**](https://github.com/unjs/changelogen) | Generate Beautiful Changelogs using Conventional Commits | — | 1.3k | MIT | `CLI` |
+| [**ghr**](https://github.com/tcnksm/ghr) | Upload multiple artifacts to GitHub Release in parallel | — | 1.3k | MIT | `CLI` |
 | [**cocogitto**](https://github.com/cocogitto/cocogitto) | Conventional Commits toolbox | — | 1.2k | MIT | `CLI` |
 | [**dstask**](https://github.com/naggie/dstask) | Git-powered personal task tracker | — | 1.2k | MIT | `CLI` |
 | [**git-machete**](https://github.com/VirtusLab/git-machete) | Git repository organizer & rebase workflow automation tool | — | 1.2k | MIT | `CLI` |
@@ -107,55 +106,55 @@
 | [**pipelight**](https://github.com/crocuda/pipelight) | Self-hosted, lightweight CI/CD pipelines for small projects via CLI | — | 981 | GPL-2.0 | `CLI` |
 | [**ratchet**](https://github.com/sethvargo/ratchet) | Tool for securing CI/CD workflows with version pinning | — | 977 | Apache-2.0 | `CLI` |
 | [**git-delete-merged-branches**](https://github.com/hartwork/git-delete-merged-branches) | Command-line tool to delete merged Git branches | — | 921 | GPL-3.0 | `CLI` |
-| [**git-credential-oauth**](https://github.com/hickford/git-credential-oauth) | Git credential helper that authenticates in browser using OAuth | — | 899 | Apache-2.0 | `CLI` |
+| [**git-credential-oauth**](https://github.com/hickford/git-credential-oauth) | Git credential helper that authenticates in browser using OAuth | — | 901 | Apache-2.0 | `CLI` |
 | [**cargo-hack**](https://github.com/taiki-e/cargo-hack) | Cargo subcommand to provide options for testing and continuous integration | — | 887 | Apache-2.0 | `CLI` |
-| [**Desktop Plus**](https://github.com/desktop-plus/desktop-plus) | Git client for power users | — | 884 | MIT | `D` |
+| [**Desktop Plus**](https://github.com/desktop-plus/desktop-plus) | Git client for power users | — | 886 | MIT | `D` |
 | [**git-revise**](https://github.com/mystor/git-revise) | Rebase alternative for easy & efficient in-memory rebases and fixups | — | 866 | MIT | `CLI` |
-| [**gitup**](https://github.com/earwig/git-repo-updater) | Update multiple git repositories at once | — | 851 | MIT | `CLI` |
+| [**gitup**](https://github.com/earwig/git-repo-updater) | Update multiple git repositories at once | — | 852 | MIT | `CLI` |
 | [**hg-fast-export**](https://github.com/frej/fast-export) | Fast Mercurial to Git converter | — | 837 | — | `CLI` |
 | [**gitmux**](https://github.com/arl/gitmux) | Git status in tmux status bar | — | 802 | MIT | `CLI` |
-| [**git-spice**](https://github.com/abhinav/git-spice) | Manage stacked Git branches | — | 785 | GPL-3.0 | `CLI` |
-| [**chart-releaser**](https://github.com/helm/chart-releaser) | Hosting Helm Charts via GitHub Pages and Releases | — | 783 | Apache-2.0 | `CLI` |
-| [**raven**](https://github.com/CycodeLabs/raven) | Risk Analysis and Vulnerability Enumeration for CI/CD | — | 747 | Apache-2.0 | `CLI` |
+| [**git-spice**](https://github.com/abhinav/git-spice) | Manage stacked Git branches | — | 787 | GPL-3.0 | `CLI` |
+| [**chart-releaser**](https://github.com/helm/chart-releaser) | Hosting Helm Charts via GitHub Pages and Releases | — | 782 | Apache-2.0 | `CLI` |
+| [**raven**](https://github.com/CycodeLabs/raven) | Risk Analysis and Vulnerability Enumeration for CI/CD | — | 746 | Apache-2.0 | `CLI` |
+| [**gittuf**](https://github.com/gittuf/gittuf) | Security layer for Git repositories | — | 694 | Apache-2.0 | `CLI` |
 | [**tmux-sessionizer**](https://github.com/jrmoulton/tmux-sessionizer) | Tool for opening git repositories as tmux sessions | — | 691 | MIT | `CLI` |
 | [**darker**](https://github.com/akaihola/darker) | Apply Black formatting only in regions changed since last commit | — | 686 | Other | `CLI` |
-| [**gittuf**](https://github.com/gittuf/gittuf) | Security layer for Git repositories | — | 686 | Apache-2.0 | `CLI` |
 | [**stgit**](https://github.com/stacked-git/stgit) | Manage Git commits as a stack of patches | — | 679 | GPL-2.0 | `CLI` |
 | [**actions-up**](https://github.com/azat-io/actions-up) | Tool to update GitHub Actions to latest versions with SHA pinning | — | 671 | MIT | `CLI` |
 | [**smimesign**](https://github.com/github/smimesign) | S/MIME signing utility for use with Git | — | 663 | MIT | `CLI` |
 | [**lnk**](https://github.com/yarlson/lnk) | Git-native dotfiles management that doesn't suck | — | 656 | MIT | `CLI` |
-| [**git-xet**](https://github.com/huggingface/xet-core) | Git LFS plugin that uploads and downloads using the Xet protocol | — | 644 | Apache-2.0 | `CLI` |
+| [**git-xet**](https://github.com/huggingface/xet-core) | Git LFS plugin that uploads and downloads using the Xet protocol | — | 646 | Apache-2.0 | `CLI` |
 | [**fetch**](https://github.com/gruntwork-io/fetch) | Download assets from a commit, branch, or tag of GitHub repositories | — | 625 | MIT | `CLI` |
-| [**diffr**](https://github.com/mookid/diffr) | LCS based diff highlighting tool to ease code review from your terminal | — | 623 | MIT | `CLI` |
-| [**git-big-picture**](https://github.com/git-big-picture/git-big-picture) | Visualization tool for Git repositories | — | 559 | GPL-3.0 | `CLI` |
+| [**diffr**](https://github.com/mookid/diffr) | LCS based diff highlighting tool to ease code review from your terminal | — | 624 | MIT | `CLI` |
+| [**git-big-picture**](https://github.com/git-big-picture/git-big-picture) | Visualization tool for Git repositories | — | 558 | GPL-3.0 | `CLI` |
 | [**git-trim**](https://github.com/foriequal0/git-trim) | Trim your git remote tracking branches that are merged or gone | — | 551 | MIT | `CLI` |
-| [**bazel-diff**](https://github.com/Tinder/bazel-diff) | Performs Bazel Target Diffing between two revisions in Git | — | 542 | Other | `CLI` |
+| [**bazel-diff**](https://github.com/Tinder/bazel-diff) | Performs Bazel Target Diffing between two revisions in Git | — | 543 | Other | `CLI` |
 | [**spr**](https://github.com/spacedentist/spr) | Submit pull requests for individual, amendable, rebaseable commits to GitHub | — | 542 | MIT | `CLI` |
 | [**pygitup**](https://github.com/msiemens/PyGitUp) | Nicer 'git pull' | — | 539 | MIT | `CLI` |
 | [**github-markdown-toc**](https://github.com/ekalinin/github-markdown-toc.go) | Easy TOC creation for GitHub README.md (in go) | — | 525 | MIT | `CLI` |
 | [**git-fresh**](https://github.com/imsky/git-fresh) | Utility to keep git repos fresh | — | 509 | MIT | `CLI` |
 | [**gut**](https://github.com/julien040/gut) | Beginner friendly porcelain for git | — | 502 | MIT | `CLI` |
 | [**gama**](https://github.com/termkit/gama) | Manage your GitHub Actions from Terminal with great UI | — | 482 | GPL-3.0 | `CLI` |
-| [**koji**](https://github.com/cococonscious/koji) | Interactive CLI for creating conventional commits | — | 473 | MIT | `CLI` |
+| [**koji**](https://github.com/cococonscious/koji) | Interactive CLI for creating conventional commits | — | 474 | MIT | `CLI` |
 | [**git-when-merged**](https://github.com/mhagger/git-when-merged) | Find where a commit was merged in git | — | 465 | GPL-2.0 | `CLI` |
 | [**braid**](https://github.com/cristibalan/braid) | Simple tool to help track vendor branches in a Git repository | — | 457 | MIT | `CLI` |
 | [**GitFourchette**](https://github.com/jorio/gitfourchette) | The comfortable Git UI | — | 450 | GPL-3.0 | `D` |
-| [**drone-cli**](https://github.com/harness/drone-cli) | Command-line client for the Drone continuous integration server | — | 436 | Apache-2.0 | `CLI` |
+| [**drone-cli**](https://github.com/harness/drone-cli) | Command-line client for the Drone continuous integration server | — | 437 | Apache-2.0 | `CLI` |
 | [**scmpuff**](https://github.com/mroth/scmpuff) | Numeric file selection shortcuts for common git commands | — | 420 | MIT | `CLI` |
 | [**prr**](https://github.com/danobi/prr) | Mailing list style code reviews for github | — | 413 | GPL-2.0 | `CLI` |
 | [**gfold**](https://github.com/nickgerace/gfold) | Help keep track of your Git repositories, written in Rust | — | 405 | Apache-2.0 | `CLI` |
 | [**git-archive-all**](https://github.com/Kentzo/git-archive-all) | Archive a project and its submodules | — | 399 | MIT | `CLI` |
 | [**microplane**](https://github.com/Clever/microplane) | CLI tool to make git changes across many repos | — | 399 | Apache-2.0 | `CLI` |
-| [**action-validator**](https://github.com/mpalmer/action-validator) | Tool to validate GitHub Action and Workflow YAML files | — | 382 | GPL-3.0 | `CLI` |
+| [**action-validator**](https://github.com/mpalmer/action-validator) | Tool to validate GitHub Action and Workflow YAML files | — | 381 | GPL-3.0 | `CLI` |
 | [**git-remote-hg**](https://github.com/felipec/git-remote-hg) | Transparent bidirectional bridge between Git and Mercurial | — | 381 | GPL-2.0 | `CLI` |
 | [**pass-git-helper**](https://github.com/languitar/pass-git-helper) | Git credential helper interfacing with pass | — | 376 | LGPL-3.0 | `CLI` |
-| [**drydock**](https://github.com/yetidevworks/drydock) | Dashboard for a fleet of Git repositories | — | 373 | MIT | `CLI` |
+| [**drydock**](https://github.com/yetidevworks/drydock) | Dashboard for a fleet of Git repositories | — | 372 | MIT | `CLI` |
 | [**dra**](https://github.com/devmatteini/dra) | Command-line tool to download release assets from GitHub | — | 371 | MIT | `CLI` |
 | [**mu-repo**](https://github.com/fabioz/mu-repo) | Tool to work with multiple git repositories | — | 370 | Other | `CLI` |
 | [**git-tools**](https://github.com/MestreLion/git-tools) | Assorted git-related scripts and tools | — | 368 | GPL-3.0 | `CLI` |
-| [**doltlite**](https://github.com/dolthub/doltlite) | SQLite fork with Git-style version control via prolly trees | — | 356 | Other | `CLI` |
+| [**doltlite**](https://github.com/dolthub/doltlite) | SQLite fork with Git-style version control via prolly trees | — | 359 | Other | `CLI` |
 | [**git-workspace**](https://github.com/orf/git-workspace) | Sync personal and work git repositories from multiple providers | — | 346 | MIT | `CLI` |
-| [**convco**](https://github.com/convco/convco) | Conventional commits, changelog, versioning, validation | — | 337 | MIT | `CLI` |
+| [**convco**](https://github.com/convco/convco) | Conventional commits, changelog, versioning, validation | — | 338 | MIT | `CLI` |
 | [**ec**](https://github.com/chojs23/ec) | TUI 3-way git mergetool | — | 330 | MIT | `CLI` |
 | [**git-cinnabar**](https://github.com/glandium/git-cinnabar) | Git remote helper to interact with mercurial repositories | — | 319 | GPL-2.0 | `CLI` |
 | [**pit**](https://github.com/michaeldv/pit) | Project manager from hell (integrates with Git) | — | 319 | Other | `CLI` |
@@ -164,6 +163,7 @@
 | [**git-pkgs-proxy**](https://github.com/git-pkgs/proxy) | Lightweight caching proxy for package registries | — | 311 | GPL-3.0 | `CLI` |
 | [**karn**](https://github.com/prydonius/karn) | Manage multiple Git identities | — | 305 | MIT | `CLI` |
 | [**git-remote-codecommit**](https://github.com/aws/git-remote-codecommit) | Git Remote Helper to interact with AWS CodeCommit | — | 296 | Apache-2.0 | `CLI` |
+| [**glab-tui**](https://github.com/rcieri/glab-tui) | Terminal user interface for GitLab and GitHub | — | 295 | MIT | `CLI` |
 | [**git-number**](https://github.com/holygeek/git-number) | Use numbers for dealing with files in git | — | 290 | ISC | `CLI` |
 | [**ggc**](https://github.com/bmf-san/ggc) | Modern Git CLI | — | 288 | MIT | `CLI` |
 | [**git-vendor**](https://github.com/brettlangdon/git-vendor) | Command for managing git vendored dependencies | — | 287 | MIT | `CLI` |
@@ -176,9 +176,9 @@
 | [**gws**](https://github.com/StreakyCobra/gws) | Manage workspaces composed of git repositories | — | 236 | MIT | `CLI` |
 | [**QGit**](https://github.com/tibirna/qgit) | A git GUI viewer | — | 216 | Other | `D` |
 | [**phantom**](https://github.com/yoiailabs/rabi) | CLI tool for seamless parallel development with Git worktrees | — | 215 | MIT | `CLI` |
-| [**diffle**](https://github.com/moritzwilksch/diffle) | Keyboard-first diff viewer with LSP support and GitHub integration | — | 208 | Apache-2.0 | `CLI` |
+| [**diffle**](https://github.com/moritzwilksch/diffle) | Keyboard-first diff viewer with LSP support and GitHub integration | — | 210 | Apache-2.0 | `CLI` |
 | [**git-mob**](https://github.com/rkotze/git-mob) | CLI tool for including co-authors in commits | — | 204 | MIT | `CLI` |
-| [**git-pkgs**](https://github.com/git-pkgs/git-pkgs) | Track package dependencies across git history | — | 202 | MIT | `CLI` |
+| [**git-pkgs**](https://github.com/git-pkgs/git-pkgs) | Track package dependencies across git history | — | 204 | MIT | `CLI` |
 | [**git-plus**](https://github.com/tkrajina/git-plus) | Git utilities: git multi, git relation, git old-branches, git recent | — | 200 | Apache-2.0 | `CLI` |
 | [**git-annex-remote-rclone**](https://github.com/git-annex-remote-rclone/git-annex-remote-rclone) | Use rclone supported cloud storage with git-annex | — | 198 | GPL-3.0 | `CLI` |
 | [**gcli**](https://github.com/herrhotzenplotz/gcli) | Portable Git(hub\|lab\|tea)/Forgejo/Bugzilla CLI tool | — | 196 | BSD-2-Clause | `CLI` |
@@ -190,13 +190,13 @@
 | [**git-tracker**](https://github.com/stevenharman/git_tracker) | Integrate Pivotal Tracker into your Git workflow | — | 167 | MIT | `CLI` |
 | [**git-codereview**](https://github.com/golang/review) | Tool for working with Gerrit code reviews | — | 149 | BSD-3-Clause | `CLI` |
 | [**g2**](https://github.com/orefalo/g2) | Friendly git client | — | 146 | MIT | `CLI` |
+| [**Gitling**](https://github.com/maneeshacooray/Gitling) | Git client built with Jetpack Compose and Material 3 Expressive | — | 145 | GPL-3.0 | `Mob` |
 | [**gabo**](https://github.com/ashishb/gabo) | Generates GitHub Actions boilerplate | — | 142 | Apache-2.0 | `CLI` |
 | [**git-get**](https://github.com/grdl/git-get) | Better way to clone, organize and manage multiple git repositories | — | 142 | MIT | `CLI` |
-| [**Gitling**](https://github.com/maneeshacooray/Gitling) | Git client built with Jetpack Compose and Material 3 Expressive | — | 142 | GPL-3.0 | `Mob` |
-| [**git-ignore**](https://github.com/sondr3/git-ignore) | List, fetch and generate .gitignore templates | — | 123 | GPL-3.0 | `CLI` |
+| [**git-ignore**](https://github.com/sondr3/git-ignore) | List, fetch and generate .gitignore templates | — | 124 | GPL-3.0 | `CLI` |
 | [**grokmirror**](https://github.com/mricon/grokmirror) | Framework to smartly mirror git repositories | — | 115 | GPL-3.0 | `CLI` |
 | [**garden**](https://github.com/garden-rs/garden) | Grow and cultivate collections of Git trees | — | 112 | MIT | `CLI` |
-| [**git-svn-abandon**](https://github.com/nothingmuch/git-svn-abandon) | History-preserving svn-to-git migration | — | 112 | MIT | `CLI` |
+| [**git-svn-abandon**](https://github.com/nothingmuch/git-svn-abandon) | History-preserving svn-to-git migration | — | 111 | MIT | `CLI` |
 | [**git-gerrit**](https://github.com/fbzhong/git-gerrit) | Gerrit code review helper scripts | — | 110 | — | `CLI` |
 | [**Forge Sparks**](https://github.com/rafaelmardojai/forge-sparks) | Get Git forges notifications | — | 109 | MIT | `D` |
 | [**action-docs**](https://github.com/npalm/action-docs) | Generate docs for GitHub actions | — | 105 | MIT | `CLI` |

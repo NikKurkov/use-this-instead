@@ -10,14 +10,14 @@
 | [**Argos Translate**](https://github.com/argosopentech/argos-translate) ★ | Offline neural translation in Python. | DeepL (offline desktop) | 6.7k | MIT | `CLI` `D` |
 | [**Weblate**](https://github.com/WeblateOrg/weblate) ★ | Continuous localization integrated with git. | Crowdin, Lokalise, Transifex | 6.2k | GPL-3.0 | `SH` `W` |
 | [**Tolgee**](https://github.com/tolgee/tolgee-platform) ★ | In-context translation editing inside your app. | Lokalise, Phrase | 4.2k | Other | `SH` `W` |
-| [**Traduora**](https://github.com/ever-co/ever-traduora) | Translation management platform for teams. | — | 2.1k | AGPL-3.0 | `SH` |
+| [**Traduora**](https://github.com/ever-co/traduora) | Translation management platform for teams. | — | 2.1k | AGPL-3.0 | `SH` |
 | [**Poedit**](https://github.com/vslavik/poedit) | Simple translation editor | — | 2.1k | MIT | `D` |
 | [**Translate You**](https://github.com/you-apps/TranslateYou) | Privacy focused translator app built with MD3 | — | 1.6k | GPL-3.0 | `Mob` |
 | [**fanyi**](https://github.com/afc163/fanyi) | Chinese and English translate tool in your command-line | — | 1.6k | MIT | `CLI` |
 | [**sse2neon**](https://github.com/DLTcollab/sse2neon) | Translator from Intel SSE intrinsics to Arm/Aarch64 NEON implementation | — | 1.5k | MIT | `CLI` |
 | [**Accent**](https://github.com/mirego/accent) | Developer-oriented translation tool. | — | 1.5k | BSD-3-Clause | `SH` |
 | [**bartycrouch**](https://github.com/FlineDev/BartyCrouch) | Incrementally update/translate your Strings files | — | 1.4k | MIT | `CLI` |
-| [**butane**](https://github.com/coreos/ignition) | Translates human-readable Butane Configs into machine-readable Ignition Configs | — | 993 | Apache-2.0 | `CLI` |
+| [**butane**](https://github.com/coreos/ignition) | Translates human-readable Butane Configs into machine-readable Ignition Configs | — | 994 | Apache-2.0 | `CLI` |
 | [**Dialect**](https://github.com/dialect-app/dialect) | Translate between languages | — | 685 | GPL-3.0 | `D` |
 | [**define**](https://github.com/Rican7/define) | Command-line dictionary (thesaurus) app, with access to multiple sources | — | 384 | MIT | `CLI` |
 | [**babelfish**](https://github.com/bouk/babelfish) | Translate bash scripts to fish | — | 262 | MIT | `CLI` |
@@ -34,7 +34,7 @@
 | [**QTsConverter**](https://github.com/guerinoni/qTsConverter) | A simple tool to convert qt translation file | — | 47 | MIT | `D` |
 | [**Lokalize**](https://github.com/KDE/lokalize) ★ | Gettext/XLIFF translation editor. | Poedit Pro | 32 | — | `D` |
 | [**Janus Glossa**](https://github.com/AnySoftKeyboard/janus) | Contextual translations using Wikipedia's knowledge graph. | — | 23 | Apache-2.0 | `Mob` |
-| [**Omnidict**](https://github.com/keshavbhatt/omnidict) | Offline dictionary for any language | — | 19 | — | `D` |
+| [**Omnidict**](https://github.com/keshavbhatt/omnidict) | Offline dictionary for any language | — | 20 | — | `D` |
 | [**Klaro**](https://github.com/DenysMb/Klaro) | Simple and fast translation app for KDE Plasma | — | 14 | GPL-3.0 | `D` |
 | [**Telsis language translator**](https://github.com/vivian-ng/telsis_translator_flutter) | App that translates to and from the Telsis language used in the Violet Evergarden series | — | 14 | MIT | `D` |
 | [**UaTranslit**](https://github.com/bossly/uaTranslit) | App to translit cyrilic phrases to latin using commonly used translation rules. | — | 13 | MIT | `Mob` |

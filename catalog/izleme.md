@@ -2,24 +2,24 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=izleme)
 
-184 entries, sorted by GitHub stars.
+185 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Uptime Kuma**](https://github.com/louislam/uptime-kuma) ★ | Uptime monitoring and status pages with a polished UI. | Pingdom, UptimeRobot | 95.2k | MIT | `SH` `W` |
+| [**Uptime Kuma**](https://github.com/louislam/uptime-kuma) ★ | Uptime monitoring and status pages with a polished UI. | Pingdom, UptimeRobot | 95.3k | MIT | `SH` `W` |
 | [**Netdata**](https://github.com/netdata/netdata) ★ | Zero-config, per-second monitoring. | Datadog (host monitoring) | 81.8k | GPL-3.0 | `SH` `W` |
 | [**Grafana**](https://github.com/grafana/grafana) ★ | Dashboards and alerts from any data source. | Datadog, New Relic | 78.5k | AGPL-3.0 | `SH` `W` |
 | [**Apache Superset**](https://github.com/apache/superset) ★ | Enterprise-scale data visualization and exploration. | Tableau, Looker | 75.8k | Apache-2.0 | `SH` `W` |
-| [**Prometheus**](https://github.com/prometheus/prometheus) ★ | Time-series metrics collection and alerting. | Datadog | 68.2k | Apache-2.0 | `SH` |
+| [**Prometheus**](https://github.com/prometheus/prometheus) ★ | Time-series metrics collection and alerting. | Datadog | 68.3k | Apache-2.0 | `SH` |
 | [**Metabase**](https://github.com/metabase/metabase) ★ | Ask questions and build dashboards without SQL. | Tableau, Power BI | 50.8k | Other | `SH` `W` |
-| [**sniffnet**](https://github.com/GyulyVGC/sniffnet) | Cross-platform application to monitor your network traffic | — | 43.5k | Apache-2.0 | `CLI` |
+| [**sniffnet**](https://github.com/GyulyVGC/sniffnet) | Cross-platform application to monitor your network traffic | — | 43.7k | Apache-2.0 | `CLI` |
 | [**PostHog**](https://github.com/PostHog/posthog) ★ | Product analytics, session replay, feature flags, experiments. | Mixpanel, Amplitude, Hotjar | 41.4k | Other | `SH` `W` |
 | [**Umami**](https://github.com/umami-software/umami) ★ | Simple, fast, privacy-focused analytics. | Google Analytics | 40.6k | MIT | `SH` `W` |
-| [**ntfy**](https://github.com/binwiederhier/ntfy) ★ | Push notifications to phone and desktop over HTTP. | Pushover, Pushbullet | 35.9k | Apache-2.0 | `SH` `Mob` |
+| [**ntfy**](https://github.com/binwiederhier/ntfy) ★ | Push notifications to phone and desktop over HTTP. | Pushover, Pushbullet | 36k | Apache-2.0 | `SH` `Mob` |
 | [**Netron**](https://github.com/lutzroeder/netron) | Visualizer for neural network and machine learning models. | — | 33.8k | MIT | `SH` |
 | [**SigNoz**](https://github.com/SigNoz/signoz) ★ | Traces, metrics and logs in one place, built on OpenTelemetry. | Datadog APM, New Relic | 32.8k | Other | `SH` `W` |
 | [**Plausible**](https://github.com/plausible/analytics) ★ | Cookie-free, lightweight, GDPR-friendly web analytics. | Google Analytics | 30k | AGPL-3.0 | `SH` `W` |
-| [**Grafana Loki**](https://github.com/grafana/loki) ★ | Label-based, scalable log aggregation. | Splunk, Loggly | 29.3k | AGPL-3.0 | `SH` |
+| [**Grafana Loki**](https://github.com/grafana/loki) ★ | Label-based, scalable log aggregation. | Splunk, Loggly | 29.4k | AGPL-3.0 | `SH` |
 | [**Redash**](https://github.com/getredash/redash) | Connect and query your data sources, build dashboards to visualize data and share them with your company. | — | 28.9k | BSD-2-Clause | `SH` |
 | [**OpenObserve**](https://github.com/openobserve/openobserve) ★ | Low-cost storage for logs, metrics and traces. | Splunk | 23.3k | AGPL-3.0 | `SH` `W` |
 | [**Airbyte**](https://github.com/airbytehq/airbyte) ★ | ELT from 300+ sources into your warehouse. | Fivetran, Stitch | 22.5k | Other | `SH` `W` |
@@ -36,8 +36,8 @@
 | [**Druid**](https://github.com/apache/druid) | Distributed, column-oriented, real-time analytics data store. | — | 14.1k | Apache-2.0 | `SH` |
 | [**node_exporter**](https://github.com/prometheus/node_exporter) | Prometheus exporter for machine metrics | — | 14k | Apache-2.0 | `CLI` |
 | [**Rybbit**](https://github.com/rybbit-io/rybbit) | Web and products analytics that is easy to setup and more intuitive. | Google Analytics | 13.4k | AGPL-3.0 | `SH` |
-| [**Gatus**](https://github.com/TwiN/gatus) ★ | Config-driven health checks and status page. | Atlassian Statuspage | 13k | Apache-2.0 | `SH` |
-| [**OpenRefine**](https://github.com/OpenRefine/OpenRefine) ★ | Clean and transform messy data. | Tableau Prep, Alteryx | 12.1k | BSD-3-Clause | `D` `W` |
+| [**Gatus**](https://github.com/TwiN/gatus) ★ | Config-driven health checks and status page. | Atlassian Statuspage | 13.1k | Apache-2.0 | `SH` |
+| [**OpenRefine**](https://github.com/OpenRefine/OpenRefine) ★ | Clean and transform messy data. | Tableau Prep, Alteryx | 12.2k | BSD-3-Clause | `D` `W` |
 | [**nvtop**](https://github.com/Syllo/nvtop) | Interactive GPU process monitor | — | 11.2k | Other | `CLI` |
 | [**bpytop**](https://github.com/aristocratos/bpytop) | Linux/OSX/FreeBSD resource monitor | — | 10.9k | Apache-2.0 | `CLI` |
 | [**lnav**](https://github.com/tstack/lnav) | Curses-based tool for viewing and analyzing log files | — | 10.8k | BSD-2-Clause | `CLI` |
@@ -45,7 +45,7 @@
 | [**zeek**](https://github.com/zeek/zeek) | Network security monitor | — | 8.3k | Other | `CLI` |
 | [**fluent-bit**](https://github.com/fluent/fluent-bit) | Fast and Lightweight Logs and Metrics processor | — | 8.2k | Apache-2.0 | `CLI` |
 | [**Graylog**](https://github.com/Graylog2/graylog2-server) ★ | Centralized log management and search. | Splunk, Papertrail | 8.2k | Other | `SH` `W` |
-| [**tailspin**](https://github.com/bensadeh/tailspin) | Log file highlighter | — | 8.1k | MIT | `CLI` |
+| [**tailspin**](https://github.com/bensadeh/tailspin) | Log file highlighter | — | 8.2k | MIT | `CLI` |
 | [**OpenPanel**](https://github.com/Openpanel-dev/openpanel) ★ | Mixpanel-like event analytics. | Mixpanel | 7.4k | AGPL-3.0 | `SH` `W` |
 | [**Evidence**](https://github.com/evidence-dev/evidence) ★ | BI reports as code with SQL and Markdown. | Looker Studio | 7.2k | MIT | `W` `CLI` |
 | [**GoatCounter**](https://github.com/arp242/goatcounter) | Easy web statistics without tracking of personal data. | — | 6.2k | Other | `SH` |
@@ -54,13 +54,14 @@
 | [**scorecard**](https://github.com/ossf/scorecard) | Security health metrics for Open Source | — | 5.9k | Apache-2.0 | `CLI` |
 | [**cortex**](https://github.com/cortexproject/cortex) | Long term storage for Prometheus | — | 5.9k | Apache-2.0 | `CLI` |
 | [**fswatch**](https://github.com/emcrisostomo/fswatch) | Monitor a directory for changes and run a shell command | — | 5.6k | GPL-3.0 | `CLI` |
-| [**rustnet**](https://github.com/domcyrus/rustnet) | Cross-platform network monitoring terminal UI with deep packet inspection | — | 5.5k | Apache-2.0 | `CLI` |
+| [**rustnet**](https://github.com/domcyrus/rustnet) | Cross-platform network monitoring terminal UI with deep packet inspection | — | 5.6k | Apache-2.0 | `CLI` |
 | [**mimirtool**](https://github.com/grafana/mimir) | CLI for interacting with Grafana Mimir | — | 5.3k | AGPL-3.0 | `CLI` |
 | [**plow**](https://github.com/six-ddc/plow) | High-performance and real-time metrics displaying HTTP benchmarking tool | — | 4.5k | Apache-2.0 | `CLI` |
-| [**Domoticz**](https://github.com/domoticz/domoticz) | Home Automation System that lets you monitor and configure various devices like: Lights, Switches, various sensors/meters like Temperature, Rain, Wind, UV, Electra, Gas, Water and much more. | — | 3.8k | GPL-3.0 | `SH` |
+| [**Domoticz**](https://github.com/domoticz/domoticz) | Home Automation System that lets you monitor and configure various devices like: Lights, Switches, various sensors/meters like Temperature, Rain, Wind, UV, Electra, Gas, Water and much more. | — | 3.9k | GPL-3.0 | `SH` |
 | [**angle-grinder**](https://github.com/rcoh/angle-grinder) | Slice and dice log files on the command-line | — | 3.8k | MIT | `CLI` |
 | [**grafana-alloy**](https://github.com/grafana/alloy) | OpenTelemetry Collector distribution with programmable pipelines | — | 3.7k | Apache-2.0 | `CLI` |
 | [**sysstat**](https://github.com/sysstat/sysstat) | Performance monitoring tools for Linux | — | 3.4k | GPL-2.0 | `CLI` |
+| [**collectd**](https://github.com/collectd/collectd) | Statistics collection and monitoring daemon | — | 3.4k | Other | `CLI` |
 | [**hl**](https://github.com/pamburus/hl) | Fast and powerful log viewer and processor | — | 3.3k | MIT | `CLI` |
 | [**gotop**](https://github.com/xxxserxxx/gotop) | Terminal based graphical activity monitor inspired by gtop and vtop | — | 3.1k | Other | `CLI` |
 | [**zenith**](https://github.com/bvaisvil/zenith) | In terminal graphical metrics for your *nix system | — | 3.1k | MIT | `CLI` |
@@ -84,7 +85,7 @@
 | [**Gotify**](https://github.com/gotify/android) | A client for receiving push notifications | — | 1.5k | MIT | `Mob` |
 | [**Socioboard**](https://github.com/Socioboard-developers/Socioboard-5.0) | Social media management, analytics, and reporting platform supporting nine social media networks out-of-the-box. | — | 1.5k | Other | `SH` |
 | [**jvm-mon**](https://github.com/ajermakovics/jvm-mon) | Console-based JVM monitoring | — | 1.5k | Other | `CLI` |
-| [**GoModel**](https://github.com/ENTERPILOT/GoModel) | AI gateway written in Go with a unified OpenAI-compatible API for multiple LLM providers, USD cost tracking, budgets, usage analytics, guardrails, caching, and an admin dashboard. | — | 1.4k | MIT | `SH` |
+| [**GoModel**](https://github.com/ENTERPILOT/GoModel) | AI gateway written in Go with a unified OpenAI-compatible API for multiple LLM providers, USD cost tracking, budgets, usage analytics, guardrails, caching, and an admin dashboard. | — | 1.5k | MIT | `SH` |
 | [**bmon**](https://github.com/Jafaral/bmon) | Interface bandwidth monitor | — | 1.4k | Other | `CLI` |
 | [**ioBroker**](https://github.com/ioBroker/ioBroker) | Integration platform for the Internet of Things, focused on building automation, smart metering, ambient assisted living, process automation, visualization and data logging. | — | 1.4k | MIT | `SH` |
 | [**Shaper**](https://github.com/taleshape-com/shaper) | Build Data Dashboards all in SQL. Powered by DuckDB. | — | 1.3k | MPL-2.0 | `SH` |
@@ -99,48 +100,48 @@
 | [**mon**](https://github.com/tj/mon) | Monitor hosts/services/whatever and alert about problems | — | 1.1k | — | `CLI` |
 | [**pint**](https://github.com/cloudflare/pint) | Prometheus rule linter/validator | — | 1.1k | Apache-2.0 | `CLI` |
 | [**macpow**](https://github.com/k06a/macpow) | Real-time power consumption monitor for Apple Silicon Macs | — | 1k | MIT | `CLI` |
-| [**System Monitoring Center**](https://github.com/hakandundar34coding/system-monitoring-center) | Multi-featured system monitor | — | 990 | GPL-3.0 | `D` |
+| [**System Monitoring Center**](https://github.com/hakandundar34coding/system-monitoring-center) | Multi-featured system monitor | — | 989 | GPL-3.0 | `D` |
 | [**ioping**](https://github.com/koct9i/ioping) | Tool to monitor I/O latency in real time | — | 987 | GPL-3.0 | `CLI` |
 | [**Offen**](https://github.com/offen/offen) | Fair, lightweight and open web analytics tool. Gain insights while your users have full access to their data. | — | 984 | Apache-2.0 | `SH` |
-| [**gcx**](https://github.com/grafana/gcx) | CLI for managing Grafana Cloud resources | — | 854 | Apache-2.0 | `CLI` |
-| [**Data Monitor**](https://github.com/itsdrnoob/DataMonitor) | Track all your data usage - at one place | — | 774 | GPL-3.0 | `Mob` |
-| [**cloudprober**](https://github.com/cloudprober/cloudprober) | Active monitoring software to detect failures before your customers do | — | 724 | Apache-2.0 | `CLI` |
-| [**Wavelog**](https://github.com/wavelog/wavelog) | Webbased Logging Software for Radio Amateurs. Enhanced QSO logging, statistics and maps for your browser. | — | 604 | MIT | `SH` |
+| [**gcx**](https://github.com/grafana/gcx) | CLI for managing Grafana Cloud resources | — | 857 | Apache-2.0 | `CLI` |
+| [**Data Monitor**](https://github.com/itsdrnoob/DataMonitor) | Track all your data usage - at one place | — | 775 | GPL-3.0 | `Mob` |
+| [**cloudprober**](https://github.com/cloudprober/cloudprober) | Active monitoring software to detect failures before your customers do | — | 723 | Apache-2.0 | `CLI` |
+| [**Wavelog**](https://github.com/wavelog/wavelog) | Webbased Logging Software for Radio Amateurs. Enhanced QSO logging, statistics and maps for your browser. | — | 606 | MIT | `SH` |
 | [**httpry**](https://github.com/jbittel/httpry) | Packet sniffer for displaying and logging HTTP traffic | — | 599 | — | `CLI` |
 | [**fblog**](https://github.com/brocode/fblog) | Small command-line JSON log viewer | — | 570 | WTFPL | `CLI` |
-| [**tsui**](https://github.com/neuralink/tsui) | TUI for configuring and monitoring Tailscale | — | 534 | MIT | `CLI` |
-| [**NetXMS 5.0**](https://github.com/netxms/netxms) | Control your network monitoring | — | 439 | Other | `D` |
+| [**tsui**](https://github.com/neuralink/tsui) | TUI for configuring and monitoring Tailscale | — | 535 | MIT | `CLI` |
+| [**NetXMS 5.0**](https://github.com/netxms/netxms) | Control your network monitoring | — | 440 | Other | `D` |
 | [**slurm**](https://github.com/mattthias/slurm) | Yet another network load monitor | — | 425 | GPL-2.0 | `CLI` |
-| [**Daily Stars Explorer**](https://github.com/emanuelef/daily-stars-explorer) | Track GitHub repo trends with daily star insights to see growth and community interest over time. | — | 413 | MIT | `SH` |
+| [**Daily Stars Explorer**](https://github.com/emanuelef/daily-stars-explorer) | Track GitHub repo trends with daily star insights to see growth and community interest over time. | — | 414 | MIT | `SH` |
 | [**nagios-plugins**](https://github.com/nagios-plugins/nagios-plugins) | Plugins for the nagios network monitoring system | — | 403 | GPL-3.0 | `CLI` |
 | [**netshow**](https://github.com/taylorwilsdon/netshow) | Interactive network connection monitor with friendly service names | — | 367 | Other | `CLI` |
 | [**framework-tool-tui**](https://github.com/grouzen/framework-tool-tui) | TUI for controlling and monitoring Framework Computers hardware | — | 366 | MIT | `CLI` |
 | [**all-smi**](https://github.com/lablup/all-smi) | GPU monitoring tool for NVIDIA/Jetson/Apple Silicon/Tenstorrent | — | 355 | Apache-2.0 | `CLI` |
 | [**devcockpit**](https://github.com/caioricciuti/dev-cockpit) | TUI system monitor for Apple Silicon | — | 346 | Other | `CLI` |
-| [**KTailctl**](https://github.com/f-koehler/KTailctl) | Manage and monitor Tailscale | — | 335 | GPL-3.0 | `D` |
-| [**WiFi Widget**](https://github.com/w2sv/WiFi-Widget) | Monitor your Wi-Fi connection at a glance with a sleek, customizable widget. | — | 310 | GPL-3.0 | `Mob` |
+| [**KTailctl**](https://github.com/f-koehler/KTailctl) | Manage and monitor Tailscale | — | 336 | GPL-3.0 | `D` |
+| [**WiFi Widget**](https://github.com/w2sv/WiFi-Widget) | Monitor your Wi-Fi connection at a glance with a sleek, customizable widget. | — | 311 | GPL-3.0 | `Mob` |
 | [**SDK Monitor**](https://github.com/bernaferrari/SDKMonitor) | Display and monitor the targetSDK from installed apps | — | 307 | Apache-2.0 | `Mob` |
 | [**SysLog**](https://github.com/Tortel/SysLog) | Capture log files | — | 302 | GPL-2.0 | `Mob` |
-| [**BudsLink**](https://github.com/maniacx/BudsLink) | Monitor and control Bluetooth earbuds | — | 284 | GPL-3.0 | `D` |
+| [**BudsLink**](https://github.com/maniacx/BudsLink) | Monitor and control Bluetooth earbuds | — | 288 | GPL-3.0 | `D` |
 | [**dish**](https://github.com/thevxn/dish) | Lightweight monitoring service that efficiently checks socket connections | — | 279 | MIT | `CLI` |
 | [**bwm-ng**](https://github.com/vgropp/bwm-ng) | Console-based live network and disk I/O bandwidth monitor | — | 276 | GPL-2.0 | `CLI` |
-| [**cx**](https://github.com/coralogix/cx-cli) | CLI for querying and managing Coralogix observability data | — | 244 | Apache-2.0 | `CLI` |
+| [**cx**](https://github.com/coralogix/cx-cli) | CLI for querying and managing Coralogix observability data | — | 245 | Apache-2.0 | `CLI` |
 | [**Liwan**](https://github.com/explodingcamera/liwan) | Privacy-first web analytics. | — | 237 | Apache-2.0 | `SH` |
 | [**openfasttrace**](https://github.com/itsallcode/openfasttrace) | Requirement tracing suite | — | 223 | GPL-3.0 | `CLI` |
 | [**sping**](https://github.com/LambdaBytes/sping) | Real-time connectivity monitor with network diagnostics | — | 222 | MIT | `CLI` |
 | [**EDA**](https://github.com/jortilles/EDA) | Web application for data analysis and visualization. | — | 217 | AGPL-3.0 | `SH` |
-| [**Minimal Kernel Manager**](https://github.com/zenithblue-oss/mkm) | Android kernel management and system monitoring application | — | 207 | Other | `Mob` |
+| [**Minimal Kernel Manager**](https://github.com/zenithblue-oss/mkm) | Android kernel management and system monitoring application | — | 208 | Other | `Mob` |
 | [**Nvidia System Monitor**](https://github.com/congard/nvidia-system-monitor-qt) | Nvidia System Monitor Qt | — | 184 | MIT | `D` |
 | [**CPU Stats**](https://github.com/takke/cpustats) | Compact CPU Usage Monitor | — | 160 | Apache-2.0 | `Mob` |
-| [**Acters**](https://github.com/QuentiumYT/Stacer) | Linux System Optimizer & Monitoring | — | 149 | GPL-3.0 | `D` |
+| [**Acters**](https://github.com/QuentiumYT/Stacer) | Linux System Optimizer & Monitoring | — | 151 | GPL-3.0 | `D` |
 | [**ittapi**](https://github.com/intel/ittapi) | Intel Instrumentation and Tracing Technology (ITT) and Just-In-Time (JIT) API | — | 149 | — | `CLI` |
 | [**Prisme Analytics**](https://github.com/prismelabs/analytics) | Privacy-focused and progressive analytics service based on Grafana. | — | 135 | AGPL-3.0 | `SH` |
 | [**kekkai**](https://github.com/catatsuy/kekkai) | File integrity monitoring tool | — | 134 | MIT | `CLI` |
 | [**Monitorets**](https://github.com/jorchube/monitorets) | Have always at a glance the usage of system resources | — | 123 | GPL-3.0 | `D` |
 | [**threatdeck**](https://github.com/gripebomb/ThreatDeck) | TUI threat intelligence monitoring and alerting platform | — | 113 | MIT | `CLI` |
-| [**HitKeep**](https://github.com/HitKeep/hitkeep) | Privacy-first web analytics with goals, funnels, ecommerce tracking, and team management in a single binary with embedded DuckDB. | Google Analytics, Plausible, Umami | 108 | MIT | `SH` |
+| [**HitKeep**](https://github.com/HitKeep/hitkeep) | Privacy-first web analytics with goals, funnels, ecommerce tracking, and team management in a single binary with embedded DuckDB. | Google Analytics, Plausible, Umami | 109 | MIT | `SH` |
 | [**Keep it up**](https://github.com/ibbaa/keepitup) | Network monitoring | — | 106 | Apache-2.0 | `Mob` |
-| [**Field Monitor**](https://github.com/theCapypara/field-monitor) | Access VMs and external screens | — | 102 | GPL-3.0 | `D` |
+| [**Field Monitor**](https://github.com/theCapypara/field-monitor) | Access VMs and external screens | — | 104 | GPL-3.0 | `D` |
 | [**owfs**](https://github.com/owfs/owfs) | Monitor and control physical environment using Dallas/Maxim 1-wire system | — | 101 | GPL-2.0 | `CLI` |
 | [**icemon**](https://github.com/icecc/icemon) | Icecream GUI Monitor | — | 98 | GPL-2.0 | `CLI` |
 | [**Find my IP**](https://github.com/maksimowiczm/find-my-ip) | Monitor your IP addresses | — | 83 | GPL-3.0 | `Mob` |
@@ -151,19 +152,19 @@
 | [**Swetrix**](https://github.com/Swetrix/selfhosting) | Web analytics which track your site's traffic, monitor your site's speed, analyse user sessions and pageflows, see the user flows and more. | Google Analytics | 76 | — | `SH` |
 | [**d8a.tech**](https://github.com/d8a-tech/d8a) | Data collection service that works with your existing Google Analytics setup to capture user activity and send it straight to your own private database. | — | 64 | MIT | `SH` |
 | [**Child Monitor**](https://github.com/enguerrand/child-monitor) | Child Monitor allows two Android devices to act as a baby monitor. | — | 62 | GPL-3.0 | `Mob` |
-| [**NetManager**](https://github.com/DottoXD/NetManager) | A FOSS mobile network monitoring app built with ease-of-use and speed in mind. | — | 58 | GPL-3.0 | `Mob` |
+| [**NetManager**](https://github.com/DottoXD/NetManager) | A FOSS mobile network monitoring app built with ease-of-use and speed in mind. | — | 59 | GPL-3.0 | `Mob` |
 | [**ANALOG**](https://github.com/orangecoloured/analog) | Minimal analytics tool. Tracks events in a span of 10-30 days. | — | 56 | MIT | `SH` |
 | [**Webmon**](https://github.com/theAkito/webmon) | Monitor web services and get notified, if a service becomes unavailable. | — | 51 | GPL-3.0 | `Mob` |
+| [**Yet Another LuCI App**](https://github.com/nightcodex7/yala) | Easily manage, monitor, and control your OpenWrt router from your phone | — | 46 | GPL-3.0 | `Mob` |
 | [**PC HW Monitor**](https://github.com/Xeakaes/PcHWmonitor) | Real-time Windows PC hardware stats (CPU, GPU, RAM) on your phone over Wi-Fi | — | 42 | AGPL-3.0 | `Mob` |
-| [**Yet Another LuCI App**](https://github.com/nightcodex7/yala) | Easily manage, monitor, and control your OpenWrt router from your phone | — | 40 | GPL-3.0 | `Mob` |
-| [**URSA**](https://github.com/greyfoundry/ursa-android) | Native Android client for Uptime Kuma with FOSS push, no Google services. | — | 38 | MIT | `Mob` |
-| [**MeshCore Signal Tester**](https://github.com/kybl/meshcore-signal-tester) | Real-time mesh signal monitor for MeshCore companion radios & repeaters | — | 28 | MIT | `Mob` |
+| [**URSA**](https://github.com/greyfoundry/ursa-android) | Native Android client for Uptime Kuma with FOSS push, no Google services. | — | 39 | MIT | `Mob` |
+| [**MeshCore Signal Tester**](https://github.com/kybl/meshcore-signal-tester) | Real-time mesh signal monitor for MeshCore companion radios & repeaters | — | 29 | MIT | `Mob` |
 | [**Tauno Monitor**](https://github.com/taunoe/tauno-monitor) | Serial port monitor and plotter | — | 27 | GPL-3.0 | `D` |
 | [**tcpstat**](https://github.com/jtt/tcpstat) | Active TCP connections monitoring tool | — | 27 | — | `CLI` |
 | [**console_bridge**](https://github.com/ros/console_bridge) | Robot Operating System-independent package for logging | — | 24 | BSD-3-Clause | `CLI` |
+| [**CarbonPanel**](https://github.com/leodenglovescode/CarbonPanel) | Monitor and manage your Linux servers and NAS | — | 19 | MIT | `Mob` |
+| [**CoreX Hardware Monitor**](https://github.com/Edewin/corex) | Real-time hardware monitoring | — | 16 | MIT | `D` |
 | [**lm-sensors**](https://github.com/hramrach/lm-sensors) | Tools for monitoring the temperatures, voltages, and fans | — | 16 | GPL-2.0 | `CLI` |
-| [**CarbonPanel**](https://github.com/leodenglovescode/CarbonPanel) | Monitor and manage your Linux servers and NAS | — | 15 | MIT | `Mob` |
-| [**CoreX Hardware Monitor**](https://github.com/Edewin/corex) | Real-time hardware monitoring | — | 15 | MIT | `D` |
 | [**Crucible**](https://github.com/sugarycandybar/Crucible) | View specs and stress test hardware | — | 15 | GPL-3.0 | `D` |
 | [**dhcpdump**](https://github.com/dhcpdump-org/dhcpdump) | Monitor DHCP traffic for debugging purposes | — | 15 | BSD-2-Clause | `CLI` |
 | [**MidniteSolar Classic Monitor**](https://github.com/ClassicDIY/ClassicMonitor) | View solar charging device status | — | 15 | Apache-2.0 | `Mob` |

@@ -6,10 +6,10 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**photocraft-cli**](https://github.com/storytold/photocraft) | Headless PhotoCraft engine to convert, inspect and batch-edit images | — | 83k | Apache-2.0 | `CLI` |
-| [**Upscayl**](https://github.com/upscayl/upscayl) ★ | AI image upscaling, fully offline. | Topaz Gigapixel | 53.7k | AGPL-3.0 | `D` |
+| [**photocraft-cli**](https://github.com/storytold/photocraft) | Headless PhotoCraft engine to convert, inspect and batch-edit images | — | 83.5k | Apache-2.0 | `CLI` |
+| [**Upscayl**](https://github.com/upscayl/upscayl) ★ | AI image upscaling, fully offline. | Topaz Gigapixel | 53.9k | AGPL-3.0 | `D` |
 | [**Squoosh**](https://github.com/GoogleChromeLabs/squoosh) ★ | In-browser image compression and format conversion with side-by-side preview. | TinyPNG, ImageOptim | 26.3k | Apache-2.0 | `W` |
-| [**rembg**](https://github.com/danielgatis/rembg) ★ | Removes image backgrounds locally; CLI and library. | Remove.bg | 25.9k | MIT | `CLI` |
+| [**rembg**](https://github.com/danielgatis/rembg) ★ | Removes image backgrounds locally; CLI and library. | Remove.bg | 26k | MIT | `CLI` |
 | [**svgo**](https://github.com/svg/svgo) | Nodejs-based tool for optimizing SVG vector graphics files | — | 22.9k | MIT | `CLI` |
 | [**binwalk**](https://github.com/ReFirmLabs/binwalk) | Searches a binary image for embedded files and executable code | — | 14.8k | MIT | `CLI` |
 | [**darktable**](https://github.com/darktable-org/darktable) ★ | RAW development and photo library management with a non-destructive workflow. | Lightroom | 13.6k | GPL-3.0 | `D` |
@@ -29,8 +29,8 @@
 | [**oxipng**](https://github.com/oxipng/oxipng) | Multithreaded PNG optimizer written in Rust | — | 4.4k | MIT | `CLI` |
 | [**Lychee**](https://github.com/LycheeOrg/Lychee) | Grid and album based photo-management-system. | — | 4.3k | MIT | `SH` |
 | [**RawTherapee**](https://github.com/RawTherapee/RawTherapee) ★ | High-quality RAW processing with advanced color and sharpening tools. | Lightroom, Capture One | 4.3k | GPL-3.0 | `D` |
-| [**minify**](https://github.com/tdewolff/minify) | Minifier for HTML, CSS, JS, JSON, SVG, and XML | — | 4.2k | MIT | `CLI` |
 | [**crane**](https://github.com/google/go-containerregistry) | Tool for interacting with remote images and registries | — | 4.2k | Apache-2.0 | `CLI` |
+| [**minify**](https://github.com/tdewolff/minify) | Minifier for HTML, CSS, JS, JSON, SVG, and XML | — | 4.2k | MIT | `CLI` |
 | [**ttygif**](https://github.com/icholy/ttygif) | Converts a ttyrec file into gif files | — | 4k | MIT | `CLI` |
 | [**marp-cli**](https://github.com/marp-team/marp-cli) | Easily convert Marp Markdown files into static HTML/CSS, PDF, PPT and images | — | 4k | MIT | `CLI` |
 | [**Nextcloud Memories**](https://github.com/pulsejet/memories) | Fast, modern and advanced photo management suite. Runs as a Nextcloud app. | — | 3.9k | AGPL-3.0 | `Mob` `SH` |
@@ -76,35 +76,35 @@
 | [**Gpuvis**](https://github.com/mikesart/gpuvis) | A GPU Trace Visualizer | — | 1k | MIT | `D` |
 | [**Chevereto**](https://github.com/chevereto/chevereto) | Ultimate image sharing software. Create your very own personal image hosting website in just minutes. | — | 1k | AGPL-3.0 | `SH` |
 | [**umoci**](https://github.com/opencontainers/umoci) | Reference OCI implementation for creating, modifying and inspecting images | — | 969 | Apache-2.0 | `CLI` |
-| [**Frog**](https://github.com/tenderowl/frog) | Extract text from images | — | 919 | MIT | `D` |
+| [**Frog**](https://github.com/tenderowl/frog) | Extract text from images | — | 921 | MIT | `D` |
+| [**lensfun**](https://github.com/lensfun/lensfun) | Remove defects from digital images | — | 903 | LGPL-3.0 | `CLI` |
 | [**imagejs**](https://github.com/jklmnn/imagejs) | Tool to hide JavaScript inside valid image files | — | 901 | GPL-3.0 | `CLI` |
-| [**lensfun**](https://github.com/lensfun/lensfun) | Remove defects from digital images | — | 901 | LGPL-3.0 | `CLI` |
-| [**astrometry-net**](https://github.com/dstndstn/astrometry.net) | Automatic identification of astronomical images | — | 882 | Other | `CLI` |
+| [**astrometry-net**](https://github.com/dstndstn/astrometry.net) | Automatic identification of astronomical images | — | 881 | Other | `CLI` |
 | [**dezoomify-cli**](https://github.com/dezoomify/dezoomify) | Download zoomable images from museum websites, image galleries, and map viewers | — | 864 | GPL-3.0 | `CLI` |
 | [**simg2img**](https://github.com/anestisb/android-simg2img) | Tool to convert Android sparse images to raw images and back | — | 848 | — | `CLI` |
 | [**netlistsvg**](https://github.com/nturley/netlistsvg) | Draws an SVG schematic from a yosys JSON netlist | — | 845 | MIT | `CLI` |
 | [**Filmulator**](https://github.com/CarVac/filmulator-gui) | Simple raw photo editor based on film development | — | 782 | Other | `D` |
-| [**gphotos-uploader-cli**](https://github.com/gphotosuploader/gphotos-uploader-cli) | Command-line tool to mass upload media folders to Google Photos | — | 776 | MIT | `CLI` |
-| [**FerrumPix**](https://github.com/Bitpainter75/FerrumPix) | Photo-Editor, Viewer, Gallery, Immich and Nextcloud Client | — | 773 | GPL-3.0 | `D` |
-| [**dnglab**](https://github.com/dnglab/dnglab) | Camera RAW to DNG file format converter | — | 731 | LGPL-2.1 | `CLI` |
+| [**gphotos-uploader-cli**](https://github.com/gphotosuploader/gphotos-uploader-cli) | Command-line tool to mass upload media folders to Google Photos | — | 777 | MIT | `CLI` |
+| [**FerrumPix**](https://github.com/Bitpainter75/FerrumPix) | Photo-Editor, Viewer, Gallery, Immich and Nextcloud Client | — | 774 | GPL-3.0 | `D` |
+| [**dnglab**](https://github.com/dnglab/dnglab) | Camera RAW to DNG file format converter | — | 732 | LGPL-2.1 | `CLI` |
 | [**pdf2svg**](https://github.com/dawbarton/pdf2svg) | PDF converter to SVG | — | 722 | GPL-2.0 | `CLI` |
 | [**wallpaper**](https://github.com/sindresorhus/macos-wallpaper) | Manage the desktop wallpaper | — | 718 | MIT | `CLI` |
+| [**uuu**](https://github.com/nxp-imx/mfgtools) | Universal Update Utility, mfgtools 3.0. NXP I.MX Chip image deploy tools | — | 676 | BSD-3-Clause | `CLI` |
 | [**PyDPainter**](https://github.com/mriale/PyDPainter) | Pixel art paint program | — | 675 | GPL-3.0 | `D` |
-| [**uuu**](https://github.com/nxp-imx/mfgtools) | Universal Update Utility, mfgtools 3.0. NXP I.MX Chip image deploy tools | — | 675 | BSD-3-Clause | `CLI` |
-| [**Scribus**](https://github.com/scribusproject/scribus) ★ | Desktop publishing: magazines, brochures, print-ready PDF. | Affinity Publisher, InDesign | 663 | Other | `D` |
-| [**swiftdraw**](https://github.com/swhitty/SwiftDraw) | Convert SVG into PDF, PNG, JPEG or SF Symbol | — | 661 | Zlib | `CLI` |
-| [**oxvg**](https://github.com/noahbald/oxvg) | Fastest SVG toolchain for optimisation, minification, linting, and actions | — | 644 | MIT | `CLI` |
+| [**Scribus**](https://github.com/scribusproject/scribus) ★ | Desktop publishing: magazines, brochures, print-ready PDF. | Affinity Publisher, InDesign | 665 | Other | `D` |
+| [**swiftdraw**](https://github.com/swhitty/SwiftDraw) | Convert SVG into PDF, PNG, JPEG or SF Symbol | — | 663 | Zlib | `CLI` |
+| [**oxvg**](https://github.com/noahbald/oxvg) | Fastest SVG toolchain for optimisation, minification, linting, and actions | — | 645 | MIT | `CLI` |
 | [**Geeqie**](https://github.com/BestImageViewer/geeqie) | A lightweight image viewer | — | 631 | GPL-2.0 | `CLI` `D` |
-| [**Photofield**](https://github.com/SmilyOrg/photofield) | Experimental fast photo viewer. | — | 622 | MIT | `SH` |
-| [**XL Converter**](https://github.com/JacobDev1/xl-converter) | Convert images | — | 620 | Other | `D` |
-| [**TIDY Text-to-Image Discovery**](https://github.com/slavabarkov/tidy) | Offline semantic Text-to-Image and Image-to-Image search on Android | — | 617 | GPL-3.0 | `Mob` |
+| [**Photofield**](https://github.com/SmilyOrg/photofield) | Experimental fast photo viewer. | — | 623 | MIT | `SH` |
+| [**XL Converter**](https://github.com/JacobDev1/xl-converter) | Convert images | — | 619 | Other | `D` |
+| [**TIDY Text-to-Image Discovery**](https://github.com/slavabarkov/tidy) | Offline semantic Text-to-Image and Image-to-Image search on Android | — | 618 | GPL-3.0 | `Mob` |
 | [**caesiumclt**](https://github.com/Lymphatus/caesium-clt) | Fast and efficient lossy and/or lossless image compression tool | — | 590 | Other | `CLI` |
-| [**pngpaste**](https://github.com/jcsalterego/pngpaste) | Paste PNG into files | — | 589 | Other | `CLI` |
+| [**pngpaste**](https://github.com/jcsalterego/pngpaste) | Paste PNG into files | — | 590 | Other | `CLI` |
 | [**Pineapple Pictures**](https://github.com/BLumia/pineapple-pictures) | Image Viewer | — | 560 | MIT | `D` |
 | [**LazPaint**](https://github.com/bgrabitmap/lazpaint) | Fast raster image editor | — | 559 | GPL-3.0 | `D` |
 | [**ASCII Draw**](https://github.com/Nokse22/ascii-draw) | Sketch anything using characters | — | 555 | GPL-3.0 | `D` |
 | [**Infinipaint**](https://github.com/ErrorAtLine0/infinipaint) | Draw on a big canvas | — | 552 | GPL-3.0 | `D` |
-| [**ART**](https://github.com/artraweditor/ART) | An advanced raw photo development program | — | 538 | Other | `D` |
+| [**ART**](https://github.com/artraweditor/ART) | An advanced raw photo development program | — | 543 | Other | `D` |
 | [**PhotoCollage**](https://github.com/adrienverge/PhotoCollage) | Graphical tool to make photo collage posters | — | 516 | GPL-2.0 | `D` |
 | [**Pocket Paint**](https://github.com/Catrobat/Paintroid) | Advanced Paint | — | 513 | — | `Mob` |
 | [**Curtail**](https://github.com/Huluti/Curtail) | Compress your images | — | 511 | GPL-3.0 | `D` |
@@ -112,33 +112,33 @@
 | [**spaceman-diff**](https://github.com/holman/spaceman-diff) | Diff images from the command-line | — | 476 | MIT | `CLI` |
 | [**ansilove**](https://github.com/ansilove/ansilove) | ANSI/ASCII art to PNG converter | — | 440 | BSD-2-Clause | `CLI` |
 | [**LightZone**](https://github.com/ktgw0316/LightZone) | Camera RAW image processor | — | 423 | BSD-3-Clause | `D` |
-| [**Inochi Session**](https://github.com/Inochi2D/inochi-session) | Stream with Inochi2D puppets | — | 411 | BSD-2-Clause | `D` |
-| [**termsvg**](https://github.com/MrMarble/termsvg) | Record, share and export your terminal as a animated SVG image | — | 396 | GPL-3.0 | `CLI` |
-| [**CalibRaw**](https://github.com/Duecki1/CalibRaw) | Develop RAW photos with non-destructive editing | — | 380 | GPL-3.0 | `D` `Mob` |
-| [**dvisvgm**](https://github.com/mgieseki/dvisvgm) | Fast DVI to SVG converter | — | 375 | GPL-3.0 | `CLI` |
+| [**Inochi Session**](https://github.com/Inochi2D/inochi-session) | Stream with Inochi2D puppets | — | 412 | BSD-2-Clause | `D` |
+| [**termsvg**](https://github.com/MrMarble/termsvg) | Record, share and export your terminal as a animated SVG image | — | 397 | GPL-3.0 | `CLI` |
+| [**CalibRaw**](https://github.com/Duecki1/CalibRaw) | Develop RAW photos with non-destructive editing | — | 388 | GPL-3.0 | `D` `Mob` |
+| [**dvisvgm**](https://github.com/mgieseki/dvisvgm) | Fast DVI to SVG converter | — | 376 | GPL-3.0 | `CLI` |
 | [**difi**](https://github.com/xguot/difi) | Pixel-perfect terminal diff viewer | — | 366 | MIT | `CLI` |
-| [**pqiv**](https://github.com/phillipberndt/pqiv) | Powerful image viewer with minimal UI | — | 362 | GPL-3.0 | `CLI` |
+| [**pqiv**](https://github.com/phillipberndt/pqiv) | Powerful image viewer with minimal UI | — | 363 | GPL-3.0 | `CLI` |
 | [**Eyedropper**](https://github.com/FineFindus/eyedropper) | Pick and format colors | — | 339 | GPL-3.0 | `D` |
-| [**Fossify Paint Beta**](https://github.com/FossifyOrg/Paint) | Quick, easy and open source drawing app | — | 331 | GPL-3.0 | `Mob` |
-| [**go-camo**](https://github.com/cactus/go-camo) | Secure image proxy server | — | 320 | MIT | `CLI` |
+| [**Fossify Paint Beta**](https://github.com/FossifyOrg/Paint) | Quick, easy and open source drawing app | — | 333 | GPL-3.0 | `Mob` |
+| [**go-camo**](https://github.com/cactus/go-camo) | Secure image proxy server | — | 321 | MIT | `CLI` |
 | [**Memtly**](https://github.com/Memtly/Memtly.Community) | Event photo sharing platform and gallery with slideshow that allows guests to view and share memories via a QR code. | — | 309 | GPL-3.0 | `SH` |
 | [**ctpv**](https://github.com/NikitaIvanovV/ctpv) | Image previews for lf file manager | — | 297 | MIT | `CLI` |
-| [**Ipe**](https://github.com/otfried/ipe) | The Ipe extensible drawing editor | — | 286 | Other | `D` |
+| [**Ipe**](https://github.com/otfried/ipe) | The Ipe extensible drawing editor | — | 287 | Other | `D` |
 | [**epeg**](https://github.com/mattes/epeg) | JPEG/JPG thumbnail scaling | — | 275 | Other | `CLI` |
 | [**codevis**](https://github.com/sloganking/codevis) | Turns your code into one large image | — | 273 | MIT | `CLI` |
 | [**DrawAnywhere**](https://github.com/DrawAnywhere/DrawAnywhere) | Floating canvas for drawing, annotating, and highlighting over other apps. | — | 271 | AGPL-3.0 | `Mob` |
 | [**Pixelitor**](https://github.com/lbalazscs/Pixelitor) | Open source image editor | — | 267 | GPL-3.0 | `D` |
+| [**asar**](https://github.com/RPGHacker/asar) | SNES assembler for applying patches to ROM images or building ROMs | — | 264 | Other | `CLI` |
 | [**Metadata Remover**](https://github.com/Crazy-Marvin/MetadataRemover) | Protect your privacy by removing metadata from your photos! | — | 264 | Apache-2.0 | `Mob` |
-| [**asar**](https://github.com/RPGHacker/asar) | SNES assembler for applying patches to ROM images or building ROMs | — | 263 | Other | `CLI` |
 | [**advancecomp**](https://github.com/amadvance/advancecomp) | Recompression utilities for .PNG, .MNG, .ZIP, and .GZ files | — | 257 | GPL-3.0 | `CLI` |
 | [**Vipsdisp**](https://github.com/libvips/vipsdisp) | Image viewer | — | 241 | MIT | `CLI` `D` |
 | [**mklittlefs**](https://github.com/earlephilhower/mklittlefs) | Creates LittleFS images for ESP8266, ESP32, Pico RP2040, and RP2350 | — | 236 | MIT | `CLI` |
 | [**Dynamic Wallpaper Editor**](https://github.com/maoschanz/dynamic-wallpaper-editor) | Create or edit XML dynamic wallpapers ("background slideshows") for the GNOME desktop | — | 229 | GPL-3.0 | `D` |
-| [**imagineer**](https://github.com/foresterre/imagineer) | Image processing and conversion from the terminal | — | 224 | Apache-2.0 | `CLI` |
+| [**imagineer**](https://github.com/foresterre/imagineer) | Image processing and conversion from the terminal | — | 225 | Apache-2.0 | `CLI` |
 | [**Meine Ausweiskopie**](https://github.com/Varbin/ausweiskopie) | Redact and mark German id copies | — | 211 | MPL-2.0 | `D` |
+| [**rawtoaces**](https://github.com/AcademySoftwareFoundation/rawtoaces) | Utility for converting camera RAW image files to ACES | — | 200 | Apache-2.0 | `CLI` |
 | [**webp-pixbuf-loader**](https://github.com/aruiz/webp-pixbuf-loader) | WebP Image format GdkPixbuf loader | — | 200 | Other | `CLI` |
 | [**Fotema**](https://github.com/blissd/fotema) | Admire your photos | — | 199 | — | `D` |
-| [**rawtoaces**](https://github.com/AcademySoftwareFoundation/rawtoaces) | Utility for converting camera RAW image files to ACES | — | 199 | Apache-2.0 | `CLI` |
 | [**PixaPencil**](https://github.com/tomdoeslinux/PixaPencil) | The #1, open source pixel art editor for Android | — | 197 | — | `Mob` |
 | [**Image Roll**](https://github.com/weclaw1/image-roll) | Image viewer with basic image manipulation tools | — | 190 | MIT | `D` |
 | [**sextractor**](https://github.com/astromatic/sextractor) | Extract catalogs of sources from astronomical images | — | 182 | GPL-3.0 | `CLI` |
@@ -151,10 +151,10 @@
 | [**VES - Image and Photo Compare**](https://github.com/VincentEngel/VES-Image-Compare) | Compare photos by side-by-side, overlay, slider, transparent, differences, zoom | — | 150 | GPL-3.0 | `Mob` |
 | [**Halftone**](https://github.com/tfuxu/halftone) | Dither your images | — | 147 | GPL-3.0 | `D` |
 | [**Mimick**](https://github.com/nicx17/mimick) | Back up and browse your photos | — | 147 | GPL-3.0 | `D` |
-| [**Fluffyboard**](https://github.com/Y0ngg4n/fluffy_board) | Open source Flutter Whiteboard | — | 124 | GPL-3.0 | `Mob` |
+| [**Fluffyboard**](https://github.com/Y0ngg4n/fluffy_board) | Open source Flutter Whiteboard | — | 123 | GPL-3.0 | `Mob` |
 | [**WgShadertoy**](https://github.com/fralonra/wgshadertoy) | A WGSL playground inspired by Shadertoy | — | 123 | MIT | `D` |
 | [**FreePaint**](https://github.com/pastthepixels/FreePaint) | A vector graphics drawing app for Android. | — | 120 | GPL-3.0 | `Mob` |
-| [**Momentum: Daily Photo Montage**](https://github.com/shub39/Momentum) | Turn daily photos into a progress montage. Private, offline, automatic. | — | 117 | GPL-3.0 | `Mob` |
+| [**Momentum: Daily Photo Montage**](https://github.com/shub39/Momentum) | Turn daily photos into a progress montage. Private, offline, automatic. | — | 118 | GPL-3.0 | `Mob` |
 | [**PxerStudio**](https://github.com/BennyKok/PxerStudio) | Pixel drawing tool for Android. | — | 116 | Apache-2.0 | `Mob` |
 | [**Nip4**](https://github.com/libvips/nip4) | Image processing spreadsheet | — | 108 | GPL-2.0 | `D` |
 | [**jp2a**](https://github.com/Talinx/jp2a) | Convert JPG images to ASCII | — | 105 | GPL-2.0 | `CLI` |
@@ -194,30 +194,30 @@
 | [**FOSStriangulator**](https://github.com/FOSStriangulator/FOSStriangulator) | A tool for making triangulated illustrations out of photos | — | 46 | Other | `D` |
 | [**Send Reduced**](https://github.com/arpruss/sendreduced) | Reduce image size | — | 46 | Other | `Mob` |
 | [**Detwinner**](https://github.com/neatdecisions/detwinner) | Find and remove duplicate files and similar images | — | 45 | GPL-3.0 | `D` |
+| [**ShimeLinux**](https://github.com/BujjuIsABee/shimelinux) | Shimeji desktop pet | — | 43 | BSD-3-Clause | `D` |
+| [**Pixel Artist**](https://github.com/RodrigoDavy/PixelArtist) | Create pixel art on a 16 x 16 grid screen | — | 42 | GPL-3.0 | `Mob` |
 | [**Pixyne**](https://github.com/vinser/pixyne) | Quickly review photo folders, safely delete bad and similar shots, fix the shooting dates | — | 42 | MIT | `D` |
-| [**Pixel Artist**](https://github.com/RodrigoDavy/PixelArtist) | Create pixel art on a 16 x 16 grid screen | — | 41 | GPL-3.0 | `Mob` |
-| [**ShimeLinux**](https://github.com/BujjuIsABee/shimelinux) | Shimeji desktop pet | — | 41 | BSD-3-Clause | `D` |
 | [**GPS Correlate**](https://github.com/dfandrich/gpscorrelate) | Attaches GPS location to images | — | 40 | GPL-2.0 | `D` |
 | [**Coloring Book**](https://github.com/niccokunzmann/coloring-book) | Coloring book - pictures from examples and photos | — | 39 | GPL-3.0 | `Mob` |
-| [**SnapSaver**](https://github.com/NielsLee/SnapSaver) | An app to quickly take photos and organize them into specified directories. | — | 35 | Apache-2.0 | `Mob` |
+| [**SnapSaver**](https://github.com/NielsLee/SnapSaver) | An app to quickly take photos and organize them into specified directories. | — | 36 | Apache-2.0 | `Mob` |
 | [**Quick Draw Everywhere**](https://github.com/rosenpin/quick-draw-everywhere) | Draw and take notes everywhere on your device | — | 30 | Other | `Mob` |
 | [**Wallpaper Selector**](https://github.com/davidoc26/wallpaper-selector) | Downloads and applies wallpapers | — | 28 | GPL-3.0 | `D` |
 | [**PixelFx**](https://github.com/keshavbhatt/PixelFx) | Photo editor, filters and presets | — | 27 | GPL-3.0 | `D` |
 | [**How many? - Count from Photo**](https://github.com/EiSiMo/howmany) | Count Objects in Photos | — | 25 | MIT | `Mob` |
 | [**Scramble**](https://github.com/tobagin/scramble) | Remove metadata from your images | — | 25 | GPL-3.0 | `D` |
 | [**Sketching (PFA)**](https://github.com/SecUSo/privacy-friendly-sketching) | (SECUSO) Create sketches without advertisement or unnecessary permissions | — | 25 | GPL-3.0 | `Mob` |
+| [**PicCollage**](https://github.com/tailgunnerx/PicCollage-Android) | High-performance photo collage studio with 26 dynamic gradients and pro layouts. | — | 24 | Apache-2.0 | `Mob` |
 | [**Kitties**](https://github.com/Micro856/KittiesGtk) | View random images of felines | — | 23 | GPL-3.0 | `D` |
 | [**ParaPara**](https://github.com/aharotias2/parapara) | An image viewer without library | — | 23 | GPL-3.0 | `D` |
-| [**PicCollage**](https://github.com/tailgunnerx/PicCollage-Android) | High-performance photo collage studio with 26 dynamic gradients and pro layouts. | — | 23 | Apache-2.0 | `Mob` |
 | [**Kleaner**](https://github.com/najepaliya/kleaner) | An Image Metadata Cleaner | — | 21 | GPL-3.0 | `D` |
 | [**Piccolo**](https://github.com/Azakidev/Piccolo) | Color picking with style | — | 21 | MIT | `D` |
 | [**Fig**](https://github.com/Q1CHENL/fig) | Sleek GIF editor | — | 20 | MIT | `D` |
 | [**Unmark**](https://github.com/EmreO33/unmark) | Remove watermarks and unwanted objects from photos, entirely on-device | — | 20 | GPL-3.0 | `Mob` |
 | [**Mapollage**](https://github.com/trixon/mapollage) | Create KML files from geotagged photos | — | 19 | Apache-2.0 | `D` |
 | [**Worm 🐍**](https://github.com/Eve-146T/WORM) | Worm is worm, 🐍 wrom 🐍🪱 | — | 19 | — | `Mob` |
+| [**Image Compare**](https://github.com/gimletlove/imagecompare) | Compare images side by side | — | 18 | GPL-3.0 | `D` |
 | [**RetroDrawing**](https://github.com/msx80/RetroDrawing) | A simple drawing app with big pixels and fixed palette. | — | 18 | Apache-2.0 | `Mob` |
 | [**WSelector**](https://github.com/Cookiiieee/WSelector) | Wallpaper Selector Manager | — | 18 | GPL-3.0 | `D` |
-| [**Image Compare**](https://github.com/gimletlove/imagecompare) | Compare images side by side | — | 16 | GPL-3.0 | `D` |
 | [**ONVIF Camera**](https://github.com/mretallack/cams) | Simple RTSP viewer for IP cameras | — | 16 | Other | `Mob` |
 | [**Pixelflood**](https://github.com/lukaslihotzki/pixelflood) | Pixelflut server | — | 16 | AGPL-3.0 | `Mob` |
 | [**PreviewMaker**](https://github.com/5seunghoon/PreviewMaker) | Put watermark on a lot of photos | — | 16 | Apache-2.0 | `Mob` |
@@ -251,6 +251,7 @@
 | [**WebP Converter**](https://github.com/MichaelScuteri/webp-converter-gnome) | The fastest way to convert images to WebP | — | 4 | — | `D` |
 | [**Bad Pixel Detector**](https://github.com/SibDev/BadPixels) | Check your device on pixel failures by plain screens in 8 colors, black & white | — | 3 | GPL-3.0 | `Mob` |
 | [**Little Painter**](https://github.com/marietetbc/little-painter) | Fullscreen toddler painting app that locks the phone to the canvas | — | 3 | GPL-3.0 | `Mob` |
+| [**Logolig**](https://github.com/nabbisen/logolig) | Favicons and logos from one image | — | 3 | Apache-2.0 | `D` |
 | [**Watermark**](https://github.com/aginies/watermark) | Custom watermark on images | — | 3 | GPL-2.0 | `D` |
 | [**InkOrb**](https://github.com/WianBroes/kidorb-inkorb) | Physical ball painting: layers, pigment mixing, export. | — | 2 | GPL-3.0 | `Mob` |
 | [**JPEG2PDF**](https://github.com/rishabh3354/FLATPAK_JPEG2PDF) | Convert Images Into PDF File | — | 2 | — | `D` |
@@ -258,7 +259,6 @@
 | [**Pictures Converter**](https://github.com/Quantum-mutnauQ/pictures_converter_gtk) | Converting image formats | — | 2 | GPL-2.0 | `D` |
 | [**pla**](https://github.com/thierry-f-78/pla) | Tool for building Gantt charts in PNG, EPS, PDF or SVG format | — | 2 | GPL-2.0 | `CLI` |
 | [**BingWallE**](https://github.com/gruetze-software/BingWallE) | Collect Bing and Spotlight images | — | 1 | MIT | `D` |
-| [**Logolig**](https://github.com/nabbisen/logolig) | Favicons and logos from one image | — | 1 | Apache-2.0 | `D` |
 | [**Loopicture**](https://github.com/q962/PictureWindow) | Loop display picture | — | 1 | MIT | `D` |
 | [**Blackbody**](https://github.com/anieuwland/blackbody) | Inspect thermograms | — | 0 | EUPL-1.2 | `D` |
 | [**Camera Date Folders**](https://gitlab.com/AndreasK/camera-date-folders) | Sort photos from camera folder into a date specific subfolder structure | — | — | — | `Mob` |

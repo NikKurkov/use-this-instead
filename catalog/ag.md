@@ -2,32 +2,32 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=ag)
 
-503 entries, sorted by GitHub stars.
+504 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**RustDesk**](https://github.com/rustdesk/rustdesk) ★ | Remote desktop with your own server. | TeamViewer, AnyDesk | 133.2k | AGPL-3.0 | `D` `Mob` `SH` |
-| [**frp**](https://github.com/fatedier/frp) ★ | Reverse proxy that exposes services behind NAT. | ngrok | 111k | Apache-2.0 | `CLI` `SH` |
-| [**Caddy**](https://github.com/caddyserver/caddy) ★ | Web server and reverse proxy with automatic HTTPS. | Nginx Plus, F5 | 80k | Apache-2.0 | `SH` |
+| [**RustDesk**](https://github.com/rustdesk/rustdesk) ★ | Remote desktop with your own server. | TeamViewer, AnyDesk | 133.8k | AGPL-3.0 | `D` `Mob` `SH` |
+| [**frp**](https://github.com/fatedier/frp) ★ | Reverse proxy that exposes services behind NAT. | ngrok | 111.1k | Apache-2.0 | `CLI` `SH` |
+| [**Caddy**](https://github.com/caddyserver/caddy) ★ | Web server and reverse proxy with automatic HTTPS. | Nginx Plus, F5 | 80.1k | Apache-2.0 | `SH` |
 | [**Tabby**](https://github.com/Eugeny/tabby) ★ | Modern terminal with SSH and serial profiles. | SecureCRT, Termius | 75.7k | MIT | `D` |
 | [**Traefik**](https://github.com/traefik/traefik) ★ | Container-aware reverse proxy with automatic configuration. | Nginx Plus | 66k | MIT | `SH` |
-| [**Pi-hole**](https://github.com/pi-hole/pi-hole) ★ | Network-wide DNS ad and tracker blocking. | NextDNS, OpenDNS | 62.4k | Other | `SH` |
-| [**Clash Meta For Android**](https://github.com/MetaCubeX/ClashMetaForAndroid) | A rule-based tunnel | — | 50.8k | GPL-3.0 | `Mob` |
-| [**Headscale**](https://github.com/juanfont/headscale) ★ | Open coordination server that works with Tailscale clients. | Tailscale (control server) | 46.4k | BSD-3-Clause | `SH` `RE` |
-| [**xray**](https://github.com/XTLS/Xray-core) | Platform for building proxies to bypass network restrictions | — | 43.3k | MPL-2.0 | `CLI` |
-| [**Sing-box**](https://github.com/SagerNet/sing-box) | The universal proxy platform | — | 40.6k | Other | `CLI` `Mob` |
+| [**Pi-hole**](https://github.com/pi-hole/pi-hole) ★ | Network-wide DNS ad and tracker blocking. | NextDNS, OpenDNS | 62.6k | Other | `SH` |
+| [**Clash Meta For Android**](https://github.com/MetaCubeX/ClashMetaForAndroid) | A rule-based tunnel | — | 51k | GPL-3.0 | `Mob` |
+| [**Headscale**](https://github.com/juanfont/headscale) ★ | Open coordination server that works with Tailscale clients. | Tailscale (control server) | 46.6k | BSD-3-Clause | `SH` `RE` |
+| [**xray**](https://github.com/XTLS/Xray-core) | Platform for building proxies to bypass network restrictions | — | 43.4k | MPL-2.0 | `CLI` |
+| [**Sing-box**](https://github.com/SagerNet/sing-box) | The universal proxy platform | — | 40.7k | Other | `CLI` `Mob` |
 | [**wrk**](https://github.com/wg/wrk) | HTTP benchmarking tool | — | 40.4k | Other | `CLI` |
 | [**AdGuard Home**](https://github.com/AdguardTeam/AdGuardHome) ★ | DNS filtering with DoH/DoT/DoQ. | NextDNS | 39.1k | GPL-3.0 | `SH` |
 | [**Shadowsocks**](https://github.com/shadowsocks/shadowsocks-android) | A shadowsocks client | — | 36.9k | Other | `Mob` |
 | [**Nginx Proxy Manager**](https://github.com/NginxProxyManager/nginx-proxy-manager) ★ | Reverse proxy with a web UI and Let's Encrypt. | Nginx Plus (web UI) | 35k | MIT | `SH` `W` |
 | [**v2ray**](https://github.com/v2fly/v2ray-core) | Platform for building proxies to bypass network restrictions | — | 34.8k | MIT | `CLI` |
 | [**NGINX**](https://github.com/nginx/nginx) | HTTP and reverse proxy server, mail proxy server, and generic TCP/UDP proxy server. | — | 34.4k | BSD-2-Clause | `SH` |
-| [**NetBird**](https://github.com/netbirdio/netbird) ★ | WireGuard-based zero-trust mesh VPN. | Tailscale, Zscaler | 31.5k | Other | `SH` `D` |
+| [**NetBird**](https://github.com/netbirdio/netbird) ★ | WireGuard-based zero-trust mesh VPN. | Tailscale, Zscaler | 31.6k | Other | `SH` `D` |
 | [**OpenWrt**](https://github.com/openwrt/openwrt) ★ | Linux distribution for routers. | Stock router firmware | 29.5k | Other | `SH` |
-| [**envoy**](https://github.com/envoyproxy/envoy) | Cloud-native high-performance edge/middle/service proxy | — | 29.3k | Apache-2.0 | `CLI` |
+| [**envoy**](https://github.com/envoyproxy/envoy) | Cloud-native high-performance edge/middle/service proxy | — | 29.4k | Apache-2.0 | `CLI` |
 | [**WireGuard Easy**](https://github.com/wg-easy/wg-easy) ★ | WireGuard VPN server with a web UI. | NordVPN, ExpressVPN (own server) | 27.7k | AGPL-3.0 | `SH` |
 | [**masscan**](https://github.com/robertdavidgraham/masscan) | TCP port scanner, scans entire Internet in under 5 minutes | — | 26.2k | AGPL-3.0 | `CLI` |
-| [**Slint Viewer**](https://github.com/slint-ui/slint) | Preview Slint UIs live on your device over the local network | — | 24.8k | Other | `CLI` `Mob` |
+| [**Slint Viewer**](https://github.com/slint-ui/slint) | Preview Slint UIs live on your device over the local network | — | 24.9k | Other | `CLI` `Mob` |
 | [**Pangolin**](https://github.com/fosrl/pangolin) ★ | Authenticated reverse proxy with WireGuard tunnels. | ngrok, Cloudflare Tunnel | 24.1k | Other | `SH` |
 | [**hysteria**](https://github.com/HyNetworks/hysteria) | Feature-packed proxy & relay tool optimized for lossy, unstable connections | — | 23.3k | MIT | `CLI` |
 | [**hey**](https://github.com/rakyll/hey) | HTTP load generator, ApacheBench (ab) replacement | — | 20.8k | Apache-2.0 | `CLI` |
@@ -59,11 +59,11 @@
 | [**wgcf**](https://github.com/ViRb3/wgcf) | Generate WireGuard profile from Cloudflare Warp account | — | 9k | MIT | `CLI` |
 | [**iperf3**](https://github.com/esnet/iperf) | Update of iperf: measures TCP, UDP, and SCTP bandwidth | — | 8.9k | Other | `CLI` |
 | [**endlessh**](https://github.com/skeeto/endlessh) | SSH tarpit that slowly sends an endless banner | — | 8.6k | Unlicense | `CLI` |
-| [**autocannon**](https://github.com/mcollina/autocannon) | Fast HTTP/1.1 benchmarking tool written in Node.js | — | 8.5k | MIT | `CLI` |
+| [**autocannon**](https://github.com/mcollina/autocannon) | Fast HTTP/1.1 benchmarking tool written in Node.js | — | 8.6k | MIT | `CLI` |
 | [**trojan-go**](https://github.com/p4gefau1t/trojan-go) | Trojan proxy in Go | — | 8.4k | GPL-3.0 | `CLI` |
 | [**xh**](https://github.com/ducaale/xh) | Friendly and fast tool for sending HTTP requests | — | 8.3k | MIT | `CLI` |
 | [**trippy**](https://github.com/fujiapple852/trippy) | Network diagnostic tool, inspired by mtr | — | 8.2k | Apache-2.0 | `CLI` |
-| [**iodine**](https://github.com/yarrick/iodine) | Tunnel IPv4 traffic through a DNS server | — | 8k | ISC | `CLI` |
+| [**iodine**](https://github.com/yarrick/iodine) | Tunnel IPv4 traffic through a DNS server | — | 8.1k | ISC | `CLI` |
 | [**Mullvad VPN: privacy is a universal right**](https://github.com/mullvad/mullvadvpn-app) | Protect your online privacy with a fast, trustworthy, and easy-to-use VPN. | — | 7.8k | GPL-3.0 | `Mob` |
 | [**MeshCentral**](https://github.com/Ylianst/MeshCentral) ★ | Browser-based device fleet management and remote access. | TeamViewer (enterprise) | 7.8k | Apache-2.0 | `W` `SH` |
 | [**TigerVNC**](https://github.com/TigerVNC/tigervnc) | Connect to VNC server and display remote desktop | — | 7.8k | GPL-2.0 | `D` |
@@ -71,8 +71,8 @@
 | [**cpr**](https://github.com/libcpr/cpr) | C++ Requests, a spiritual port of Python Requests | — | 7.5k | Other | `CLI` |
 | [**geckodriver**](https://github.com/mozilla/geckodriver) | WebDriver - Marionette proxy | — | 7.5k | MPL-2.0 | `CLI` |
 | [**fabio**](https://github.com/fabiolb/fabio) | Zero-conf load balancing HTTP(S) router | — | 7.3k | MIT | `CLI` |
-| [**boringtun**](https://github.com/cloudflare/boringtun) | Userspace WireGuard implementation in Rust | — | 7.3k | BSD-3-Clause | `CLI` |
 | [**blocky**](https://github.com/0xERR0R/blocky) | Fast and lightweight DNS proxy as ad-blocker for local network with many features. | Pi-hole | 7.3k | Apache-2.0 | `CLI` `SH` |
+| [**boringtun**](https://github.com/cloudflare/boringtun) | Userspace WireGuard implementation in Rust | — | 7.3k | BSD-3-Clause | `CLI` |
 | [**bombardier**](https://github.com/codesenberg/bombardier) | Cross-platform HTTP benchmarking tool | — | 6.9k | MIT | `CLI` |
 | [**MIFARE Classic Tool**](https://github.com/ikarus23/MifareClassicTool) | An NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tags. | — | 6.6k | GPL-3.0 | `Mob` |
 | [**zmap**](https://github.com/zmap/zmap) | Network scanner for Internet-wide network studies | — | 6.5k | Apache-2.0 | `CLI` |
@@ -82,7 +82,7 @@
 | [**Outline Manager**](https://github.com/OutlineFoundation/outline-server) | Set up your Outline Servers on the cloud and manage who has access to the server | — | 6.3k | Apache-2.0 | `D` |
 | [**ios-webkit-debug-proxy**](https://github.com/google/ios-webkit-debug-proxy) | DevTools proxy for iOS devices | — | 6.2k | BSD-3-Clause | `CLI` |
 | [**Tinyproxy**](https://github.com/tinyproxy/tinyproxy) | Light-weight HTTP/HTTPS proxy daemon. | — | 6.1k | GPL-2.0 | `CLI` `SH` |
-| [**Rethink: DNS + Firewall + VPN**](https://github.com/celzero/rethink-app) | Firewall apps, use WireGuard VPN, monitor network, block malware, change DNS. | — | 6k | Apache-2.0 | `Mob` |
+| [**Rethink: DNS + Firewall + VPN**](https://github.com/celzero/rethink-app) | Firewall apps, use WireGuard VPN, monitor network, block malware, change DNS. | — | 6.1k | Apache-2.0 | `Mob` |
 | [**dsvpn**](https://github.com/jedisct1/dsvpn) | Dead Simple VPN | — | 5.9k | MIT | `CLI` |
 | [**goproxy**](https://github.com/goproxyio/goproxy) | Global proxy for Go modules | — | 5.9k | MIT | `CLI` |
 | [**Zoraxy**](https://github.com/tobychui/zoraxy) | General purpose HTTP reverse proxy and forwarding tool. | — | 5.6k | AGPL-3.0 | `SH` |
@@ -134,8 +134,8 @@
 | [**MySpeed**](https://github.com/gnmyt/myspeed) | Speed test analysis software that shows your internet speed for up to 30 days. | — | 3.1k | MIT | `SH` |
 | [**Exclave**](https://github.com/ExclaveNetwork/Exclave) | Proxy client | — | 3k | GPL-3.0 | `Mob` |
 | [**Tailscale**](https://github.com/tailscale/tailscale-android) | Mesh VPN based on WireGuard | — | 3k | BSD-3-Clause | `Mob` |
+| [**BlockAds: Clean Internet**](https://github.com/pass-with-high-score/blockads-android) | Block ads & trackers system-wide. Firewall, SafeSearch, profiles | — | 3k | GPL-3.0 | `Mob` |
 | [**dnsx**](https://github.com/projectdiscovery/dnsx) | DNS query and resolution tool | — | 2.9k | MIT | `CLI` |
-| [**BlockAds: Clean Internet**](https://github.com/pass-with-high-score/blockads-android) | Block ads & trackers system-wide. Firewall, SafeSearch, profiles | — | 2.9k | GPL-3.0 | `Mob` |
 | [**yubikey-agent**](https://github.com/FiloSottile/yubikey-agent) | Seamless ssh-agent for YubiKeys and other PIV tokens | — | 2.9k | BSD-3-Clause | `CLI` |
 | [**InviZible Pro: Tor & Firewall, DNSCrypt & I2P**](https://github.com/Gedsh/InviZible) | Combine the strengths of Tor, DNSCrypt and I2P for security and anonymity | — | 2.9k | GPL-3.0 | `Mob` |
 | [**uhubctl**](https://github.com/mvp/uhubctl) | USB hub per-port power control | — | 2.9k | Other | `CLI` |
@@ -155,9 +155,9 @@
 | [**ghostunnel**](https://github.com/ghostunnel/ghostunnel) | Simple SSL/TLS proxy with mutual authentication | — | 2.3k | Apache-2.0 | `CLI` |
 | [**drill**](https://github.com/fcsonline/drill) | HTTP load testing application written in Rust | — | 2.3k | GPL-3.0 | `CLI` |
 | [**beelzebub**](https://github.com/beelzebub-labs/beelzebub) | Honeypot framework designed to provide a highly secure environment for detecting and analyzing cyber attacks. | — | 2.3k | GPL-3.0 | `SH` |
+| [**ShellHub**](https://github.com/shellhub-io/shellhub) | Modern SSH server for remotely accessing linux devices via command line (using any SSH client) or web-based user interface. | Sshd | 2.3k | Apache-2.0 | `SH` |
 | [**Intra**](https://github.com/Jigsaw-Code/Intra) | Encrypted DNS client | — | 2.3k | Apache-2.0 | `Mob` |
 | [**nbping**](https://github.com/hanshuaikang/NBping) | Ping Tool in Rust with Real-Time Data and Visualizations | — | 2.3k | MIT | `CLI` |
-| [**ShellHub**](https://github.com/shellhub-io/shellhub) | Modern SSH server for remotely accessing linux devices via command line (using any SSH client) or web-based user interface. | Sshd | 2.3k | Apache-2.0 | `SH` |
 | [**far2l-tty**](https://github.com/elfmz/far2l) | Unix TTY port of FAR Manager v2 (with NetRocks support) | — | 2.2k | GPL-2.0 | `CLI` |
 | [**AndrOBD**](https://github.com/fr3ts0n/AndrOBD) | Connect to your car's OBD system | — | 2.2k | GPL-3.0 | `Mob` |
 | [**URLCheck**](https://github.com/TrianguloY/URLCheck) | Allows analyzing (or sharing) URLs before opening them. | — | 2.2k | Other | `Mob` |
@@ -193,8 +193,8 @@
 | [**sdlpop**](https://github.com/NagyD/SDLPoP) | Open-source port of Prince of Persia | — | 1.3k | GPL-3.0 | `CLI` |
 | [**stubby**](https://github.com/getdnsapi/stubby) | DNS privacy enabled stub resolver service based on getdns | — | 1.3k | BSD-3-Clause | `CLI` |
 | [**dstp**](https://github.com/ycd/dstp) | Run common networking tests against your site | — | 1.3k | MIT | `CLI` |
-| [**blueutil**](https://github.com/toy/blueutil) | Get/set bluetooth power and discoverable state | — | 1.3k | Other | `CLI` |
 | [**prettyping**](https://github.com/denilsonsa/prettyping) | Wrapper to colorize and simplify ping's output | — | 1.3k | MIT | `CLI` |
+| [**blueutil**](https://github.com/toy/blueutil) | Get/set bluetooth power and discoverable state | — | 1.3k | Other | `CLI` |
 | [**dnsviz**](https://github.com/dnsviz/dnsviz) | Tools for analyzing and visualizing DNS and DNSSEC behavior | — | 1.3k | GPL-2.0 | `CLI` |
 | [**ehco**](https://github.com/Ehco1996/ehco) | Network relay tool and a typo :) | — | 1.3k | GPL-3.0 | `CLI` |
 | [**scilla**](https://github.com/edoardottt/scilla) | DNS, subdomain, port, directory enumeration tool | — | 1.3k | GPL-3.0 | `CLI` |
@@ -216,62 +216,62 @@
 | [**fence**](https://github.com/fencesandbox/fence) | Lightweight sandbox for commands with network and filesystem restrictions | — | 1k | Apache-2.0 | `CLI` |
 | [**ngrep**](https://github.com/jpr5/ngrep) | Network grep | — | 1k | Other | `CLI` |
 | [**cdncheck**](https://github.com/projectdiscovery/cdncheck) | Utility to detect various technology for a given IP address | — | 1k | MIT | `CLI` |
-| [**DNSNet**](https://github.com/t895/DNSNet) | Lightweight ad and content blocker | — | 997 | GPL-3.0 | `Mob` |
-| [**Traffic Light**](https://github.com/leekleak/traffic-light) | Track your network and data usage with privacy | — | 969 | GPL-3.0 | `Mob` |
+| [**DNSNet**](https://github.com/t895/DNSNet) | Lightweight ad and content blocker | — | 1k | GPL-3.0 | `Mob` |
+| [**Traffic Light**](https://github.com/leekleak/traffic-light) | Track your network and data usage with privacy | — | 971 | GPL-3.0 | `Mob` |
 | [**slirp4netns**](https://github.com/rootless-containers/slirp4netns) | User-mode networking for unprivileged network namespaces | — | 967 | GPL-2.0 | `CLI` |
 | [**PersonalDNSfilter**](https://github.com/IngoZenz/personaldnsfilter) | DNS request based Host Blocker over local VPN using a Blocklist | — | 965 | GPL-2.0 | `Mob` |
-| [**ggh**](https://github.com/byawitz/ggh) | Recall your SSH sessions | — | 960 | Apache-2.0 | `CLI` |
-| [**nfdump**](https://github.com/phaag/nfdump) | Tools to collect and process netflow data on the command-line | — | 929 | Other | `CLI` |
-| [**ctrld**](https://github.com/Control-D-Inc/ctrld) | Highly configurable, multi-protocol DNS forwarding proxy | — | 925 | MIT | `CLI` |
+| [**ggh**](https://github.com/byawitz/ggh) | Recall your SSH sessions | — | 961 | Apache-2.0 | `CLI` |
+| [**nfdump**](https://github.com/phaag/nfdump) | Tools to collect and process netflow data on the command-line | — | 930 | Other | `CLI` |
+| [**ctrld**](https://github.com/Control-D-Inc/ctrld) | Highly configurable, multi-protocol DNS forwarding proxy | — | 926 | MIT | `CLI` |
 | [**g3proxy**](https://github.com/bytedance/g3) | Forward proxy server supporting proxy chaining, protocol inspection, MITM Interception, ICAP adaptation and transparent proxy. | — | 896 | Apache-2.0 | `SH` |
 | [**x11vnc**](https://github.com/LibVNC/x11vnc) | VNC server for real X displays | — | 860 | GPL-2.0 | `CLI` |
 | [**vpn-slice**](https://github.com/dlenski/vpn-slice) | Vpnc-script replacement for easy and secure split-tunnel VPN setup | — | 855 | GPL-3.0 | `CLI` |
-| [**Proton VPN**](https://github.com/ProtonVPN/proton-vpn-gtk-app) | Secures your internet and protects your online privacy | — | 828 | GPL-3.0 | `D` |
-| [**ssh-tpm-agent**](https://github.com/Foxboron/ssh-tpm-agent) | SSH agent for Trusted Platform Module (TPM) key storage | — | 826 | MIT | `CLI` |
+| [**L×Box: VPN & Proxy Client**](https://github.com/Leadaxe/LxBox) | VPN client: 12+ protocols, subscriptions, app routing, balancing, traffic stats | — | 831 | GPL-3.0 | `Mob` |
+| [**Proton VPN**](https://github.com/ProtonVPN/proton-vpn-gtk-app) | Secures your internet and protects your online privacy | — | 831 | GPL-3.0 | `D` |
+| [**ssh-tpm-agent**](https://github.com/Foxboron/ssh-tpm-agent) | SSH agent for Trusted Platform Module (TPM) key storage | — | 827 | MIT | `CLI` |
 | [**Anywherelan**](https://github.com/anywherelan/awl) | Peer-to-peer mesh VPN to connect your devices directly, no central servers | — | 820 | MPL-2.0 | `Mob` |
-| [**L×Box: VPN & Proxy Client**](https://github.com/Leadaxe/LxBox) | VPN client: 12+ protocols, subscriptions, app routing, balancing, traffic stats | — | 819 | GPL-3.0 | `Mob` |
-| [**cassowary**](https://github.com/rogerwelin/cassowary) | Modern cross-platform HTTP load-testing tool written in Go | — | 810 | MIT | `CLI` |
-| [**erpc**](https://github.com/erpc/erpc) | Fault-tolerant RPC proxy with re-org-aware permanent caching | — | 806 | Apache-2.0 | `CLI` |
+| [**erpc**](https://github.com/erpc/erpc) | Fault-tolerant RPC proxy with re-org-aware permanent caching | — | 816 | Apache-2.0 | `CLI` |
+| [**cassowary**](https://github.com/rogerwelin/cassowary) | Modern cross-platform HTTP load-testing tool written in Go | — | 811 | MIT | `CLI` |
 | [**sniffer**](https://github.com/chenjiandongx/sniffer) | Modern alternative network traffic sniffer | — | 786 | MIT | `CLI` |
-| [**meow**](https://github.com/meow-rs/meow-rs) | High-performance, rule-based tunneling proxy kernel | — | 779 | MIT | `CLI` |
-| [**AdGuard Content Blocker**](https://github.com/AdguardTeam/ContentBlocker) | Ad blocker app to block ads in Yandex Browser and Samsung Internet browser only | — | 776 | GPL-3.0 | `Mob` |
-| [**ace**](https://github.com/DOCGroup/ACE_TAO) | ADAPTIVE Communication Environment: OO network programming in C++ | — | 766 | — | `CLI` |
-| [**Athena: Firewall DNS AdBlocker**](https://github.com/Kin69/Athena) | Block ads & trackers with DNS filtering. Root, Shizuku, VPN. No-root firewall. | — | 756 | GPL-3.0 | `Mob` |
+| [**meow**](https://github.com/meow-rs/meow-rs) | High-performance, rule-based tunneling proxy kernel | — | 782 | MIT | `CLI` |
+| [**AdGuard Content Blocker**](https://github.com/AdguardTeam/ContentBlocker) | Ad blocker app to block ads in Yandex Browser and Samsung Internet browser only | — | 777 | GPL-3.0 | `Mob` |
+| [**ace**](https://github.com/DOCGroup/ACE_TAO) | ADAPTIVE Communication Environment: OO network programming in C++ | — | 767 | — | `CLI` |
+| [**Athena: Firewall DNS AdBlocker**](https://github.com/Kin69/Athena) | Block ads & trackers with DNS filtering. Root, Shizuku, VPN. No-root firewall. | — | 757 | GPL-3.0 | `Mob` |
 | [**SocksTun**](https://github.com/heiher/sockstun) | A simple and lightweight VPN over socks5 proxy (tun2socks) | — | 755 | MIT | `Mob` |
 | [**h2spec**](https://github.com/summerwind/h2spec) | Conformance testing tool for HTTP/2 implementation | — | 738 | MIT | `CLI` |
 | [**iputils**](https://github.com/iputils/iputils) | Set of small useful utilities for Linux networking | — | 738 | Other | `CLI` |
-| [**NextDNS Manager**](https://github.com/doubleangels/nextdnsmanager) | NextDNS Manager: Android app for easy NextDNS configuration management. | — | 709 | GPL-3.0 | `Mob` |
-| [**RustConn**](https://github.com/totoshko88/RustConn) | Manage remote connections | — | 707 | GPL-3.0 | `D` |
+| [**RustConn**](https://github.com/totoshko88/RustConn) | Manage remote connections | — | 708 | GPL-3.0 | `D` |
+| [**NextDNS Manager**](https://github.com/doubleangels/nextdnsmanager) | NextDNS Manager: Android app for easy NextDNS configuration management. | — | 706 | GPL-3.0 | `Mob` |
 | [**groestlcoin**](https://github.com/Groestlcoin/groestlcoin) | Decentralized, peer to peer payment network | — | 703 | MIT | `CLI` |
-| [**ipcalc**](https://github.com/kjokjo/ipcalc) | Calculate various network masks, etc. from a given IP address | — | 691 | Other | `CLI` |
+| [**ipcalc**](https://github.com/kjokjo/ipcalc) | Calculate various network masks, etc. from a given IP address | — | 690 | Other | `CLI` |
 | [**MultiVNC**](https://github.com/bk138/multivnc) | SSH-enabled VNC viewer | — | 679 | GPL-3.0 | `D` `Mob` |
-| [**DPI Tunnel**](https://github.com/nomoresat/DPITunnel-android) | DPI Tunnel is tool for bypass DPI (anticensorship) | — | 669 | GPL-3.0 | `Mob` |
+| [**DPI Tunnel**](https://github.com/nomoresat/DPITunnel-android) | DPI Tunnel is tool for bypass DPI (anticensorship) | — | 668 | GPL-3.0 | `Mob` |
 | [**reliable**](https://github.com/mas-bandwidth/reliable) | Simple packet acknowledgement system for UDP-based protocols | — | 659 | BSD-3-Clause | `CLI` |
-| [**knock**](https://github.com/jvinet/knock) | Port-knock server | — | 637 | GPL-2.0 | `CLI` |
+| [**knock**](https://github.com/jvinet/knock) | Port-knock server | — | 638 | GPL-2.0 | `CLI` |
+| [**NymVPN – Anonymous No-Log VPN**](https://github.com/nymtech/nym-vpn-client) | Private, secure Swiss dVPN. WireGuard, mixnet, decentralized proxy, no email. | — | 637 | GPL-3.0 | `Mob` |
 | [**lxi-tools**](https://github.com/lxi-tools/lxi-tools) | Open source tools for managing network attached LXI compatible instruments | — | 634 | BSD-3-Clause | `CLI` |
-| [**NymVPN – Anonymous No-Log VPN**](https://github.com/nymtech/nym-vpn-client) | Private, secure Swiss dVPN. WireGuard, mixnet, decentralized proxy, no email. | — | 634 | GPL-3.0 | `Mob` |
 | [**trezor-agent**](https://github.com/romanz/trezor-agent) | Hardware SSH/GPG agent for Trezor and Ledger | — | 618 | LGPL-3.0 | `CLI` |
-| [**tsshd**](https://github.com/trzsz/tsshd) | UDP-based SSH server with roaming support | — | 567 | MIT | `CLI` |
+| [**tsshd**](https://github.com/trzsz/tsshd) | UDP-based SSH server with roaming support | — | 570 | MIT | `CLI` |
 | [**bluetoothconnector**](https://github.com/lapfelix/BluetoothConnector) | Connect and disconnect Bluetooth devices | — | 565 | MIT | `CLI` |
-| [**snx-rs**](https://github.com/ancwrd1/snx-rs) | Open-source client for Check Point VPN tunnels | — | 554 | AGPL-3.0 | `CLI` |
+| [**snx-rs**](https://github.com/ancwrd1/snx-rs) | Open-source client for Check Point VPN tunnels | — | 556 | AGPL-3.0 | `CLI` |
 | [**proxytunnel**](https://github.com/proxytunnel/proxytunnel) | Create TCP tunnels through HTTPS proxies | — | 550 | Other | `CLI` |
-| [**rshijack**](https://github.com/kpcyrd/rshijack) | TCP connection hijacker | — | 549 | GPL-3.0 | `CLI` |
-| [**De1984**](https://github.com/dorumrr/de1984) | Privacy-focused Firewall and Package Manager for Android devices | — | 535 | MIT | `Mob` |
+| [**rshijack**](https://github.com/kpcyrd/rshijack) | TCP connection hijacker | — | 550 | GPL-3.0 | `CLI` |
+| [**De1984**](https://github.com/dorumrr/de1984) | Privacy-focused Firewall and Package Manager for Android devices | — | 538 | MIT | `Mob` |
 | [**dnscrypt-wrapper**](https://github.com/cofyc/dnscrypt-wrapper) | Server-side proxy that adds dnscrypt support to name resolvers | — | 534 | Other | `CLI` |
 | [**Xray**](https://github.com/SaeedDev94/Xray) | Xray GUI Client For Android | — | 531 | MIT | `Mob` |
 | [**rmate**](https://github.com/textmate/rmate) | Edit files from an SSH session in TextMate | — | 530 | — | `CLI` |
 | [**IVPN - Secure VPN for Privacy**](https://github.com/ivpn/android-app) | Privacy focused VPN service with WireGuard | — | 514 | GPL-3.0 | `Mob` |
 | [**Plexus**](https://github.com/techlore/Plexus-app) | Check apps for compatibility with de-Googled device | — | 500 | GPL-3.0 | `Mob` |
-| [**NeoStumbler**](https://github.com/mjaakko/NeoStumbler) | Application for collecting wireless networks to geolocation services | — | 497 | MIT | `Mob` |
+| [**NeoStumbler**](https://github.com/mjaakko/NeoStumbler) | Application for collecting wireless networks to geolocation services | — | 498 | MIT | `Mob` |
 | [**V2ray Plugin**](https://github.com/shadowsocks/v2ray-plugin-android) | A SIP003 V2ray plugin | — | 481 | GPL-3.0 | `Mob` |
-| [**QuickTile Settings**](https://github.com/RBN-Apps/Quick-Tile-Settings) | Manage Private DNS & USB Debugging via Quick Tile Settings tiles & Auto-revert. | — | 477 | GPL-3.0 | `Mob` |
-| [**redir**](https://github.com/troglobit/redir) | TCP port redirector for UNIX | — | 471 | GPL-2.0 | `CLI` |
-| [**overtls**](https://github.com/ShadowsocksR-Live/overtls) | Simple proxy tunnel for bypassing the GFW | — | 469 | MIT | `CLI` |
-| [**LibreSpeed**](https://github.com/librespeed/speedtest-android) | Check your Internet speed | — | 451 | LGPL-3.0 | `Mob` |
-| [**doh**](https://github.com/curl/doh) | Stand-alone DNS-over-HTTPS resolver using libcurl | — | 437 | MIT | `CLI` |
+| [**QuickTile Settings**](https://github.com/RBN-Apps/Quick-Tile-Settings) | Manage Private DNS & USB Debugging via Quick Tile Settings tiles & Auto-revert. | — | 479 | GPL-3.0 | `Mob` |
+| [**redir**](https://github.com/troglobit/redir) | TCP port redirector for UNIX | — | 472 | GPL-2.0 | `CLI` |
+| [**overtls**](https://github.com/ShadowsocksR-Live/overtls) | Simple proxy tunnel for bypassing the GFW | — | 470 | MIT | `CLI` |
+| [**LibreSpeed**](https://github.com/librespeed/speedtest-android) | Check your Internet speed | — | 452 | LGPL-3.0 | `Mob` |
+| [**doh**](https://github.com/curl/doh) | Stand-alone DNS-over-HTTPS resolver using libcurl | — | 438 | MIT | `CLI` |
 | [**vrpn**](https://github.com/vrpn/vrpn) | Virtual reality peripheral network | — | 436 | — | `CLI` |
 | [**wakeonlan**](https://github.com/jpoliv/wakeonlan) | Sends magic packets to wake up network-devices | — | 432 | — | `CLI` |
-| [**Windscribe**](https://github.com/Windscribe/Android-App) | Fast VPN for privacy, encrypted connections, and unlimited access. | — | 423 | GPL-2.0 | `Mob` |
+| [**Windscribe**](https://github.com/Windscribe/Android-App) | Fast VPN for privacy, encrypted connections, and unlimited access. | — | 425 | GPL-2.0 | `Mob` |
 | [**ocproxy**](https://github.com/cernekee/ocproxy) | User-level SOCKS and port forwarding proxy | — | 411 | Other | `CLI` |
 | [**mbpoll**](https://github.com/epsilonrt/mbpoll) | Command-line utility to communicate with ModBus slave (RTU or TCP) | — | 407 | GPL-3.0 | `CLI` |
 | [**hss**](https://github.com/six-ddc/hss) | Interactive parallel SSH client | — | 380 | MIT | `CLI` |
@@ -279,39 +279,39 @@
 | [**tcptunnel**](https://github.com/vakuum/tcptunnel) | TCP port forwarder | — | 378 | GPL-2.0 | `CLI` |
 | [**sdl3_net**](https://github.com/libsdl-org/SDL_net) | Simple cross-platform wrapper over TCP/IP sockets | — | 377 | Zlib | `CLI` |
 | [**LibreTrack**](https://github.com/proninyaroslav/libretrack) | Private, cross-platform package tracking app | — | 375 | GPL-3.0 | `D` `Mob` |
+| [**TG WS Proxy**](https://github.com/valnesfjord/tg-ws-proxy-rs) | Telegram MTProto WebSocket Bridge Proxy | — | 374 | MIT | `Mob` |
 | [**tuntox**](https://github.com/gjedeer/tuntox) | Tunnel TCP connections over the Tox protocol | — | 372 | Other | `CLI` |
-| [**dug**](https://github.com/unfrl/dug) | Global DNS propagation checker that gives pretty output | — | 371 | MIT | `CLI` |
+| [**dug**](https://github.com/unfrl/dug) | Global DNS propagation checker that gives pretty output | — | 370 | MIT | `CLI` |
 | [**swgp-go**](https://github.com/database64128/swgp-go) | Simple WireGuard proxy with minimal overhead for WireGuard traffic | — | 366 | AGPL-3.0 | `CLI` |
 | [**duo_unix**](https://github.com/duosecurity/duo_unix) | Two-factor authentication for SSH | — | 363 | — | `CLI` |
-| [**TG WS Proxy**](https://github.com/valnesfjord/tg-ws-proxy-rs) | Telegram MTProto WebSocket Bridge Proxy | — | 363 | MIT | `Mob` |
 | [**serve**](https://github.com/syntaqx/serve) | Static http server anywhere you need one | — | 357 | MIT | `CLI` |
 | [**I2pd**](https://github.com/PurpleI2P/i2pd-android) | Full-featured C++ implementation of I2P client | — | 351 | BSD-3-Clause | `Mob` |
 | [**SimpleXray**](https://github.com/lhear/SimpleXray) | A simple, fast Xray client | — | 351 | MPL-2.0 | `Mob` |
-| [**OpenWrt Manager**](https://github.com/hagaygo/OpenWrtManager) | Manage your OpenWRT device from your phone | — | 335 | GPL-3.0 | `Mob` |
-| [**Wike**](https://github.com/hugolabe/Wike) | Search and read Wikipedia articles | — | 328 | GPL-3.0 | `D` |
+| [**OpenWrt Manager**](https://github.com/hagaygo/OpenWrtManager) | Manage your OpenWRT device from your phone | — | 336 | GPL-3.0 | `Mob` |
+| [**Wike**](https://github.com/hugolabe/Wike) | Search and read Wikipedia articles | — | 329 | GPL-3.0 | `D` |
 | [**havn**](https://github.com/mrjackwills/havn) | Fast configurable port scanner with reasonable defaults | — | 322 | MIT | `CLI` |
 | [**NS-USBloader**](https://github.com/developersu/ns-usbloader-mobile) | NS-USBloader is USB/Wi-Fi data transfer helper for N Switch homebrew apps | — | 307 | GPL-3.0 | `Mob` |
 | [**ooniprobe**](https://github.com/ooni/probe-cli) | Network interference detection tool | — | 302 | GPL-3.0 | `CLI` |
 | [**Ning**](https://github.com/csicar/Ning) | Ning: Simple and fast local network scanner. Similar to Fing or Nmap | — | 301 | LGPL-3.0 | `Mob` |
-| [**Network Scanner - WiFi & IP**](https://github.com/usamaiqb/network-scanner) | Who's on my WiFi? Find every device, its IP address & open ports. No ads. | — | 296 | GPL-3.0 | `Mob` |
+| [**Network Scanner - WiFi & IP**](https://github.com/usamaiqb/network-scanner) | Who's on my WiFi? Find every device, its IP address & open ports. No ads. | — | 298 | GPL-3.0 | `Mob` |
 | [**hdrhistogram_c**](https://github.com/HdrHistogram/HdrHistogram_c) | C port of the HdrHistogram | — | 295 | Other | `CLI` |
-| [**Cloak**](https://github.com/cbeuw/Cloak-android) | A Shadowsocks plugin to enhance censorship circumvention | — | 287 | Other | `Mob` |
+| [**Cloak**](https://github.com/cbeuw/Cloak-android) | A Shadowsocks plugin to enhance censorship circumvention | — | 288 | Other | `Mob` |
 | [**lsoff**](https://github.com/yutat23/lsoff) | List listening TCP and UDP ports | — | 284 | MIT | `CLI` |
-| [**GitProxy**](https://github.com/finos/git-proxy) | Proxy for Git that applies rules and workflows to all outgoing git push operations and ensures they are compliant. It supports both HTTP/HTTPS and SSH protocols with security scanning and validation. | — | 273 | Apache-2.0 | `SH` |
-| [**Yggdrasil**](https://github.com/yggdrasil-network/yggdrasil-android) | Official implementation for connecting to the Yggdrasil Network from Android | — | 270 | MIT | `Mob` |
-| [**MESH**](https://github.com/BARGHEST-ngo/MESHadb) | Censorship-resisting overlay network for digital forensics | — | 266 | AGPL-3.0 | `Mob` |
+| [**GitProxy**](https://github.com/finos/git-proxy) | Proxy for Git that applies rules and workflows to all outgoing git push operations and ensures they are compliant. It supports both HTTP/HTTPS and SSH protocols with security scanning and validation. | — | 274 | Apache-2.0 | `SH` |
+| [**Yggdrasil**](https://github.com/yggdrasil-network/yggdrasil-android) | Official implementation for connecting to the Yggdrasil Network from Android | — | 271 | MIT | `Mob` |
+| [**MESH**](https://github.com/BARGHEST-ngo/MESHadb) | Censorship-resisting overlay network for digital forensics | — | 268 | AGPL-3.0 | `Mob` |
+| [**CUPS Printing**](https://github.com/BenoitDuffez/AndroidCupsPrint) | Print directly from your handset | — | 266 | LGPL-3.0 | `Mob` |
 | [**ClashFest**](https://github.com/Nemu-x/ClashFest) | Rule-based proxy client on the mihomo core: import, connect, protected | — | 265 | GPL-3.0 | `Mob` |
-| [**CUPS Printing**](https://github.com/BenoitDuffez/AndroidCupsPrint) | Print directly from your handset | — | 265 | LGPL-3.0 | `Mob` |
-| [**onioncat**](https://github.com/rahra/onioncat) | VPN-adapter that provides location privacy using Tor or I2P | — | 263 | GPL-3.0 | `CLI` |
+| [**onioncat**](https://github.com/rahra/onioncat) | VPN-adapter that provides location privacy using Tor or I2P | — | 265 | GPL-3.0 | `CLI` |
 | [**forbidden**](https://github.com/ivan-sincek/forbidden) | Bypass 4xx HTTP response status codes and more | — | 260 | MIT | `CLI` |
 | [**ssldump**](https://github.com/adulau/ssldump) | SSLv3/TLS network protocol analyzer | — | 259 | Other | `CLI` |
 | [**vde**](https://github.com/virtualsquare/vde-2) | Ethernet compliant virtual network | — | 258 | GPL-2.0 | `CLI` |
 | [**SSH Studio**](https://github.com/BuddySirJava/SSH-Studio) | Edit SSH configuration files | — | 250 | GPL-3.0 | `D` |
+| [**URnetwork**](https://github.com/urnetwork/android) | Goodbye VPN! | — | 247 | MPL-2.0 | `Mob` |
 | [**Mysterium Dark — Next Gen VPN**](https://github.com/mysteriumnetwork/mysterium-vpn-mobile) | Decentralized VPN for Web 3: Anonymous, secure and unblocked internet | — | 246 | GPL-3.0 | `Mob` |
-| [**URnetwork**](https://github.com/urnetwork/android) | Goodbye VPN! | — | 243 | MPL-2.0 | `Mob` |
+| [**TailSocks**](https://github.com/bropines/tailsocks) | Unofficial Tailscale client: local SOCKS5/HTTP proxy, optional VPN, root mode | — | 240 | Other | `Mob` |
 | [**Serial Port Assistant**](https://github.com/KangLin/SerialPortAssistant) | Serial port tool | — | 239 | GPL-3.0 | `D` |
 | [**ITracing2**](https://github.com/sylvek/itracing2) | Alternative application for iSee/iTag bluetooth device owners | — | 236 | GPL-2.0 | `Mob` |
-| [**TailSocks**](https://github.com/bropines/tailsocks) | Unofficial Tailscale client: local SOCKS5/HTTP proxy, optional VPN, root mode | — | 228 | Other | `Mob` |
 | [**Lighthouse Power Management**](https://github.com/jeroen1602/lighthouse_pm) | Power management app to control the Valve Index® lighthouses from your phone. | — | 223 | Other | `Mob` |
 | [**killswitch**](https://github.com/vpn-kill-switch/killswitch) | VPN kill switch for macOS | — | 213 | BSD-3-Clause | `CLI` |
 | [**http-server-rs**](https://github.com/http-server-rs/http-server) | Simple and configurable command-line HTTP server | — | 212 | Apache-2.0 | `CLI` |
@@ -319,15 +319,15 @@
 | [**Lightkeeper**](https://github.com/kalaksi/lightkeeper) | Linux server management tool | — | 199 | AGPL-3.0 | `D` |
 | [**OPNsense Manager**](https://github.com/Etregin/OPNsense_Manager) | Manage OPNsense firewall: monitor, configure rules, view logs & services | — | 189 | GPL-3.0 | `Mob` |
 | [**pgpdump**](https://github.com/kazu-yamamoto/pgpdump) | PGP packet visualizer | — | 189 | BSD-3-Clause | `CLI` |
-| [**Tinc Mesh VPN**](https://github.com/pacien/tincapp) | An Android client for tinc | — | 187 | GPL-3.0 | `Mob` |
+| [**Tinc Mesh VPN**](https://github.com/pacien/tincapp) | An Android client for tinc | — | 188 | GPL-3.0 | `Mob` |
 | [**Wakupator**](https://github.com/Gibus21250/Wakupator) | Wake On LAN Machine Manager based on network traffic. | — | 185 | MIT | `SH` |
-| [**arp-scan-rs**](https://github.com/kongbytes/arp-scan-rs) | ARP scan tool written in Rust for fast local network scans | — | 173 | AGPL-3.0 | `CLI` |
+| [**arp-scan-rs**](https://github.com/kongbytes/arp-scan-rs) | ARP scan tool written in Rust for fast local network scans | — | 174 | AGPL-3.0 | `CLI` |
 | [**cql-proxy**](https://github.com/datastax/cql-proxy) | DataStax cql-proxy enables Cassandra apps to use Astra DB without code changes | — | 171 | Apache-2.0 | `CLI` |
 | [**gof5**](https://github.com/kayrus/gof5) | F5 BIG-IP VPN client | — | 166 | Apache-2.0 | `CLI` |
 | [**Karma Firewall**](https://github.com/stargw-net/karma-firewall) | Karma Firewall blocks apps from accessing the Internet | — | 166 | Apache-2.0 | `Mob` |
+| [**Mqvpn**](https://github.com/mp0rta/mqvpn) | Multipath VPN combining Wi-Fi and cellular for bonding and failover | — | 164 | Apache-2.0 | `Mob` |
 | [**WiFi Walkie Talkie**](https://github.com/js-labs/WalkieTalkie) | Talk to other devices on your LAN | — | 164 | Other | `Mob` |
 | [**doge**](https://github.com/Dj-Codeman/dog_community) | Command-line DNS client | — | 163 | EUPL-1.2 | `CLI` |
-| [**Mqvpn**](https://github.com/mp0rta/mqvpn) | Multipath VPN combining Wi-Fi and cellular for bonding and failover | — | 163 | Apache-2.0 | `Mob` |
 | [**req**](https://github.com/andrewpillar/req) | Simple and opinionated HTTP scripting language | — | 161 | Apache-2.0 | `CLI` |
 | [**XiVPN**](https://github.com/Exclude0122/xivpn) | Proxy client based on XRAY | — | 151 | GPL-3.0 | `Mob` |
 | [**CanZE**](https://github.com/fesch/CanZE) | Take a closer look at your ZE car | — | 150 | Other | `Mob` |
@@ -336,7 +336,7 @@
 | [**Share To Computer**](https://github.com/jimmod/ShareToComputer) | Share anything to your computer | — | 147 | GPL-3.0 | `Mob` |
 | [**goku**](https://github.com/jcaromiq/goku) | HTTP load testing tool | — | 146 | MIT | `CLI` |
 | [**socks5-proxy-server**](https://github.com/nskondratev/socks5-proxy-server) | SOCKS5 proxy server with built-in authentication and Telegram-bot for user management and user statistics on data spent (handy when you pay per GB of data). It is dockerised and simple to install. | — | 143 | Apache-2.0 | `SH` |
-| [**Quad9 Connect**](https://github.com/Quad9DNS/quad9-connect) | Android application for Quad9 recursive DNS cybersecurity and privacy services | — | 141 | AGPL-3.0 | `Mob` |
+| [**Quad9 Connect**](https://github.com/Quad9DNS/quad9-connect) | Android application for Quad9 recursive DNS cybersecurity and privacy services | — | 142 | AGPL-3.0 | `Mob` |
 | [**lexicon**](https://github.com/dns-lexicon/dns-lexicon) | Manipulate DNS records on various DNS providers in a standardized way | — | 139 | MIT | `CLI` |
 | [**Mensa-Guthaben**](https://github.com/jakobwenzel/MensaGuthaben) | Check balance of NFC mensa cards | — | 134 | GPL-3.0 | `Mob` |
 | [**tcptraceroute**](https://github.com/mct/tcptraceroute) | Traceroute implementation using TCP packets | — | 134 | GPL-2.0 | `CLI` |
@@ -345,22 +345,23 @@
 | [**tssh**](https://github.com/luanruisong/tssh) | SSH Lightweight management tools | — | 130 | Apache-2.0 | `CLI` |
 | [**gotun**](https://github.com/Sesame2/gotun) | Lightweight HTTP proxy over SSH | — | 127 | MIT | `CLI` |
 | [**UUID 0xFD6F Scanner**](https://github.com/marq24/UUID0xFD6FTracer) | Scan for BluetoothLE Beacons with UUID 0xFD6F | — | 125 | GPL-3.0 | `Mob` |
+| [**nkf**](https://github.com/nurse/nkf) | Network Kanji code conversion Filter (NKF) | — | 122 | — | `CLI` |
 | [**DNS Hero**](https://github.com/devgianlu/DNSHero) | Inspect DNS zones like a superhero | — | 121 | GPL-3.0 | `Mob` |
-| [**nkf**](https://github.com/nurse/nkf) | Network Kanji code conversion Filter (NKF) | — | 121 | — | `CLI` |
 | [**darkstat**](https://github.com/emikulic/darkstat) | Network traffic analyzer | — | 120 | Other | `CLI` |
 | [**mpssh**](https://github.com/ndenev/mpssh) | Mass parallel ssh | — | 119 | — | `CLI` |
+| [**3X-UI Manager**](https://github.com/yukh975/3X-UI-Manager) | Manage your 3x-ui / Xray proxy panels from your phone | — | 116 | MIT | `Mob` |
 | [**TunnelForge**](https://github.com/evokelektrique/tunnel-forge) | PPTP/L2TP VPN client for Android | — | 115 | GPL-3.0 | `Mob` |
-| [**3X-UI Manager**](https://github.com/yukh975/3X-UI-Manager) | Manage your 3x-ui / Xray proxy panels from your phone | — | 113 | MIT | `Mob` |
 | [**Beacon Locator**](https://github.com/vitas/beaconloc) | Interact with Bluetooth beacons | — | 110 | Apache-2.0 | `Mob` |
 | [**apt-dater**](https://github.com/DE-IBH/apt-dater) | Manage package updates on remote hosts using SSH | — | 109 | GPL-2.0 | `CLI` |
 | [**Snowflake Volunteer**](https://github.com/blocoio/snowflake) | Help people in censored countries access the Internet without restrictions | — | 104 | GPL-3.0 | `Mob` |
 | [**5G Proxy Pro**](https://github.com/tokyoxpa3/5G-Proxy-Pro) | Share your phone's 5G/4G over Wi-Fi via SOCKS5 proxy. No root, TCP/UDP, LAN-only | — | 103 | MIT | `Mob` |
-| [**Skywire**](https://github.com/skycoin/skywire) | Run a Skywire node on your phone: private chat, VPN, SOCKS proxy and a wallet | — | 94 | AGPL-3.0 | `Mob` |
+| [**Skywire**](https://github.com/skycoin/skywire) | Run a Skywire node on your phone: private chat, VPN, SOCKS proxy and a wallet | — | 95 | AGPL-3.0 | `Mob` |
 | [**EOVPN**](https://github.com/jkotra/eOVPN) | OpenVPN Configuration Manager | — | 93 | GPL-3.0 | `D` |
-| [**Engity's Bifröst**](https://github.com/engity-com/bifroest) | Highly customizable SSH server with several ways to authorize a user and options where and how to execute a user's session. | — | 90 | Apache-2.0 | `SH` |
+| [**Engity's Bifröst**](https://github.com/engity-com/bifroest) | Highly customizable SSH server with several ways to authorize a user and options where and how to execute a user's session. | — | 91 | Apache-2.0 | `SH` |
 | [**varnish**](https://github.com/varnish/varnish) | High-performance HTTP accelerator | — | 89 | Other | `CLI` |
 | [**MateDroid**](https://github.com/vide/matedroid) | View Tesla vehicle data from your self-hosted Teslamate instance | — | 87 | GPL-3.0 | `Mob` |
 | [**SsrDroid**](https://github.com/ShadowsocksR-Live/ssrDroid) | OverTLS & SSRoT Android client | — | 86 | Other | `Mob` |
+| [**alloydb-auth-proxy**](https://github.com/GoogleCloudPlatform/alloydb-auth-proxy) | Utility for connecting securely to your AlloyDB instances | — | 85 | Apache-2.0 | `CLI` |
 | [**identme**](https://github.com/xmit-dev/ident.me) | Public IP address lookup | — | 85 | 0BSD | `CLI` |
 | [**BleOta**](https://github.com/vovagorodok/ble_ota_app) | Upload firmware over Bluetooth | — | 80 | MIT | `Mob` |
 | [**NFC Quick Settings**](https://github.com/pcolby/nfc-quick-settings) | View NFC status, and quickly access NFC settings, from the Quick Settings menu | — | 79 | GPL-3.0 | `Mob` |
@@ -369,9 +370,9 @@
 | [**Bacon - Bluetooth Controller**](https://github.com/jerameel/bacon) | A customizable Bluetooth Low Energy (BLE) controller. | — | 73 | MIT | `Mob` |
 | [**K3pler**](https://github.com/orhun/k3pler) | Network connection blocker and packet analyzer | — | 73 | GPL-3.0 | `Mob` |
 | [**signmykey**](https://github.com/signmykeyio/signmykey) | Automated SSH Certificate Authority | — | 72 | MIT | `CLI` |
+| [**Lumine**](https://github.com/SniShaper/lumine-for-android) | A lightweight local HTTP/SOCKS5 proxy server protects TLS connections over TCP. | — | 70 | AGPL-3.0 | `Mob` |
 | [**sshtrix**](https://github.com/nullsecuritynet/tools) | SSH login cracker | — | 70 | — | `CLI` |
 | [**Loud Bang**](https://github.com/TheMetallists/LoudBang) | RX/TX capable WSPR client | — | 69 | GPL-3.0 | `Mob` |
-| [**Lumine**](https://github.com/SniShaper/lumine-for-android) | A lightweight local HTTP/SOCKS5 proxy server protects TLS connections over TCP. | — | 69 | AGPL-3.0 | `Mob` |
 | [**Resonance**](https://github.com/db-mobile/resonance) | Test and explore web services | — | 69 | MIT | `D` |
 | [**tcping**](https://github.com/mkirchner/tcping) | TCP connect to the given IP/port combo | — | 68 | MIT | `CLI` |
 | [**binkd**](https://github.com/pgul/binkd) | TCP/IP FTN Mailer | — | 67 | GPL-2.0 | `CLI` |
@@ -379,60 +380,60 @@
 | [**daq**](https://github.com/snort3/libdaq) | Network intrusion prevention and detection system | — | 65 | Other | `CLI` |
 | [**Share To InputStick**](https://github.com/TheLastProject/ShareToInputStick) | Send text to your InputStick straight from the Share menu | — | 59 | MIT | `Mob` |
 | [**httping**](https://github.com/folkertvanheusden/HTTPing) | Ping-like tool for HTTP requests | — | 58 | AGPL-3.0 | `CLI` |
+| [**Unbar**](https://github.com/viahamed/unbar) | DNS-tunnel VPN for internet blackouts, when DNS is the only way out | — | 57 | GPL-3.0 | `Mob` |
 | [**Yoke**](https://github.com/rmst/yoke-android) | Hackable gamepad for Linux | — | 57 | MIT | `Mob` |
 | [**Speedtest**](https://github.com/Ketok4321/speedtest) | Measure your internet connection speed | — | 56 | GPL-3.0 | `D` |
 | [**BLE Manager**](https://github.com/petrsatka/BLEManager) | Control your BLE devices easily. No libraries needed. | — | 55 | MIT | `Mob` |
+| [**Vento VNC/RDP Client**](https://github.com/pgaskin/vento) | Fast, fluid VNC/RDP remote desktop client | — | 55 | GPL-3.0 | `Mob` |
 | [**Outline Keeper**](https://github.com/sirekanian/outline) | The application for managing Outline VPN servers | — | 54 | Apache-2.0 | `Mob` |
-| [**rabbitmqadmin**](https://github.com/rabbitmq/rabbitmqadmin-ng) | Command-line tool for RabbitMQ that uses the HTTP API | — | 54 | Apache-2.0 | `CLI` |
-| [**Vento VNC/RDP Client**](https://github.com/pgaskin/vento) | Fast, fluid VNC/RDP remote desktop client | — | 54 | GPL-3.0 | `Mob` |
 | [**Geteduroam**](https://github.com/geteduroam/android-app) | Configure eduroam by using your institution profile | — | 53 | BSD-3-Clause | `Mob` |
-| [**Unbar**](https://github.com/viahamed/unbar) | DNS-tunnel VPN for internet blackouts, when DNS is the only way out | — | 53 | GPL-3.0 | `Mob` |
+| [**rabbitmqadmin**](https://github.com/rabbitmq/rabbitmqadmin-ng) | Command-line tool for RabbitMQ that uses the HTTP API | — | 53 | Apache-2.0 | `CLI` |
 | [**GetIt**](https://github.com/bartkessels/getit) | Send HTTP requests to API endpoints | — | 51 | MIT | `D` |
 | [**MQTT5 Explorer**](https://github.com/Omniaevo/mqtt5-explorer) | Simple yet powerful MQTT5 client | — | 50 | GPL-3.0 | `D` |
 | [**dnsmap**](https://github.com/resurrecting-open-source-projects/dnsmap) | Passive DNS network mapper (a.k.a. subdomains bruteforcer) | — | 49 | GPL-3.0 | `CLI` |
+| [**DumDum**](https://github.com/Project-Mandarin/DumDum) | Simple VPN over SOCKS/HTTP/HTTPS proxy | — | 49 | GPL-3.0 | `Mob` |
 | [**Valetudo Companion**](https://github.com/Hypfer/valetudo-companion) | Easily find and connect Valetudo robot vacuums on and to your network | — | 49 | Apache-2.0 | `Mob` |
 | [**BonjourBrowser**](https://github.com/wellenvogel/BonjourBrowser) | Browse Bonjour services for http | — | 48 | MIT | `Mob` |
-| [**DumDum**](https://github.com/Project-Mandarin/DumDum) | Simple VPN over SOCKS/HTTP/HTTPS proxy | — | 48 | GPL-3.0 | `Mob` |
 | [**IP Lookup**](https://github.com/bytezz/iplookup-gtk) | Find info about an IP address | — | 47 | GPL-3.0 | `D` |
 | [**Lavabit Encrypted Proxy**](https://github.com/lavabit/pahoehoe) | Client for Lavabit‘s Encrypted Proxy | — | 45 | GPL-3.0 | `Mob` |
-| [**White List?**](https://github.com/dmitrystarosta/WhiteListCheck) | Detect whitelist-only mobile Internet with lightweight HTTPS probes. | — | 42 | MIT | `Mob` |
+| [**White List?**](https://github.com/dmitrystarosta/WhiteListCheck) | Detect whitelist-only mobile Internet with lightweight HTTPS probes. | — | 43 | MIT | `Mob` |
 | [**DAPNET**](https://github.com/DecentralizedAmateurPagingNetwork/DAPNETApp) | Send and read calls to and from DAPNET | — | 41 | Other | `Mob` |
 | [**netmask**](https://github.com/tlby/netmask) | IP address netmask generation utility | — | 41 | GPL-2.0 | `CLI` |
 | [**Cardea**](https://github.com/hectorm/cardea) | SSH bastion server with access control, session recording, and optional TPM-backed key protection. | — | 39 | EUPL-1.2 | `SH` |
 | [**Private Internet Access VPN**](https://github.com/pia-foss/mobile-android) | Fast, secure and open source VPN client for Android. | — | 39 | MIT | `Mob` |
 | [**Unify**](https://github.com/DenysMb/Unify) | Web app aggregator | — | 39 | GPL-3.0 | `D` |
-| [**IPerf3Client**](https://github.com/CachoCh/iperf3AndroidClient) | IPerf3 is a tool for active measurements of the max bandwidth on IP networks. | — | 38 | Other | `Mob` |
+| [**IPerf3Client**](https://github.com/CachoCh/iperf3AndroidClient) | IPerf3 is a tool for active measurements of the max bandwidth on IP networks. | — | 37 | Other | `Mob` |
 | [**NodeLook**](https://github.com/nodelook/android) | A general website checker for users facing internet restrictions. | — | 35 | MIT | `Mob` |
 | [**OpenDNS Updater**](https://github.com/Willena/OpenDNSUpdater) | OpenDNS Updater is an extremely easy to use android app to perform IP updates. | — | 35 | MIT | `Mob` |
+| [**SerialPipe**](https://github.com/wh201906/SerialPipe) | A USB Serial to UDP bridge app | — | 35 | MIT | `Mob` |
 | [**Sideload Helper by Rebble**](https://github.com/pebble-dev/rebble-sideloader) | Sideload to the Official Pebble App with an app from Rebble | — | 35 | MIT | `Mob` |
 | [**37C3 Wifi Setup**](https://github.com/EventInfra/wifisetup) | Official NOC application for connecting to the 36C3 Wi-Fi | — | 34 | — | `Mob` |
+| [**Forkray**](https://github.com/AcideFluorhydrique/v2rayNG) | A V2Ray client for Android, forked from v2rayNG and built from source | — | 34 | GPL-3.0 | `Mob` |
 | [**FreeProxy**](https://github.com/xVanTuring/free-proxy) | Route your traffic through a SOCKS5 or HTTP proxy, per app. | — | 34 | Apache-2.0 | `Mob` |
-| [**SerialPipe**](https://github.com/wh201906/SerialPipe) | A USB Serial to UDP bridge app | — | 34 | MIT | `Mob` |
-| [**WG Auto Connect**](https://github.com/MarioNoll/WG-Auto-Connect) | Auto connect to a WireGuard tunnel | — | 33 | MIT | `Mob` |
+| [**WG Auto Connect**](https://github.com/MarioNoll/WG-Auto-Connect) | Auto connect to a WireGuard tunnel | — | 34 | MIT | `Mob` |
+| [**Vanillify**](https://github.com/AndSni/vanillify) | Remove preinstalled bloat and stop background data sharing. No root. | — | 33 | GPL-3.0 | `Mob` |
 | [**Acutis Firewall**](https://github.com/phasnox/acutis_firewall_android) | Parental control app that blocks adult content and dangerous sites on-device. | — | 32 | — | `Mob` |
 | [**LANShield**](https://github.com/DistriNet/lanshield) | Protect your LAN by managing app access to your local network. | — | 32 | Apache-2.0 | `Mob` |
 | [**DiagNG**](https://github.com/P1sec/DiagNG) | Client for mobile baseband Diag interfaces | — | 31 | GPL-3.0 | `D` |
-| [**Forkray**](https://github.com/AcideFluorhydrique/v2rayNG) | A V2Ray client for Android, forked from v2rayNG and built from source | — | 31 | GPL-3.0 | `Mob` |
 | [**Lobjur**](https://github.com/ranfdev/Lobjur) | Native GNOME client for Lobsters and Hacker News | — | 31 | GPL-3.0 | `D` |
 | [**SunProxy**](https://github.com/UlyssesZh/SunProxy) | Set up packet redirect rules (proxy) by VPN | — | 31 | GPL-3.0 | `Mob` |
 | [**TSVNC**](https://github.com/lowtraxx/TSVNC) | Small and simple VNC client. | — | 31 | GPL-2.0 | `Mob` |
-| [**Vanillify**](https://github.com/AndSni/vanillify) | Remove preinstalled bloat and stop background data sharing. No root. | — | 30 | GPL-3.0 | `Mob` |
 | [**﻿KitX Mobile**](https://github.com/Crequency/KitX-Mobile) | ﻿KitX Project's mobile implementation, based on Flutter | — | 30 | AGPL-3.0 | `Mob` |
-| [**AwakeOnLANMobile**](https://github.com/nellogan/AwakeOnLANMobile) | Send WakeOnLAN packets (IPv4/IPv6) over the internet, includes a CIDR scanner | — | 27 | GPL-3.0 | `Mob` |
+| [**AwakeOnLANMobile**](https://github.com/nellogan/AwakeOnLANMobile) | Send WakeOnLAN packets (IPv4/IPv6) over the internet, includes a CIDR scanner | — | 28 | GPL-3.0 | `Mob` |
 | [**SignalSense – Network Switch Alerts**](https://github.com/adithya-creation/SignalSense) | Know the instant your network switches between 5G, 4G, 3G, or 2G | — | 27 | GPL-3.0 | `Mob` |
 | [**TSViewer**](https://github.com/BlazeCodeDev/TSViewer) | Simple TS client which shows you the amount and names of connected clients. | — | 26 | MIT | `Mob` |
-| [**VirtualNet**](https://github.com/saadnahid7/VirtualNet) | Choose what each app sees: Wi-Fi, mobile data, or both. Xposed module. | — | 25 | MIT | `Mob` |
+| [**VirtualNet**](https://github.com/saadnahid7/VirtualNet) | Choose what each app sees: Wi-Fi, mobile data, or both. Xposed module. | — | 26 | MIT | `Mob` |
 | [**Arcade**](https://github.com/fattdonki/Arcade) | A minimal game launcher with a twist | — | 24 | GPL-3.0 | `Mob` |
-| [**DPIMech**](https://github.com/halilkhrmn/dpimech-android) | Open sites your provider blocks with DPI – only for the apps you choose, no root | — | 23 | GPL-3.0 | `Mob` |
+| [**DPIMech**](https://github.com/halilkhrmn/dpimech-android) | Open sites your provider blocks with DPI – only for the apps you choose, no root | — | 24 | GPL-3.0 | `Mob` |
 | [**UDP Bus**](https://github.com/vi/android-udp-bus) | Tool to exchange UDP packets | — | 23 | MIT | `Mob` |
 | [**5G Proxy Client**](https://github.com/tokyoxpa3/5G-Proxy-Client) | Routes device traffic through a remote SOCKS5 proxy via TUN. No root, TCP/UDP. | — | 22 | MIT | `Mob` |
 | [**Auto Off Bluetooth**](https://github.com/Mystro256/autooffbluetooth) | Automatically turn off bluetooth if disconnected | — | 22 | GPL-3.0 | `Mob` |
 | [**Digger**](https://github.com/tobagin/digger) | Modern, advanced DNS lookup tool | — | 21 | GPL-3.0 | `D` |
 | [**sqtop**](https://github.com/paleg/sqtop) | Display information about active connections for a Squid proxy | — | 20 | GPL-2.0 | `CLI` |
 | [**openkermit**](https://github.com/openkermit/ckermit) | Scriptable network and serial communication for UNIX and VMS | — | 19 | Other | `CLI` |
+| [**SparkleDNS**](https://github.com/kalarina-bit/Sparkledns) | Encrypt DNS requests without routing all your traffic through a VPN. | — | 19 | GPL-3.0 | `Mob` |
 | [**Calliope mini**](https://github.com/calliope-edu/Calliope-Android-App) | Hacking, tinkering, coding - create your programs on the go! | — | 18 | — | `Mob` |
 | [**OGN AR Viewer**](https://github.com/akulinchev/ognarviewer) | Experimental augmented reality client to the Open Glider Network (OGN). | — | 18 | GPL-3.0 | `Mob` |
-| [**SparkleDNS**](https://github.com/kalarina-bit/Sparkledns) | Encrypt DNS requests without routing all your traffic through a VPN. | — | 18 | GPL-3.0 | `Mob` |
 | [**Airplane Scheduler**](https://github.com/probecat/airplane-scheduler-app) | Automatically switch airplane mode on a schedule | — | 17 | GPL-3.0 | `Mob` |
 | [**KabelWacht**](https://github.com/muelli/KabelWacht) | A simple, free WireGuard VPN client: scan, import, and manage tunnels. | — | 16 | AGPL-3.0 | `Mob` |
 | [**launch_socket_server**](https://github.com/mistydemeo/launch_socket_server) | Bind to privileged ports without running a server as root | — | 16 | MIT | `CLI` |
@@ -443,9 +444,9 @@
 | [**Katharsis**](https://github.com/BuonHobo/Katharsis) | Emulate computer networks with ease | — | 14 | — | `D` |
 | [**Proxy Exit**](https://github.com/vgaj/proxy) | Use your phone's mobile connection as a proxy for desktop browsers. | — | 14 | MIT | `Mob` |
 | [**Tetherbug**](https://github.com/xav-ie/Tetherbug) | Your Mac turns on your phone's hotspot when its Wi-Fi disconnects. No taps. | — | 14 | MIT | `Mob` |
+| [**NetLens**](https://github.com/bearyjd/netlens-android) | Network diagnostics toolkit: ping, traceroute, DNS, LAN scan, port scan & more | — | 13 | AGPL-3.0 | `Mob` |
 | [**RaspFinder**](https://github.com/LinDevHard/raspb-finder) | Quickly find your Raspberry Pi on your network | — | 13 | Apache-2.0 | `Mob` |
 | [**Roaming Borders**](https://github.com/sleistikow/RoamingBorders) | Avoid unexpected roaming charges | — | 13 | Other | `Mob` |
-| [**NetLens**](https://github.com/bearyjd/netlens-android) | Network diagnostics toolkit: ping, traceroute, DNS, LAN scan, port scan & more | — | 11 | AGPL-3.0 | `Mob` |
 | [**Carabiner**](https://github.com/sugarycandybar/Carabiner) | Create and manage network tunnels | — | 10 | GPL-3.0 | `D` |
 | [**Network**](https://github.com/mimi89999/Network) | Shortcut to network info and settings | — | 10 | Apache-2.0 | `Mob` |
 | [**Book Listing App**](https://github.com/Darshpreet2000/BookListingApp) | A simple app which lists all books from Google Books API | — | 9 | GPL-3.0 | `Mob` |
@@ -467,8 +468,8 @@
 | [**nylon**](https://github.com/smeinecke/nylon) | Proxy server | — | 6 | Other | `CLI` |
 | [**WolLight**](https://github.com/iwadjp/wol-light) | Wake-on-LAN app with device list, LAN scan and stale-IP recovery. LAN-only. | — | 6 | MIT | `Mob` |
 | [**Aruba Networks Login**](https://github.com/mkg20001/aruba-networks-login) | App to automatically login into arubanetworks.com hotspots | — | 5 | GPL-3.0 | `Mob` |
+| [**Keel**](https://github.com/ah410/keel) | A private, permission-aware mobile client for your TrueNAS server | — | 5 | Apache-2.0 | `Mob` |
 | [**Ekklesia — Direct Democracy**](https://github.com/NeaBouli/pnyx) | Anonymous civic participation for Greek citizens | — | 4 | MIT | `Mob` |
-| [**Keel**](https://github.com/ah410/keel) | A private, permission-aware mobile client for your TrueNAS server | — | 4 | Apache-2.0 | `Mob` |
 | [**KUKSA Companion App**](https://github.com/eclipse-kuksa/kuksa-android-companion) | The Companion App for the KUKSA Databroker. | — | 4 | Apache-2.0 | `Mob` |
 | [**PixelComfort**](https://github.com/WEITERFUNKEN-Thomas/pixelcomfort) | Comfort View off in the camera, private DNS by Wi‑Fi, AOD rules and more | — | 4 | MIT | `Mob` |
 | [**Rakkyo**](https://github.com/mhatta/Rakkyo) | A local SOCKS5 and HTTP proxy through the Tor network, in pure Java | — | 4 | BSD-3-Clause | `Mob` |

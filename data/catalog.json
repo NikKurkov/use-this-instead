@@ -378,6 +378,18 @@
 ]
 },
 {
+"use": "alloydb-auth-proxy",
+"repo": "GoogleCloudPlatform/alloydb-auth-proxy",
+"desc": "Utility for connecting securely to your AlloyDB instances",
+"tags": [
+"cli"
+],
+"cat": "ag",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "AmbitSync",
 "repo": "starryalley/AmbitSync",
 "desc": "Read Suunto Ambit watches and convert to GPX",
@@ -8120,6 +8132,18 @@
 ]
 },
 {
+"use": "SlopTotal",
+"repo": "pablocaeg/sloptotal",
+"desc": "Detect AI-generated text by running 23 open detectors on your own hardware and showing every engine's score.",
+"tags": [
+"self-host"
+],
+"cat": "ai",
+"src": [
+"awesome-selfhosted"
+]
+},
+{
 "use": "SmartVoice",
 "repo": "poretsky/SmartVoice5",
 "desc": "Multilingual speech synthesis",
@@ -9152,6 +9176,18 @@
 "cat": "backend",
 "src": [
 "awesome-selfhosted"
+]
+},
+{
+"use": "Elasticvue",
+"repo": "cars10/elasticvue",
+"desc": "Manage your elasticsearch clusters",
+"tags": [
+"desktop"
+],
+"cat": "backend",
+"src": [
+"flathub"
 ]
 },
 {
@@ -16174,7 +16210,7 @@
 {
 "use": "Tlum",
 "repo": "lyskouski/app-language",
-"desc": "Platform-agnostic language learning app",
+"desc": "Cross-platform application to learn languages with flashcards and pronunciation training",
 "tags": [
 "desktop"
 ],
@@ -19489,7 +19525,7 @@
 },
 {
 "use": "UnscopeMyData",
-"repo": "kiyiyip/UnscopeMyData",
+"repo": "kepatotorica/UnscopeMyData",
 "desc": "Sync protected Android folders to public storage using Shizuku.",
 "tags": [
 "mobile"
@@ -23357,6 +23393,18 @@
 ]
 },
 {
+"use": "claude-carbon",
+"repo": "gwittebolle/claude-carbon",
+"desc": "Estimate the carbon footprint of Claude Code sessions",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "claude-cmd",
 "repo": "kiliczsh/claude-cmd",
 "desc": "Claude Code Commands Manager",
@@ -23954,6 +24002,18 @@
 "cat": "cli",
 "src": [
 "f-droid"
+]
+},
+{
+"use": "comtrya",
+"repo": "comtrya/comtrya",
+"desc": "Configuration and dotfile management tool",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
 ]
 },
 {
@@ -30513,6 +30573,18 @@
 "use": "kumo",
 "repo": "kennycason/kumo",
 "desc": "Word Clouds in Java",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "kuna",
+"repo": "Noelo-Lab/kuna",
+"desc": "Agent-first decompiler for analyzing native binaries",
 "tags": [
 "cli"
 ],
@@ -37818,6 +37890,18 @@
 ]
 },
 {
+"use": "serde-generate",
+"repo": "serde-tools/serde-reflection",
+"desc": "Tool to generate (de)serialization code in multiple languages",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "serf",
 "repo": "hashicorp/serf",
 "desc": "Service orchestration and management tool",
@@ -43493,18 +43577,6 @@
 ]
 },
 {
-"use": "Concrete 5 CMS",
-"repo": "concretecms/concretecms",
-"desc": "Open source content management system.",
-"tags": [
-"self-host"
-],
-"cat": "cms",
-"src": [
-"awesome-selfhosted"
-]
-},
-{
 "use": "Contao",
 "repo": "contao/contao",
 "desc": "Powerful CMS that allows you to create professional websites and scalable web applications.",
@@ -43891,7 +43963,7 @@
 {
 "use": "Shopware Community Edition",
 "repo": "shopware/shopware",
-"desc": "PHP based open source e-commerce software made in Germany.",
+"desc": "E-commerce platform with storefront, catalog, checkout and administration, extensible through plugins, apps, themes and APIs.",
 "tags": [
 "self-host"
 ],
@@ -45094,6 +45166,18 @@
 "use": "dive",
 "repo": "wagoodman/dive",
 "desc": "Tool for exploring each layer in a docker image",
+"tags": [
+"cli"
+],
+"cat": "devops",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "dnsweaver",
+"repo": "maxfield-allison/dnsweaver",
+"desc": "Automatic DNS records for containers, VMs and clusters",
 "tags": [
 "cli"
 ],
@@ -57388,7 +57472,7 @@
 },
 {
 "use": "Sandstorm",
-"repo": "sandstorm-io/sandstorm",
+"repo": "sandstorm-org/sandstorm",
 "desc": "Personal server for running apps on your own hardware easily and securely.",
 "tags": [
 "self-host"
@@ -59064,7 +59148,7 @@
 },
 {
 "use": "Brogue CE",
-"repo": "tmewett/BrogueCE",
+"repo": "BrogueCE/BrogueCE",
 "desc": "Brogue: Community Edition - a community-lead fork of the much-loved minimalist roguelike game",
 "tags": [
 "cli",
@@ -59467,6 +59551,19 @@
 "src": [
 "f-droid"
 ]
+},
+{
+"use": "Chessament",
+"url": "https://invent.kde.org/games/chessament",
+"desc": "Chess tournament manager",
+"tags": [
+"desktop"
+],
+"cat": "games",
+"src": [
+"flathub"
+],
+"desc_tr": "Satranç turnuvası yöneticisi"
 },
 {
 "use": "ChessX",
@@ -65579,7 +65676,7 @@
 },
 {
 "use": "PySolFC",
-"repo": "shlomif/PySolFC",
+"repo": "PySolFC/PySolFC",
 "desc": "Solitaire game compilation",
 "tags": [
 "desktop",
@@ -67279,7 +67376,7 @@
 {
 "use": "T-Story 110%",
 "repo": "savantsavior/t-story",
-"desc": "Tetris-style falling blocks puzzle with with a story",
+"desc": "Tetris-style falling blocks puzzle with a story",
 "tags": [
 "desktop"
 ],
@@ -70220,18 +70317,6 @@
 ]
 },
 {
-"use": "git-subrepo",
-"repo": "ingydotnet/git-subrepo",
-"desc": "Git Submodule Alternative",
-"tags": [
-"cli"
-],
-"cat": "git-ci",
-"src": [
-"homebrew"
-]
-},
-{
 "use": "git-svn-abandon",
 "repo": "nothingmuch/git-svn-abandon",
 "desc": "History-preserving svn-to-git migration",
@@ -70735,6 +70820,18 @@
 "cat": "git-ci",
 "src": [
 "flathub"
+]
+},
+{
+"use": "glab-tui",
+"repo": "rcieri/glab-tui",
+"desc": "Terminal user interface for GitLab and GitHub",
+"tags": [
+"cli"
+],
+"cat": "git-ci",
+"src": [
+"homebrew"
 ]
 },
 {
@@ -82433,6 +82530,18 @@
 ]
 },
 {
+"use": "Android Messages",
+"repo": "OrangeDrangon/android-messages-desktop",
+"desc": "Send and receive SMS and RCS messages from your desktop",
+"tags": [
+"desktop"
+],
+"cat": "iletisim",
+"src": [
+"flathub"
+]
+},
+{
 "use": "Anonymous Messenger",
 "url": "https://gitlab.com/DrXtreme/anonymousmessenger",
 "desc": "A peer to peer private anonymous and secure messenger that works over Tor.",
@@ -84901,7 +85010,7 @@
 {
 "use": "SAMA",
 "repo": "SAMA-Communications/sama-server",
-"desc": "Next-Gen self-hosted chat server and clients.",
+"desc": "Chat server for web and mobile apps with built-in clustering and push notifications.",
 "tags": [
 "self-host"
 ],
@@ -91762,6 +91871,18 @@
 ]
 },
 {
+"use": "collectd",
+"repo": "collectd/collectd",
+"desc": "Statistics collection and monitoring daemon",
+"tags": [
+"cli"
+],
+"cat": "izleme",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "console_bridge",
 "repo": "ros/console_bridge",
 "desc": "Robot Operating System-independent package for logging",
@@ -98328,18 +98449,6 @@
 "use": "wasi-libc",
 "repo": "WebAssembly/wasi-libc",
 "desc": "Libc implementation for WebAssembly",
-"tags": [
-"cli"
-],
-"cat": "lang",
-"src": [
-"homebrew"
-]
-},
-{
-"use": "wasm-bindgen",
-"repo": "wasm-bindgen/wasm-bindgen",
-"desc": "Facilitating high-level interactions between Wasm modules and JavaScript",
 "tags": [
 "cli"
 ],
@@ -105163,6 +105272,18 @@
 ]
 },
 {
+"use": "Concrete 5 CMS",
+"repo": "concretecms/concretecms",
+"desc": "Content management system with in-page WYSIWYG editing, granular permissions and versioned approval workflows.",
+"tags": [
+"self-host"
+],
+"cat": "nocode",
+"src": [
+"awesome-selfhosted"
+]
+},
+{
 "use": "cromwell",
 "repo": "broadinstitute/cromwell",
 "desc": "Workflow Execution Engine using Workflow Description Language",
@@ -106988,7 +107109,7 @@
 {
 "use": "Kept Notes",
 "repo": "ericerkz/kept",
-"desc": "A notes app built for quick capture: text notes, checklists, images, drawings, links, attachments, labels, colors, and reminders.",
+"desc": "Note-taking app for text notes, checklists, images, drawings, links and attachments, organized with labels and colors, with reminders.",
 "for": "Google Keep",
 "tags": [
 "self-host"
@@ -108990,6 +109111,18 @@
 "use": "snowshare",
 "repo": "TuroYT/snowshare",
 "desc": "File and link sharing platform with URL shortening, code snippet sharing, and file uploads, featuring customizable expiration, privacy settings, and QR codes.",
+"tags": [
+"self-host"
+],
+"cat": "notlar",
+"src": [
+"awesome-selfhosted"
+]
+},
+{
+"use": "Spacebin",
+"repo": "lukewhrit/spacebin",
+"desc": "Pastebin server with server-side syntax highlighting, a JavaScript-free interface, password-encrypted pastes, collections and optional user accounts.",
 "tags": [
 "self-host"
 ],
@@ -112685,7 +112818,8 @@
 "cat": "ofis",
 "src": [
 "flathub"
-]
+],
+"desc_tr": "Romanlarınızı planlayın, yazın, yönetin"
 },
 {
 "use": "slides",
@@ -116772,18 +116906,6 @@
 "cat": "parola",
 "src": [
 "f-droid"
-]
-},
-{
-"use": "wifi-password",
-"repo": "rauchg/wifi-password",
-"desc": "Show the current WiFi network password",
-"tags": [
-"cli"
-],
-"cat": "parola",
-"src": [
-"homebrew"
 ]
 },
 {
@@ -123593,7 +123715,7 @@
 },
 {
 "use": "Ever Gauzy",
-"repo": "ever-co/ever-gauzy",
+"repo": "ever-co/gauzy",
 "desc": "Open business management platform for collaborative, on-demand and sharing economies (ERP/CRM/HRM/ATS/PM).",
 "tags": [
 "self-host"
@@ -135077,6 +135199,18 @@
 ]
 },
 {
+"use": "DeadHash",
+"repo": "CodeDead/DeadHash-js",
+"desc": "Calculate and verify file and text hashes and checksums",
+"tags": [
+"desktop"
+],
+"cat": "sistem",
+"src": [
+"flathub"
+]
+},
+{
 "use": "Decrypt It",
 "repo": "DeimosHall/decrypt-it",
 "desc": "Decrypt DLC files",
@@ -136953,7 +137087,7 @@
 },
 {
 "use": "LibreFind - Find FOSS Alternatives",
-"repo": "jksalcedo/librefind",
+"repo": "librefind/librefind",
 "desc": "Discover and replace proprietary apps with FOSS alternatives",
 "tags": [
 "mobile"
@@ -149538,7 +149672,7 @@
 },
 {
 "use": "Traduora",
-"repo": "ever-co/ever-traduora",
+"repo": "ever-co/traduora",
 "desc": "Translation management platform for teams.",
 "tags": [
 "self-host"

@@ -10,16 +10,16 @@
 | [**Mastodon**](https://github.com/mastodon/mastodon) ★ | Federated, ad-free microblogging network. | Twitter/X | 50.7k | AGPL-3.0 | `SH` `W` `Mob` |
 | [**Discourse**](https://github.com/discourse/discourse) ★ | Modern community forum. | vBulletin, Circle.so | 48.2k | GPL-2.0 | `SH` `W` |
 | [**Zen Browser**](https://github.com/zen-browser/desktop) ★ | Firefox-based browser with vertical tabs. | Google Chrome | 46.2k | MPL-2.0 | `D` |
-| [**Postiz**](https://github.com/gitroomhq/postiz-app) ★ | Social media post scheduling. | Hootsuite, Buffer | 43.1k | AGPL-3.0 | `SH` `W` |
-| [**SearXNG**](https://github.com/searxng/searxng) ★ | Privacy-respecting metasearch engine. | Google Search | 40.2k | AGPL-3.0 | `SH` `W` |
+| [**Postiz**](https://github.com/gitroomhq/postiz-app) ★ | Social media post scheduling. | Hootsuite, Buffer | 43.2k | AGPL-3.0 | `SH` `W` |
+| [**SearXNG**](https://github.com/searxng/searxng) ★ | Privacy-respecting metasearch engine. | Google Search | 40.3k | AGPL-3.0 | `SH` `W` |
 | [**Ungoogled Chromium**](https://github.com/ungoogled-software/ungoogled-chromium) ★ | Chromium without Google services. | Google Chrome | 28.4k | BSD-3-Clause | `D` |
 | [**Bluesky Social App**](https://github.com/bluesky-social/social-app) ★ | Open social network client on the AT Protocol. | Twitter/X | 18.4k | MIT | `W` `Mob` |
 | [**Flarum**](https://github.com/flarum/flarum) | Delightfully simple forums. Next-generation forum software that makes online discussion fun again. | — | 16.4k | MIT | `SH` |
 | [**Answer**](https://github.com/apache/answer) | Knowledge-based community software. You can use it to quickly build your Q&A community for product technical support, customer support, user communication, and more. | — | 15.7k | Apache-2.0 | `SH` |
-| [**PeerTube**](https://github.com/Chocobozzz/PeerTube) ★ | Federated video platform with P2P delivery. | YouTube, Vimeo | 15.4k | AGPL-3.0 | `SH` `W` |
+| [**PeerTube**](https://github.com/Chocobozzz/PeerTube) ★ | Federated video platform with P2P delivery. | YouTube, Vimeo | 15.5k | AGPL-3.0 | `SH` `W` |
 | [**NodeBB**](https://github.com/NodeBB/NodeBB) | Forum software built for the modern web. | — | 15.3k | GPL-3.0 | `SH` |
 | [**Lemmy**](https://github.com/LemmyNet/lemmy) ★ | Federated link aggregator and forum. | Reddit | 14.7k | AGPL-3.0 | `SH` `W` |
-| [**Firefox**](https://github.com/mozilla-firefox/firefox) ★ | Independent-engine, extension-friendly browser. | Google Chrome, Microsoft Edge | 14k | Other | `D` `Mob` |
+| [**Firefox**](https://github.com/mozilla-firefox/firefox) ★ | Independent-engine, extension-friendly browser. | Google Chrome, Microsoft Edge | 14.1k | Other | `D` `Mob` |
 | [**diaspora***](https://github.com/diaspora/diaspora) | Distributed social networking server. | — | 13.6k | AGPL-3.0 | `SH` |
 | [**Misskey**](https://github.com/misskey-dev/misskey) | Decentralized app-like microblogging server/SNS for the Fediverse, using the ActivityPub protocol like GNU social and Mastodon. | — | 11.4k | AGPL-3.0 | `SH` |
 | [**Read Frog**](https://github.com/mengxi-ream/read-frog) ★ | In-page AI translation extension. | Grammarly, Google Translate eklentisi | 10.6k | GPL-3.0 | `W` |
@@ -45,21 +45,21 @@
 | [**Squawker**](https://github.com/j-fbriere/squawker) | An open-source privacy oriented Twitter/X client | — | 1.5k | MIT | `Mob` |
 | [**Jerboa for Lemmy**](https://github.com/LemmyNet/jerboa) | An app for Lemmy, a federated reddit alternative. | — | 1.3k | AGPL-3.0 | `Mob` |
 | [**OSSN**](https://github.com/opensource-socialnetwork/opensource-socialnetwork) | Social networking software that allows you to make a social networking website and helps your members build social relationships, with people who share similar professional or personal interests. | — | 1.3k | Other | `SH` |
-| [**MyBB**](https://github.com/mybb/mybb) | Free, extensible forum software package. | — | 1.3k | LGPL-3.0 | `SH` |
-| [**Moshidon**](https://github.com/LucasGGamerM/moshidon) | Mastodon for Android but it's Material You and has more features | — | 983 | GPL-3.0 | `Mob` |
+| [**MyBB**](https://github.com/mybb/mybb) | Free, extensible forum software package. | — | 1.2k | LGPL-3.0 | `SH` |
+| [**Moshidon**](https://github.com/LucasGGamerM/moshidon) | Mastodon for Android but it's Material You and has more features | — | 984 | GPL-3.0 | `Mob` |
 | [**reddix**](https://github.com/ck-zhang/reddix) | Reddit, refined for the terminal | — | 974 | MIT | `CLI` |
 | [**Scoold**](https://github.com/Erudika/scoold) | Stack Overflow in a JAR. An enterprise-ready Q&A platform with full-text search, SAML, LDAP integration and social login support. | — | 919 | Apache-2.0 | `SH` |
 | [**Simple Machines Forum**](https://github.com/SimpleMachines/SMF) | Free, professional grade software package that allows you to set up your own online community within minutes. | — | 763 | Other | `SH` |
-| [**Enigma 1/2 BBS**](https://github.com/NuSkooler/enigma-bbs) | Modern, multi-platform BBS engine with unlimited "callers" and legacy DOS door game support. | — | 679 | BSD-2-Clause | `SH` |
-| [**NGA客户端开源版**](https://github.com/Justwen/NGA-CLIENT-VER-OPEN-SOURCE) | NGA client | — | 605 | GPL-2.0 | `Mob` |
+| [**Enigma 1/2 BBS**](https://github.com/NuSkooler/enigma-bbs) | Modern, multi-platform BBS engine with unlimited "callers" and legacy DOS door game support. | — | 684 | BSD-2-Clause | `SH` |
+| [**NGA客户端开源版**](https://github.com/Justwen/NGA-CLIENT-VER-OPEN-SOURCE) | NGA client | — | 606 | GPL-2.0 | `Mob` |
 | [**Glider for Hacker News**](https://github.com/Mosc/Glider) | Glider is an opinionated Hacker News client. Ad-free, open-source, no-nonsense. | — | 580 | MIT | `Mob` |
 | [**tut**](https://github.com/RasmusLindroth/tut) | TUI for Mastodon with vim inspired keys | — | 501 | MIT | `CLI` |
 | [**HN**](https://github.com/manmal/hn-android) | Read and comment on tech news | — | 497 | — | `Mob` |
 | [**qpixel**](https://github.com/codidact/qpixel) | Q&A-based community knowledge-sharing software. | — | 444 | AGPL-3.0 | `SH` |
-| [**Dashchan**](https://github.com/Mishiranu/Dashchan) | Client for imageboards | — | 419 | GPL-3.0 | `Mob` |
+| [**Dashchan**](https://github.com/Mishiranu/Dashchan) | Client for imageboards | — | 417 | GPL-3.0 | `Mob` |
 | [**Fread**](https://github.com/0xZhangKe/Fread) | A fediverse microblogging client supporting Mastodon, Bluesky, and RSS. | — | 406 | Apache-2.0 | `Mob` |
 | [**Socialhome**](https://github.com/jaywink/socialhome) | Federated and decentralized profile builder and social network engine. | — | 379 | Other | `SH` |
-| [**Pixelix**](https://github.com/ghostbyte-dev/pixelix) | A mobile client for Pixelfed and Vernissage | — | 366 | GPL-3.0 | `Mob` |
+| [**Pixelix**](https://github.com/ghostbyte-dev/pixelix) | A mobile client for Pixelfed and Vernissage | — | 367 | GPL-3.0 | `Mob` |
 | [**AndStatus**](https://github.com/andstatus/andstatus) | Multiple accounts client for multiple social networks | — | 325 | Apache-2.0 | `Mob` |
 | [**Rumble**](https://github.com/Marlinski/Rumble) | Off-the-grid micro-blogging application for communities | — | 317 | GPL-3.0 | `Mob` |
 | [**FetchIt**](https://github.com/tharunbirla/FetchIt) | FetchIt download video from YouTube, Twitter, Instagram, Facebook, and more. | — | 267 | MIT | `Mob` |
@@ -67,10 +67,10 @@
 | [**Hatsu**](https://github.com/importantimport/hatsu) | Bridge that interacts with Fediverse on behalf of your static site. | — | 259 | AGPL-3.0 | `SH` |
 | [**BuddyPress**](https://github.com/buddypress/BuddyPress) | Powerful plugin that takes your WordPress.org powered site beyond the blog with social-network features like user profiles, activity streams, user groups, and more. | — | 258 | — | `SH` |
 | [**Warpnet**](https://github.com/Warp-net/warpnet) | Decentralized P2P social client that pairs with your own Warpnet node | — | 168 | Other | `Mob` |
-| [**tuisky**](https://github.com/sugyan/tuisky) | TUI client for bluesky | — | 165 | MIT | `CLI` |
+| [**tuisky**](https://github.com/sugyan/tuisky) | TUI client for bluesky | — | 164 | MIT | `CLI` |
 | [**Habitat**](https://github.com/carlnewton/habitat) | Platform for Local Communities. | — | 163 | AGPL-3.0 | `SH` |
 | [**ZSMTH**](https://github.com/zfdang/zSMTH-Android) | Client for SMTH BBS | — | 157 | MIT | `Mob` |
-| [**Interstellar**](https://github.com/interstellar-app/interstellar) | Connect with the fediverse | — | 151 | AGPL-3.0 | `D` |
+| [**Interstellar**](https://github.com/interstellar-app/interstellar) | Connect with the fediverse | — | 152 | AGPL-3.0 | `D` |
 | [**OPEN NGA**](https://github.com/mlzzen/open-nga) | Third-party client for bbs.nga.cn | — | 150 | GPL-2.0 | `Mob` |
 | [**ForPDA**](https://github.com/slartus/4pdaClient-plus) | Client for 4pda.ru | — | 148 | Apache-2.0 | `Mob` |
 | [**oh-my-reddit**](https://github.com/renatoworks/oh-my-reddit) | Beautiful Reddit threads, live in your terminal | — | 147 | MIT | `CLI` |
@@ -93,15 +93,15 @@
 | [**La/u/ncher**](https://github.com/nilesr/United4) | The official app for danger/u/, dangeru.us | — | 35 | GPL-3.0 | `Mob` |
 | [**Notifications for FB**](https://github.com/gsurrel/FacebookNotifications) | Privacy-friendly Facebook notifications app. | — | 31 | MIT | `Mob` |
 | [**FocusMastodon**](https://github.com/allentown521/FocusMastodon) | FocusMastodon is a bright and colourful Mastodon client | — | 30 | GPL-3.0 | `Mob` |
-| [**Slooop**](https://github.com/andrewpozdnakov7-jpg/Dashchan_2) | Imageboard client for Android 11+ | — | 28 | GPL-3.0 | `Mob` |
+| [**Slooop**](https://github.com/andrewpozdnakov7-jpg/Dashchan_2) | Imageboard client for Android 11+ | — | 30 | GPL-3.0 | `Mob` |
 | [**Twitter2nitter**](https://github.com/AucT/twitter2nitter) | Redirect twitter to nitter by sharing url/text | — | 26 | GPL-3.0 | `Mob` |
 | [**Enclavd**](https://github.com/Slime-jkl/enclavd-android-source) | Personality Social Network | — | 15 | GPL-3.0 | `Mob` |
 | [**Koyu.space**](https://github.com/koyuspace/android-native) | Stay connected with the fediverse | — | 13 | GPL-3.0 | `Mob` |
 | [**Materialistic Nouveau**](https://github.com/growse/materialistic-nouveau) | Material design Hacker News client for Android | — | 13 | Apache-2.0 | `Mob` |
 | [**Seqular**](https://github.com/tipone/seqular-android) | Seqular, A Social Network without Place or Nation. | — | 13 | GPL-3.0 | `Mob` |
+| [**Textlog**](https://github.com/Faultless/textlog_flutter) | A text-first mobile client for textlog.cc — no algorithm, no metrics, no ads | — | 12 | AGPL-3.0 | `Mob` |
 | [**Monostr**](https://github.com/schmidt1024/monostr) | Nostr with Monero tips. No Lightning, no custodian, no wallet inside. | — | 11 | AGPL-3.0 | `Mob` |
 | [**Point.im**](https://github.com/Tishka17/Point.im-Android) | Point.im client | — | 11 | — | `Mob` |
-| [**Textlog**](https://github.com/Faultless/textlog_flutter) | A text-first mobile client for textlog.cc — no algorithm, no metrics, no ads | — | 11 | AGPL-3.0 | `Mob` |
 | [**Kiosk**](https://github.com/shapeshed/kiosk) | A Hacker News reader for Android. | — | 9 | Other | `Mob` |
 | [**Null-pointer**](https://github.com/sidtech-solutions/null-pointer) | A client for devnull, the social network for developers | — | 5 | MPL-2.0 | `Mob` |
 | [**Occm**](https://github.com/occm-cc/app) | A Mastodon client built specifically for the occm server | — | 5 | GPL-3.0 | `Mob` |
